@@ -1,0 +1,11 @@
+"patch"
+{
+	"include"		"materials/FREQUENCY_EVENT/WATER/WATER_DOUBLECROSS_BLU.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/cp_outpost/c-2304_5024_224"
+		"Proxies"
+		{
+		}
+	}
+}

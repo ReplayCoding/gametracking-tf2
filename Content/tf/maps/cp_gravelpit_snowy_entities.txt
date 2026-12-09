@@ -14,7 +14,7 @@ Revision: 10
 "coldworld" "1"
 "_minlight" "0.0"
 "classname" "worldspawn"
-"mapversion" "1773"
+"mapversion" "1785"
 "hammerid" "1"
 }
 {
@@ -20407,6 +20407,17 @@ Revision: 10
 "hammerid" "5018568"
 }
 {
+"origin" "520 3472 -200"
+"targetname" "relay_openalldoors"
+"spawnflags" "0"
+"classname" "logic_relay"
+"hammerid" "5042957"
+"OnSpawn" "!selfRunScriptCodeif(IsInWaitingForPlayers())self.AcceptInput(`Trigger`,``,null,null)0-1"
+"OnTrigger" "func_doorUnlock0-1"
+"OnTrigger" "func_areaportalOpen0-1"
+"OnTrigger" "func_doorOpen0.03-1"
+}
+{
 "origin" "-10968 -2792 -304"
 "style" "0"
 "pitch" "24.1102"
@@ -20422,7 +20433,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5022707"
+"hammerid" "5047096"
 }
 {
 "origin" "-11136 -3362 -272"
@@ -20440,7 +20451,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5022897"
+"hammerid" "5047286"
 }
 {
 "origin" "-11032 -2872 -288"
@@ -20458,7 +20469,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5022739"
+"hammerid" "5047128"
 }
 {
 "origin" "-11457 -3563 -310.296"
@@ -20476,7 +20487,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5023139"
+"hammerid" "5047528"
 }
 {
 "origin" "-11955.3 -3827.76 -294.274"
@@ -20494,7 +20505,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5023145"
+"hammerid" "5047534"
 }
 {
 "origin" "-11520.3 -3198.48 -320.41"
@@ -20512,7 +20523,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5023201"
+"hammerid" "5047590"
 }
 {
 "origin" "-11779 -3749.87 -300.133"
@@ -20530,7 +20541,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5023225"
+"hammerid" "5047614"
 }
 {
 "origin" "-10852.5 -2845.58 -308.41"
@@ -20548,7 +20559,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5023294"
+"hammerid" "5047683"
 }
 {
 "origin" "-10900.5 -2859.1 -308.41"
@@ -20566,7 +20577,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5023300"
+"hammerid" "5047689"
 }
 {
 "origin" "-10808.7 -3947.65 -309.393"
@@ -20584,7 +20595,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5023239"
+"hammerid" "5047628"
 }
 {
 "origin" "-11516 -3296 -225.04"
@@ -20593,7 +20604,7 @@ Revision: 10
 "effect_name" "smoke_blackbillow_gravelpit_skybox"
 "angles" "0 0 0"
 "classname" "info_particle_system"
-"hammerid" "5019071"
+"hammerid" "5043460"
 }
 {
 "origin" "-11144 -3400 -288"
@@ -20608,7 +20619,7 @@ Revision: 10
 "fogcolor" "40 40 49"
 "angles" "0 0 0"
 "classname" "sky_camera"
-"hammerid" "5018921"
+"hammerid" "5043310"
 }
 {
 "origin" "-11572.9 -3217.32 -320.41"
@@ -20626,7 +20637,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5023151"
+"hammerid" "5047540"
 }
 {
 "origin" "-11285.9 -2836.76 -308.41"
@@ -20644,7 +20655,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5023157"
+"hammerid" "5047546"
 }
 {
 "origin" "-11518 -3310 -320.41"
@@ -20662,7 +20673,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5023163"
+"hammerid" "5047552"
 }
 {
 "origin" "-10657.4 -3165.3 -318.41"
@@ -20680,7 +20691,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5023189"
+"hammerid" "5047578"
 }
 {
 "origin" "-10412.4 -3180.65 -318.41"
@@ -20698,7 +20709,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "64"
 "classname" "light_spot"
-"hammerid" "5023195"
+"hammerid" "5047584"
 }
 {
 "origin" "-11144 -3400 -288"
@@ -20729,7 +20740,7 @@ Revision: 10
 "DisableBoneFollowers" "0"
 "angles" "0 0 0"
 "classname" "prop_dynamic"
-"hammerid" "5029680"
+"hammerid" "5054069"
 }
 {
 "origin" "-2538 2224 -324"
@@ -20746,7 +20757,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -105 0"
 "classname" "info_particle_system"
-"hammerid" "5029920"
+"hammerid" "5054309"
 }
 {
 "model" "*101"
@@ -20755,7 +20766,7 @@ Revision: 10
 "origin" "-2538 2224 -320"
 "angles" "-0 -105 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5029877"
+"hammerid" "5054266"
 }
 {
 "model" "*102"
@@ -20766,7 +20777,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 -105 0"
 "classname" "trigger_ignite"
-"hammerid" "5029908"
+"hammerid" "5054297"
 }
 {
 "angles" "-0 -105 0"
@@ -20790,7 +20801,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5029991"
+"hammerid" "5054380"
 }
 {
 "origin" "-936 2088 -548"
@@ -20807,7 +20818,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 60 0"
 "classname" "info_particle_system"
-"hammerid" "5030231"
+"hammerid" "5054620"
 }
 {
 "model" "*103"
@@ -20816,7 +20827,7 @@ Revision: 10
 "origin" "-936 2088 -544"
 "angles" "-0 60 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5030188"
+"hammerid" "5054577"
 }
 {
 "model" "*104"
@@ -20827,7 +20838,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 60 0"
 "classname" "trigger_ignite"
-"hammerid" "5030219"
+"hammerid" "5054608"
 }
 {
 "angles" "-0 60 0"
@@ -20851,7 +20862,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5030302"
+"hammerid" "5054691"
 }
 {
 "origin" "96 2128 -548"
@@ -20868,7 +20879,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "0 0 0"
 "classname" "info_particle_system"
-"hammerid" "5030542"
+"hammerid" "5054931"
 }
 {
 "model" "*105"
@@ -20877,7 +20888,7 @@ Revision: 10
 "origin" "96 2128 -544"
 "angles" "0 0 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5030499"
+"hammerid" "5054888"
 }
 {
 "model" "*106"
@@ -20888,7 +20899,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "0 0 0"
 "classname" "trigger_ignite"
-"hammerid" "5030530"
+"hammerid" "5054919"
 }
 {
 "origin" "96 2128 -540"
@@ -20911,7 +20922,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5030613"
+"hammerid" "5055002"
 }
 {
 "origin" "941 1162 -352"
@@ -20928,7 +20939,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -120 0"
 "classname" "info_particle_system"
-"hammerid" "5030853"
+"hammerid" "5055242"
 }
 {
 "model" "*107"
@@ -20937,7 +20948,7 @@ Revision: 10
 "origin" "941 1162 -348"
 "angles" "-0 -120 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5030810"
+"hammerid" "5055199"
 }
 {
 "model" "*108"
@@ -20948,7 +20959,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 -120 0"
 "classname" "trigger_ignite"
-"hammerid" "5030841"
+"hammerid" "5055230"
 }
 {
 "angles" "-0 -120 0"
@@ -20972,7 +20983,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5030924"
+"hammerid" "5055313"
 }
 {
 "origin" "664 2152 -548"
@@ -20989,7 +21000,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "0 0 0"
 "classname" "info_particle_system"
-"hammerid" "5031164"
+"hammerid" "5055553"
 }
 {
 "model" "*109"
@@ -20998,7 +21009,7 @@ Revision: 10
 "origin" "664 2152 -544"
 "angles" "0 0 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5031121"
+"hammerid" "5055510"
 }
 {
 "model" "*110"
@@ -21009,7 +21020,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "0 0 0"
 "classname" "trigger_ignite"
-"hammerid" "5031152"
+"hammerid" "5055541"
 }
 {
 "origin" "664 2152 -540"
@@ -21032,7 +21043,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5031235"
+"hammerid" "5055624"
 }
 {
 "origin" "-336 32 -140"
@@ -21049,7 +21060,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 135 0"
 "classname" "info_particle_system"
-"hammerid" "5031475"
+"hammerid" "5055864"
 }
 {
 "model" "*111"
@@ -21058,7 +21069,7 @@ Revision: 10
 "origin" "-336 32 -136"
 "angles" "-0 135 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5031432"
+"hammerid" "5055821"
 }
 {
 "model" "*112"
@@ -21069,7 +21080,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 135 0"
 "classname" "trigger_ignite"
-"hammerid" "5031463"
+"hammerid" "5055852"
 }
 {
 "angles" "-0 135 0"
@@ -21093,7 +21104,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5031546"
+"hammerid" "5055935"
 }
 {
 "origin" "-2464 2584 -324"
@@ -21110,7 +21121,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 120 0"
 "classname" "info_particle_system"
-"hammerid" "5031786"
+"hammerid" "5056175"
 }
 {
 "model" "*113"
@@ -21119,7 +21130,7 @@ Revision: 10
 "origin" "-2464 2584 -320"
 "angles" "-0 120 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5031743"
+"hammerid" "5056132"
 }
 {
 "model" "*114"
@@ -21130,7 +21141,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 120 0"
 "classname" "trigger_ignite"
-"hammerid" "5031774"
+"hammerid" "5056163"
 }
 {
 "angles" "-0 120 0"
@@ -21154,7 +21165,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5031857"
+"hammerid" "5056246"
 }
 {
 "origin" "424 3104 -428"
@@ -21171,7 +21182,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 180 0"
 "classname" "info_particle_system"
-"hammerid" "5032097"
+"hammerid" "5056486"
 }
 {
 "model" "*115"
@@ -21180,7 +21191,7 @@ Revision: 10
 "origin" "424 3104 -424"
 "angles" "-0 180 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5032054"
+"hammerid" "5056443"
 }
 {
 "model" "*116"
@@ -21191,7 +21202,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 180 0"
 "classname" "trigger_ignite"
-"hammerid" "5032085"
+"hammerid" "5056474"
 }
 {
 "angles" "-0 180 0"
@@ -21215,7 +21226,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5032168"
+"hammerid" "5056557"
 }
 {
 "origin" "1264 512 -148"
@@ -21232,7 +21243,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -90 0"
 "classname" "info_particle_system"
-"hammerid" "5032408"
+"hammerid" "5056797"
 }
 {
 "model" "*117"
@@ -21241,7 +21252,7 @@ Revision: 10
 "origin" "1264 512 -144"
 "angles" "-0 -90 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5032365"
+"hammerid" "5056754"
 }
 {
 "model" "*118"
@@ -21252,7 +21263,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 -90 0"
 "classname" "trigger_ignite"
-"hammerid" "5032396"
+"hammerid" "5056785"
 }
 {
 "angles" "-0 -90 0"
@@ -21276,7 +21287,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5032479"
+"hammerid" "5056868"
 }
 {
 "origin" "-954.786 4371.16 -612.892"
@@ -21293,7 +21304,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-7.06866 -50.8835 -0.718312"
 "classname" "info_particle_system"
-"hammerid" "5032719"
+"hammerid" "5057108"
 }
 {
 "model" "*119"
@@ -21302,7 +21313,7 @@ Revision: 10
 "origin" "-955.058 4371.58 -608.922"
 "angles" "-7.06866 -50.8835 -0.718312"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5032676"
+"hammerid" "5057065"
 }
 {
 "model" "*120"
@@ -21313,7 +21324,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-7.06866 -50.8835 -0.718312"
 "classname" "trigger_ignite"
-"hammerid" "5032707"
+"hammerid" "5057096"
 }
 {
 "angles" "-7.06866 -50.8835 -0.718312"
@@ -21337,7 +21348,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5032790"
+"hammerid" "5057179"
 }
 {
 "origin" "1260.98 4172.13 -455.75"
@@ -21368,7 +21379,7 @@ Revision: 10
 "DisableBoneFollowers" "0"
 "angles" "-0 -115 0"
 "classname" "prop_dynamic"
-"hammerid" "5033606"
+"hammerid" "5057995"
 }
 {
 "angles" "-0 15 0"
@@ -21386,7 +21397,7 @@ Revision: 10
 "_distance" "0"
 "_constant_attn" "0"
 "classname" "light"
-"hammerid" "5033610"
+"hammerid" "5057999"
 }
 {
 "origin" "1013.36 3852.79 -213.829"
@@ -21404,7 +21415,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "89"
 "classname" "light_spot"
-"hammerid" "5034270"
+"hammerid" "5058659"
 }
 {
 "origin" "1073.38 3628.99 -456.397"
@@ -21434,7 +21445,7 @@ Revision: 10
 "disableshadows" "1"
 "angles" "-0 105 0"
 "classname" "prop_dynamic"
-"hammerid" "5034276"
+"hammerid" "5058665"
 }
 {
 "origin" "1337.87 4054.43 -416"
@@ -21445,7 +21456,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034280"
+"hammerid" "5058669"
 }
 {
 "origin" "810.492 3798.73 -207.997"
@@ -21463,7 +21474,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "55"
 "classname" "light_spot"
-"hammerid" "5034430"
+"hammerid" "5058819"
 }
 {
 "model" "*121"
@@ -21483,7 +21494,7 @@ Revision: 10
 "disablereceiveshadows" "0"
 "angles" "-0 15 0"
 "classname" "func_brush"
-"hammerid" "5034418"
+"hammerid" "5058807"
 }
 {
 "angles" "-0 15 0"
@@ -21501,7 +21512,7 @@ Revision: 10
 "_distance" "0"
 "_constant_attn" "0"
 "classname" "light"
-"hammerid" "5034285"
+"hammerid" "5058674"
 }
 {
 "origin" "1208.45 3905.37 -416"
@@ -21512,7 +21523,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5033960"
+"hammerid" "5058349"
 }
 {
 "model" "*122"
@@ -21530,7 +21541,7 @@ Revision: 10
 "angles" "-0 15 0"
 "Alpha" "255"
 "classname" "func_dustmotes"
-"hammerid" "5034438"
+"hammerid" "5058827"
 }
 {
 "origin" "1253.7 3983.76 -416"
@@ -21541,7 +21552,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5033958"
+"hammerid" "5058347"
 }
 {
 "origin" "1311.29 3631.83 275"
@@ -21550,7 +21561,7 @@ Revision: 10
 "effect_name" "smoke_wispy_black_gravelpit"
 "angles" "-0 -3.41509e-06 0"
 "classname" "info_particle_system"
-"hammerid" "5034461"
+"hammerid" "5058850"
 }
 {
 "origin" "1542.39 3895.47 -416"
@@ -21561,7 +21572,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034016"
+"hammerid" "5058405"
 }
 {
 "origin" "1423.71 4029.31 -416"
@@ -21572,7 +21583,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034010"
+"hammerid" "5058399"
 }
 {
 "origin" "1456.84 3905.68 -416"
@@ -21583,7 +21594,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034012"
+"hammerid" "5058401"
 }
 {
 "origin" "1517.54 3988.21 -416"
@@ -21594,7 +21605,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034018"
+"hammerid" "5058407"
 }
 {
 "origin" "1481.68 3812.94 -416"
@@ -21605,7 +21616,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034014"
+"hammerid" "5058403"
 }
 {
 "origin" "1387.84 3854.06 -416"
@@ -21616,7 +21627,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034258"
+"hammerid" "5058647"
 }
 {
 "model" "*123"
@@ -21634,7 +21645,7 @@ Revision: 10
 "angles" "-0 15 0"
 "Alpha" "255"
 "classname" "func_dustmotes"
-"hammerid" "5034778"
+"hammerid" "5059167"
 }
 {
 "angles" "-0 15 0"
@@ -21647,7 +21658,7 @@ Revision: 10
 "_light" "235 198 141 650"
 "_fifty_percent_distance" "32"
 "classname" "light"
-"hammerid" "5034673"
+"hammerid" "5059062"
 }
 {
 "origin" "1286.83 3860.12 -416"
@@ -21658,7 +21669,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034246"
+"hammerid" "5058635"
 }
 {
 "angles" "-0 15 0"
@@ -21676,7 +21687,7 @@ Revision: 10
 "_distance" "0"
 "_constant_attn" "0"
 "classname" "light"
-"hammerid" "5034239"
+"hammerid" "5058628"
 }
 {
 "angles" "-0 15 0"
@@ -21694,7 +21705,7 @@ Revision: 10
 "_distance" "0"
 "_constant_attn" "0"
 "classname" "light"
-"hammerid" "5034234"
+"hammerid" "5058623"
 }
 {
 "origin" "1228.86 4076.49 -416"
@@ -21705,7 +21716,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034244"
+"hammerid" "5058633"
 }
 {
 "origin" "1239.36 3913.65 -238.829"
@@ -21719,7 +21730,7 @@ Revision: 10
 "GlowProxySize" "8"
 "angles" "-0 105 0"
 "classname" "env_lightglow"
-"hammerid" "5034682"
+"hammerid" "5059071"
 }
 {
 "origin" "1064.96 3668.14 -294.829"
@@ -21733,7 +21744,7 @@ Revision: 10
 "GlowProxySize" "8"
 "angles" "-0 105 0"
 "classname" "env_lightglow"
-"hammerid" "5034254"
+"hammerid" "5058643"
 }
 {
 "model" "*124"
@@ -21753,7 +21764,7 @@ Revision: 10
 "disablereceiveshadows" "0"
 "angles" "-0 15 0"
 "classname" "func_respawnroomvisualizer"
-"hammerid" "5034818"
+"hammerid" "5059207"
 "OnOpen" "blue_spawn_model_doorSetAnimationopen0-1"
 "OnClose" "blue_spawn_model_doorSetAnimationclose0-1"
 }
@@ -21775,7 +21786,7 @@ Revision: 10
 "disablereceiveshadows" "0"
 "angles" "-0 15 0"
 "classname" "func_brush"
-"hammerid" "5034427"
+"hammerid" "5058816"
 }
 {
 "origin" "820.151 3801.32 -204.997"
@@ -21789,7 +21800,7 @@ Revision: 10
 "GlowProxySize" "8"
 "angles" "-0 105 0"
 "classname" "env_lightglow"
-"hammerid" "5034303"
+"hammerid" "5058692"
 }
 {
 "model" "*126"
@@ -21799,7 +21810,7 @@ Revision: 10
 "associatedmodel" "prop_resupply_blue_2"
 "angles" "-0 15 0"
 "classname" "func_regenerate"
-"hammerid" "5034774"
+"hammerid" "5059163"
 }
 {
 "model" "*127"
@@ -21810,7 +21821,7 @@ Revision: 10
 "origin" "1525.27 8042.35 -864"
 "angles" "-0 15 0"
 "classname" "func_respawnroom"
-"hammerid" "5034771"
+"hammerid" "5059160"
 }
 {
 "origin" "820.151 3801.32 -207.997"
@@ -21828,7 +21839,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "65"
 "classname" "light_spot"
-"hammerid" "5034248"
+"hammerid" "5058637"
 }
 {
 "origin" "1534.94 3992.85 -345.665"
@@ -21846,7 +21857,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "89"
 "classname" "light_spot"
-"hammerid" "5034692"
+"hammerid" "5059081"
 }
 {
 "origin" "1534.94 3992.85 -342.665"
@@ -21860,7 +21871,7 @@ Revision: 10
 "GlowProxySize" "8"
 "angles" "-0 105 0"
 "classname" "env_lightglow"
-"hammerid" "5034690"
+"hammerid" "5059079"
 }
 {
 "origin" "1239.36 3913.65 -241.829"
@@ -21878,7 +21889,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "45"
 "classname" "light_spot"
-"hammerid" "5034684"
+"hammerid" "5059073"
 }
 {
 "origin" "1398.86 4122.04 -416"
@@ -21889,7 +21900,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034308"
+"hammerid" "5058697"
 }
 {
 "origin" "903.214 3823.62 -392"
@@ -21897,7 +21908,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 15 0"
 "classname" "info_target"
-"hammerid" "5032926"
+"hammerid" "5057315"
 }
 {
 "angles" "-0 15 0"
@@ -21915,7 +21926,7 @@ Revision: 10
 "_distance" "0"
 "_constant_attn" "0"
 "classname" "light"
-"hammerid" "5032911"
+"hammerid" "5057300"
 }
 {
 "angles" "-0 15 0"
@@ -21933,7 +21944,7 @@ Revision: 10
 "_distance" "0"
 "_constant_attn" "0"
 "classname" "light"
-"hammerid" "5032906"
+"hammerid" "5057295"
 }
 {
 "model" "*128"
@@ -21945,7 +21956,7 @@ Revision: 10
 "filtername" "blue_team_filter"
 "angles" "-0 15 0"
 "classname" "trigger_multiple"
-"hammerid" "5047145"
+"hammerid" "5071534"
 "OnStartTouchAll" "blue_spawn_start_doorOpen0-1"
 "OnEndTouchAll" "blue_spawn_start_doorClose0-1"
 }
@@ -21967,7 +21978,7 @@ Revision: 10
 "disableshadows" "0"
 "disablereceiveshadows" "0"
 "classname" "func_brush"
-"hammerid" "5047677"
+"hammerid" "5072066"
 }
 {
 "origin" "1013.35 3852.48 -210.829"
@@ -21981,7 +21992,7 @@ Revision: 10
 "GlowProxySize" "8"
 "angles" "-0 105 0"
 "classname" "env_lightglow"
-"hammerid" "5034266"
+"hammerid" "5058655"
 }
 {
 "origin" "1064.96 3668.14 -297.829"
@@ -21999,7 +22010,7 @@ Revision: 10
 "_constant_attn" "0"
 "_cone" "45"
 "classname" "light_spot"
-"hammerid" "5034260"
+"hammerid" "5058649"
 }
 {
 "origin" "1484.42 4111.84 -416"
@@ -22010,7 +22021,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034020"
+"hammerid" "5058409"
 }
 {
 "model" "*130"
@@ -22030,7 +22041,7 @@ Revision: 10
 "disablereceiveshadows" "0"
 "angles" "-0 15 0"
 "classname" "func_brush"
-"hammerid" "5034421"
+"hammerid" "5058810"
 }
 {
 "origin" "1592.29 4067.83 -416"
@@ -22041,7 +22052,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034025"
+"hammerid" "5058414"
 }
 {
 "angles" "-0 15 0"
@@ -22065,7 +22076,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5034022"
+"hammerid" "5058411"
 }
 {
 "model" "*131"
@@ -22091,7 +22102,7 @@ Revision: 10
 "disablereceiveshadows" "0"
 "angles" "-0 15 0"
 "classname" "func_door"
-"hammerid" "5034411"
+"hammerid" "5058800"
 "OnOpen" "blue_spawn_model_doorSetAnimationopen0-1"
 "OnClose" "blue_spawn_model_doorSetAnimationclose0-1"
 }
@@ -22124,7 +22135,7 @@ Revision: 10
 "disableshadows" "1"
 "angles" "-0 -75 0"
 "classname" "prop_dynamic"
-"hammerid" "5034299"
+"hammerid" "5058688"
 }
 {
 "angles" "-0 15 0"
@@ -22137,7 +22148,7 @@ Revision: 10
 "message" "vo/announcer_attack_controlpoints.wav"
 "health" "10"
 "classname" "ambient_generic"
-"hammerid" "5034440"
+"hammerid" "5058829"
 }
 {
 "model" "*132"
@@ -22157,7 +22168,7 @@ Revision: 10
 "disablereceiveshadows" "0"
 "angles" "-0 15 0"
 "classname" "func_brush"
-"hammerid" "5034424"
+"hammerid" "5058813"
 }
 {
 "origin" "1363 3946.78 -416"
@@ -22168,7 +22179,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034268"
+"hammerid" "5058657"
 }
 {
 "origin" "1248.29 4000.83 273"
@@ -22177,7 +22188,7 @@ Revision: 10
 "effect_name" "smoke_wispy_black_gravelpit"
 "angles" "-0 -3.41509e-06 0"
 "classname" "info_particle_system"
-"hammerid" "5034527"
+"hammerid" "5058916"
 }
 {
 "model" "*133"
@@ -22197,7 +22208,7 @@ Revision: 10
 "disablereceiveshadows" "0"
 "angles" "-0 15 0"
 "classname" "func_respawnroomvisualizer"
-"hammerid" "5034415"
+"hammerid" "5058804"
 }
 {
 "origin" "1311.68 3767.39 -416"
@@ -22208,7 +22219,7 @@ Revision: 10
 "spawnflags" "0"
 "angles" "-0 -165 0"
 "classname" "info_player_teamspawn"
-"hammerid" "5034256"
+"hammerid" "5058645"
 }
 {
 "origin" "1046.29 4325.83 212.367"
@@ -22224,7 +22235,7 @@ Revision: 10
 "MoveSpeed" "64"
 "angles" "-0 -3.41509e-06 0"
 "classname" "move_rope"
-"hammerid" "5034296"
+"hammerid" "5058685"
 }
 {
 "model" "*134"
@@ -22236,7 +22247,7 @@ Revision: 10
 "AllowSentry" "0"
 "AllowDispenser" "0"
 "classname" "func_nobuild"
-"hammerid" "5048509"
+"hammerid" "5072898"
 }
 {
 "origin" "40 1032 -348"
@@ -22253,7 +22264,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -90 0"
 "classname" "info_particle_system"
-"hammerid" "5048749"
+"hammerid" "5073138"
 }
 {
 "model" "*135"
@@ -22262,7 +22273,7 @@ Revision: 10
 "origin" "40 1032 -344"
 "angles" "-0 -90 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5048706"
+"hammerid" "5073095"
 }
 {
 "model" "*136"
@@ -22273,7 +22284,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 -90 0"
 "classname" "trigger_ignite"
-"hammerid" "5048737"
+"hammerid" "5073126"
 }
 {
 "angles" "-0 -90 0"
@@ -22297,7 +22308,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5048820"
+"hammerid" "5073209"
 }
 {
 "origin" "32 3616 -428.843"
@@ -22314,7 +22325,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 60 0"
 "classname" "info_particle_system"
-"hammerid" "5049060"
+"hammerid" "5073449"
 }
 {
 "model" "*137"
@@ -22323,7 +22334,7 @@ Revision: 10
 "origin" "32 3616 -424.843"
 "angles" "-0 60 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5049017"
+"hammerid" "5073406"
 }
 {
 "model" "*138"
@@ -22334,7 +22345,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 60 0"
 "classname" "trigger_ignite"
-"hammerid" "5049048"
+"hammerid" "5073437"
 }
 {
 "angles" "-0 60 0"
@@ -22358,7 +22369,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5049131"
+"hammerid" "5073520"
 }
 {
 "origin" "-1992 4016 -404"
@@ -22375,7 +22386,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -60 0"
 "classname" "info_particle_system"
-"hammerid" "5049371"
+"hammerid" "5073760"
 }
 {
 "model" "*139"
@@ -22384,7 +22395,7 @@ Revision: 10
 "origin" "-1992 4016 -400"
 "angles" "-0 -60 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5049328"
+"hammerid" "5073717"
 }
 {
 "model" "*140"
@@ -22395,7 +22406,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 -60 0"
 "classname" "trigger_ignite"
-"hammerid" "5049359"
+"hammerid" "5073748"
 }
 {
 "angles" "-0 -60 0"
@@ -22419,7 +22430,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5049442"
+"hammerid" "5073831"
 }
 {
 "origin" "-2208 5040 -508"
@@ -22436,7 +22447,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 180 0"
 "classname" "info_particle_system"
-"hammerid" "5049682"
+"hammerid" "5074071"
 }
 {
 "model" "*141"
@@ -22445,7 +22456,7 @@ Revision: 10
 "origin" "-2208 5040 -504"
 "angles" "-0 180 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5049639"
+"hammerid" "5074028"
 }
 {
 "model" "*142"
@@ -22456,7 +22467,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 180 0"
 "classname" "trigger_ignite"
-"hammerid" "5049670"
+"hammerid" "5074059"
 }
 {
 "angles" "-0 180 0"
@@ -22480,7 +22491,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5049753"
+"hammerid" "5074142"
 }
 {
 "origin" "784 4064 -428"
@@ -22497,7 +22508,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -90 0"
 "classname" "info_particle_system"
-"hammerid" "5049993"
+"hammerid" "5074382"
 }
 {
 "model" "*143"
@@ -22506,7 +22517,7 @@ Revision: 10
 "origin" "784 4064 -424"
 "angles" "-0 -90 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5049950"
+"hammerid" "5074339"
 }
 {
 "model" "*144"
@@ -22517,7 +22528,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 -90 0"
 "classname" "trigger_ignite"
-"hammerid" "5049981"
+"hammerid" "5074370"
 }
 {
 "angles" "-0 -90 0"
@@ -22541,7 +22552,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5050064"
+"hammerid" "5074453"
 }
 {
 "origin" "-3264 1408 -532"
@@ -22558,7 +22569,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -90 0"
 "classname" "info_particle_system"
-"hammerid" "5050304"
+"hammerid" "5074693"
 }
 {
 "model" "*145"
@@ -22567,7 +22578,7 @@ Revision: 10
 "origin" "-3264 1408 -528"
 "angles" "-0 -90 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5050261"
+"hammerid" "5074650"
 }
 {
 "model" "*146"
@@ -22578,7 +22589,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 -90 0"
 "classname" "trigger_ignite"
-"hammerid" "5050292"
+"hammerid" "5074681"
 }
 {
 "angles" "-0 -90 0"
@@ -22602,7 +22613,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5050375"
+"hammerid" "5074764"
 }
 {
 "origin" "-1816 1632 -260"
@@ -22619,7 +22630,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -90 0"
 "classname" "info_particle_system"
-"hammerid" "5050615"
+"hammerid" "5075004"
 }
 {
 "model" "*147"
@@ -22628,7 +22639,7 @@ Revision: 10
 "origin" "-1816 1632 -256"
 "angles" "-0 -90 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5050572"
+"hammerid" "5074961"
 }
 {
 "model" "*148"
@@ -22639,7 +22650,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 -90 0"
 "classname" "trigger_ignite"
-"hammerid" "5050603"
+"hammerid" "5074992"
 }
 {
 "angles" "-0 -90 0"
@@ -22663,7 +22674,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5050686"
+"hammerid" "5075075"
 }
 {
 "origin" "-968 636 -260"
@@ -22680,7 +22691,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 30 0"
 "classname" "info_particle_system"
-"hammerid" "5050926"
+"hammerid" "5075315"
 }
 {
 "model" "*149"
@@ -22689,7 +22700,7 @@ Revision: 10
 "origin" "-968 636 -256"
 "angles" "-0 30 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5050883"
+"hammerid" "5075272"
 }
 {
 "model" "*150"
@@ -22700,7 +22711,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 30 0"
 "classname" "trigger_ignite"
-"hammerid" "5050914"
+"hammerid" "5075303"
 }
 {
 "angles" "-0 30 0"
@@ -22724,7 +22735,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5050997"
+"hammerid" "5075386"
 }
 {
 "origin" "-2480 5576 -508"
@@ -22741,7 +22752,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "0 0 0"
 "classname" "info_particle_system"
-"hammerid" "5051237"
+"hammerid" "5075626"
 }
 {
 "model" "*151"
@@ -22750,7 +22761,7 @@ Revision: 10
 "origin" "-2480 5576 -504"
 "angles" "0 0 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5051194"
+"hammerid" "5075583"
 }
 {
 "model" "*152"
@@ -22761,7 +22772,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "0 0 0"
 "classname" "trigger_ignite"
-"hammerid" "5051225"
+"hammerid" "5075614"
 }
 {
 "origin" "-2480 5576 -500"
@@ -22784,7 +22795,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5051308"
+"hammerid" "5075697"
 }
 {
 "origin" "840 1536 -460"
@@ -22801,7 +22812,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -90 0"
 "classname" "info_particle_system"
-"hammerid" "5051548"
+"hammerid" "5075937"
 }
 {
 "model" "*153"
@@ -22810,7 +22821,7 @@ Revision: 10
 "origin" "840 1536 -456"
 "angles" "-0 -90 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5051505"
+"hammerid" "5075894"
 }
 {
 "model" "*154"
@@ -22821,7 +22832,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 -90 0"
 "classname" "trigger_ignite"
-"hammerid" "5051536"
+"hammerid" "5075925"
 }
 {
 "angles" "-0 -90 0"
@@ -22845,7 +22856,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5051619"
+"hammerid" "5076008"
 }
 {
 "origin" "-2816 408 -356"
@@ -22862,7 +22873,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 180 0"
 "classname" "info_particle_system"
-"hammerid" "5051859"
+"hammerid" "5076248"
 }
 {
 "model" "*155"
@@ -22871,7 +22882,7 @@ Revision: 10
 "origin" "-2816 408 -352"
 "angles" "-0 180 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5051816"
+"hammerid" "5076205"
 }
 {
 "model" "*156"
@@ -22882,7 +22893,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 180 0"
 "classname" "trigger_ignite"
-"hammerid" "5051847"
+"hammerid" "5076236"
 }
 {
 "angles" "-0 180 0"
@@ -22906,7 +22917,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5051930"
+"hammerid" "5076319"
 }
 {
 "origin" "-2424 2824 -572"
@@ -22923,7 +22934,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 135 0"
 "classname" "info_particle_system"
-"hammerid" "5052170"
+"hammerid" "5076559"
 }
 {
 "model" "*157"
@@ -22932,7 +22943,7 @@ Revision: 10
 "origin" "-2424 2824 -568"
 "angles" "-0 135 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5052127"
+"hammerid" "5076516"
 }
 {
 "model" "*158"
@@ -22943,7 +22954,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 135 0"
 "classname" "trigger_ignite"
-"hammerid" "5052158"
+"hammerid" "5076547"
 }
 {
 "angles" "-0 135 0"
@@ -22967,7 +22978,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052241"
+"hammerid" "5076630"
 }
 {
 "origin" "-1752 4528 -596.72"
@@ -22984,7 +22995,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 135 0"
 "classname" "info_particle_system"
-"hammerid" "5052481"
+"hammerid" "5076870"
 }
 {
 "model" "*159"
@@ -22993,7 +23004,7 @@ Revision: 10
 "origin" "-1752 4528 -592.72"
 "angles" "-0 135 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5052438"
+"hammerid" "5076827"
 }
 {
 "model" "*160"
@@ -23004,7 +23015,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 135 0"
 "classname" "trigger_ignite"
-"hammerid" "5052469"
+"hammerid" "5076858"
 }
 {
 "angles" "-0 135 0"
@@ -23028,7 +23039,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052552"
+"hammerid" "5076941"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto26"
@@ -23046,7 +23057,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 45.5 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5052554"
+"hammerid" "5076943"
 "OnDetonate" "bombtemplate01-InstanceAuto26ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto26PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto26PlaySound15-1"
@@ -23060,7 +23071,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto26"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5052567"
+"hammerid" "5076956"
 }
 {
 "angles" "-0 45.5 0"
@@ -23084,7 +23095,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052579"
+"hammerid" "5076968"
 }
 {
 "angles" "-0 45.5 0"
@@ -23108,7 +23119,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052598"
+"hammerid" "5076987"
 }
 {
 "origin" "-945.337 890.294 -316"
@@ -23125,7 +23136,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 45.5 0"
 "classname" "info_particle_system"
-"hammerid" "5052606"
+"hammerid" "5076995"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto27"
@@ -23143,7 +23154,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 43 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5052608"
+"hammerid" "5076997"
 "OnDetonate" "bombtemplate01-InstanceAuto27ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto27PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto27PlaySound15-1"
@@ -23157,7 +23168,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto27"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5052621"
+"hammerid" "5077010"
 }
 {
 "angles" "-0 43 0"
@@ -23181,7 +23192,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052633"
+"hammerid" "5077022"
 }
 {
 "angles" "-0 43 0"
@@ -23205,7 +23216,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052652"
+"hammerid" "5077041"
 }
 {
 "origin" "-865.851 234.544 -307"
@@ -23222,7 +23233,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 43 0"
 "classname" "info_particle_system"
-"hammerid" "5052660"
+"hammerid" "5077049"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto28"
@@ -23240,7 +23251,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 -164.5 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5052662"
+"hammerid" "5077051"
 "OnDetonate" "bombtemplate01-InstanceAuto28ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto28PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto28PlaySound15-1"
@@ -23254,7 +23265,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto28"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5052675"
+"hammerid" "5077064"
 }
 {
 "angles" "-0 -164.5 0"
@@ -23278,7 +23289,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052687"
+"hammerid" "5077076"
 }
 {
 "angles" "-0 -164.5 0"
@@ -23302,7 +23313,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052706"
+"hammerid" "5077095"
 }
 {
 "origin" "43.709 1681.14 -553"
@@ -23319,7 +23330,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -164.5 0"
 "classname" "info_particle_system"
-"hammerid" "5052714"
+"hammerid" "5077103"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto29"
@@ -23337,7 +23348,7 @@ Revision: 10
 "damage" "150"
 "angles" "-4.9628 -64.3971 -2.37375"
 "classname" "tf_generic_bomb"
-"hammerid" "5052716"
+"hammerid" "5077105"
 "OnDetonate" "bombtemplate01-InstanceAuto29ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto29PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto29PlaySound15-1"
@@ -23351,7 +23362,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto29"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5052729"
+"hammerid" "5077118"
 }
 {
 "angles" "-4.9628 -64.3971 -2.37375"
@@ -23375,7 +23386,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052741"
+"hammerid" "5077130"
 }
 {
 "angles" "-4.9628 -64.3971 -2.37375"
@@ -23399,7 +23410,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052760"
+"hammerid" "5077149"
 }
 {
 "origin" "221.907 1021.75 -411.484"
@@ -23416,7 +23427,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-4.9628 -64.3971 -2.37375"
 "classname" "info_particle_system"
-"hammerid" "5052768"
+"hammerid" "5077157"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto30"
@@ -23434,7 +23445,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 105 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5052770"
+"hammerid" "5077159"
 "OnDetonate" "bombtemplate01-InstanceAuto30ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto30PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto30PlaySound15-1"
@@ -23448,7 +23459,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto30"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5052783"
+"hammerid" "5077172"
 }
 {
 "angles" "-0 105 0"
@@ -23472,7 +23483,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052795"
+"hammerid" "5077184"
 }
 {
 "angles" "-0 105 0"
@@ -23496,7 +23507,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052814"
+"hammerid" "5077203"
 }
 {
 "origin" "602.071 424.273 -384"
@@ -23513,7 +23524,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 105 0"
 "classname" "info_particle_system"
-"hammerid" "5052822"
+"hammerid" "5077211"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto31"
@@ -23531,7 +23542,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 -136 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5052824"
+"hammerid" "5077213"
 "OnDetonate" "bombtemplate01-InstanceAuto31ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto31PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto31PlaySound15-1"
@@ -23545,7 +23556,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto31"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5052837"
+"hammerid" "5077226"
 }
 {
 "angles" "-0 -136 0"
@@ -23569,7 +23580,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052849"
+"hammerid" "5077238"
 }
 {
 "angles" "-0 -136 0"
@@ -23593,7 +23604,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052868"
+"hammerid" "5077257"
 }
 {
 "origin" "336.755 725.557 -192"
@@ -23610,7 +23621,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -136 0"
 "classname" "info_particle_system"
-"hammerid" "5052876"
+"hammerid" "5077265"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto32"
@@ -23628,7 +23639,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 106.5 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5052878"
+"hammerid" "5077267"
 "OnDetonate" "bombtemplate01-InstanceAuto32ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto32PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto32PlaySound15-1"
@@ -23642,7 +23653,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto32"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5052891"
+"hammerid" "5077280"
 }
 {
 "angles" "-0 106.5 0"
@@ -23666,7 +23677,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052903"
+"hammerid" "5077292"
 }
 {
 "angles" "-0 106.5 0"
@@ -23690,7 +23701,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052922"
+"hammerid" "5077311"
 }
 {
 "origin" "1127.27 224.329 -204"
@@ -23707,7 +23718,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 106.5 0"
 "classname" "info_particle_system"
-"hammerid" "5052930"
+"hammerid" "5077319"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto33"
@@ -23725,7 +23736,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 -135.5 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5052932"
+"hammerid" "5077321"
 "OnDetonate" "bombtemplate01-InstanceAuto33ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto33PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto33PlaySound15-1"
@@ -23739,7 +23750,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto33"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5052945"
+"hammerid" "5077334"
 }
 {
 "angles" "-0 -135.5 0"
@@ -23763,7 +23774,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052957"
+"hammerid" "5077346"
 }
 {
 "angles" "-0 -135.5 0"
@@ -23787,7 +23798,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5052976"
+"hammerid" "5077365"
 }
 {
 "origin" "1245.71 2349.61 -587"
@@ -23804,7 +23815,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -135.5 0"
 "classname" "info_particle_system"
-"hammerid" "5052984"
+"hammerid" "5077373"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto34"
@@ -23822,7 +23833,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 105.5 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5052986"
+"hammerid" "5077375"
 "OnDetonate" "bombtemplate01-InstanceAuto34ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto34PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto34PlaySound15-1"
@@ -23836,7 +23847,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto34"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5052999"
+"hammerid" "5077388"
 }
 {
 "angles" "-0 105.5 0"
@@ -23860,7 +23871,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053011"
+"hammerid" "5077400"
 }
 {
 "angles" "-0 105.5 0"
@@ -23884,7 +23895,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053030"
+"hammerid" "5077419"
 }
 {
 "origin" "890.138 3144.29 -479"
@@ -23901,7 +23912,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 105.5 0"
 "classname" "info_particle_system"
-"hammerid" "5053038"
+"hammerid" "5077427"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto35"
@@ -23919,7 +23930,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 30.5 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053040"
+"hammerid" "5077429"
 "OnDetonate" "bombtemplate01-InstanceAuto35ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto35PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto35PlaySound15-1"
@@ -23933,7 +23944,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto35"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053053"
+"hammerid" "5077442"
 }
 {
 "angles" "-0 30.5 0"
@@ -23957,7 +23968,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053065"
+"hammerid" "5077454"
 }
 {
 "angles" "-0 30.5 0"
@@ -23981,7 +23992,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053084"
+"hammerid" "5077473"
 }
 {
 "origin" "-1194.89 3719.94 -688"
@@ -23998,7 +24009,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 30.5 0"
 "classname" "info_particle_system"
-"hammerid" "5053092"
+"hammerid" "5077481"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto36"
@@ -24016,7 +24027,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 -147.5 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053094"
+"hammerid" "5077483"
 "OnDetonate" "bombtemplate01-InstanceAuto36ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto36PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto36PlaySound15-1"
@@ -24030,7 +24041,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto36"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053107"
+"hammerid" "5077496"
 }
 {
 "angles" "-0 -147.5 0"
@@ -24054,7 +24065,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053119"
+"hammerid" "5077508"
 }
 {
 "angles" "-0 -147.5 0"
@@ -24078,7 +24089,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053138"
+"hammerid" "5077527"
 }
 {
 "origin" "-2064.25 5444.3 -558"
@@ -24095,7 +24106,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -147.5 0"
 "classname" "info_particle_system"
-"hammerid" "5053146"
+"hammerid" "5077535"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto37"
@@ -24113,7 +24124,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 107.5 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053148"
+"hammerid" "5077537"
 "OnDetonate" "bombtemplate01-InstanceAuto37ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto37PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto37PlaySound15-1"
@@ -24127,7 +24138,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto37"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053161"
+"hammerid" "5077550"
 }
 {
 "angles" "-0 107.5 0"
@@ -24151,7 +24162,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053173"
+"hammerid" "5077562"
 }
 {
 "angles" "-0 107.5 0"
@@ -24175,7 +24186,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053192"
+"hammerid" "5077581"
 }
 {
 "origin" "-2449.59 4459.37 -544"
@@ -24192,7 +24203,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 107.5 0"
 "classname" "info_particle_system"
-"hammerid" "5053200"
+"hammerid" "5077589"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto38"
@@ -24210,7 +24221,7 @@ Revision: 10
 "damage" "150"
 "angles" "3.84489 94.301 -17.2618"
 "classname" "tf_generic_bomb"
-"hammerid" "5053202"
+"hammerid" "5077591"
 "OnDetonate" "bombtemplate01-InstanceAuto38ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto38PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto38PlaySound15-1"
@@ -24224,7 +24235,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto38"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053215"
+"hammerid" "5077604"
 }
 {
 "angles" "3.84489 94.301 -17.2618"
@@ -24248,7 +24259,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053227"
+"hammerid" "5077616"
 }
 {
 "angles" "3.84489 94.301 -17.2618"
@@ -24272,7 +24283,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053246"
+"hammerid" "5077635"
 }
 {
 "origin" "-2291.78 4305.71 -183.094"
@@ -24289,7 +24300,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "3.84489 94.301 -17.2618"
 "classname" "info_particle_system"
-"hammerid" "5053254"
+"hammerid" "5077643"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto39"
@@ -24307,7 +24318,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 -15 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053256"
+"hammerid" "5077645"
 "OnDetonate" "bombtemplate01-InstanceAuto39ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto39PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto39PlaySound15-1"
@@ -24321,7 +24332,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto39"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053269"
+"hammerid" "5077658"
 }
 {
 "angles" "-0 -15 0"
@@ -24345,7 +24356,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053281"
+"hammerid" "5077670"
 }
 {
 "angles" "-0 -15 0"
@@ -24369,7 +24380,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053300"
+"hammerid" "5077689"
 }
 {
 "origin" "-2903.73 5230.39 -570"
@@ -24386,7 +24397,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -15 0"
 "classname" "info_particle_system"
-"hammerid" "5053308"
+"hammerid" "5077697"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto40"
@@ -24404,7 +24415,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 1 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053310"
+"hammerid" "5077699"
 "OnDetonate" "bombtemplate01-InstanceAuto40ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto40PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto40PlaySound15-1"
@@ -24418,7 +24429,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto40"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053323"
+"hammerid" "5077712"
 }
 {
 "angles" "-0 1 0"
@@ -24442,7 +24453,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053335"
+"hammerid" "5077724"
 }
 {
 "angles" "-0 1 0"
@@ -24466,7 +24477,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053354"
+"hammerid" "5077743"
 }
 {
 "origin" "-3048 3612.04 -574"
@@ -24483,7 +24494,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 1 0"
 "classname" "info_particle_system"
-"hammerid" "5053362"
+"hammerid" "5077751"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto41"
@@ -24501,7 +24512,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 108 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053364"
+"hammerid" "5077753"
 "OnDetonate" "bombtemplate01-InstanceAuto41ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto41PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto41PlaySound15-1"
@@ -24515,7 +24526,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto41"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053377"
+"hammerid" "5077766"
 }
 {
 "angles" "-0 108 0"
@@ -24539,7 +24550,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053389"
+"hammerid" "5077778"
 }
 {
 "angles" "-0 108 0"
@@ -24563,7 +24574,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053408"
+"hammerid" "5077797"
 }
 {
 "origin" "-2024.53 2960.39 -620"
@@ -24580,7 +24591,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 108 0"
 "classname" "info_particle_system"
-"hammerid" "5053416"
+"hammerid" "5077805"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto42"
@@ -24598,7 +24609,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 133.5 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053418"
+"hammerid" "5077807"
 "OnDetonate" "bombtemplate01-InstanceAuto42ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto42PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto42PlaySound15-1"
@@ -24612,7 +24623,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto42"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053431"
+"hammerid" "5077820"
 }
 {
 "angles" "-0 133.5 0"
@@ -24636,7 +24647,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053443"
+"hammerid" "5077832"
 }
 {
 "angles" "-0 133.5 0"
@@ -24660,7 +24671,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053462"
+"hammerid" "5077851"
 }
 {
 "origin" "-1571.95 2610.2 -448"
@@ -24677,7 +24688,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 133.5 0"
 "classname" "info_particle_system"
-"hammerid" "5053470"
+"hammerid" "5077859"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto43"
@@ -24695,7 +24706,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 -30.5 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053472"
+"hammerid" "5077861"
 "OnDetonate" "bombtemplate01-InstanceAuto43ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto43PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto43PlaySound15-1"
@@ -24709,7 +24720,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto43"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053485"
+"hammerid" "5077874"
 }
 {
 "angles" "-0 -30.5 0"
@@ -24733,7 +24744,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053497"
+"hammerid" "5077886"
 }
 {
 "angles" "-0 -30.5 0"
@@ -24757,7 +24768,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053516"
+"hammerid" "5077905"
 }
 {
 "origin" "-1350.89 2448.06 -602"
@@ -24774,7 +24785,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -30.5 0"
 "classname" "info_particle_system"
-"hammerid" "5053524"
+"hammerid" "5077913"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto44"
@@ -24792,7 +24803,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 -165 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053526"
+"hammerid" "5077915"
 "OnDetonate" "bombtemplate01-InstanceAuto44ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto44PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto44PlaySound15-1"
@@ -24806,7 +24817,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto44"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053539"
+"hammerid" "5077928"
 }
 {
 "angles" "-0 -165 0"
@@ -24830,7 +24841,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053551"
+"hammerid" "5077940"
 }
 {
 "angles" "-0 -165 0"
@@ -24854,7 +24865,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053570"
+"hammerid" "5077959"
 }
 {
 "origin" "-1784.27 1902.07 -382"
@@ -24871,7 +24882,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -165 0"
 "classname" "info_particle_system"
-"hammerid" "5053578"
+"hammerid" "5077967"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto45"
@@ -24889,7 +24900,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 -135 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053580"
+"hammerid" "5077969"
 "OnDetonate" "bombtemplate01-InstanceAuto45ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto45PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto45PlaySound15-1"
@@ -24903,7 +24914,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto45"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053593"
+"hammerid" "5077982"
 }
 {
 "angles" "-0 -135 0"
@@ -24927,7 +24938,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053605"
+"hammerid" "5077994"
 }
 {
 "angles" "-0 -135 0"
@@ -24951,7 +24962,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053624"
+"hammerid" "5078013"
 }
 {
 "origin" "-2130.34 1593.65 -513"
@@ -24968,7 +24979,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -135 0"
 "classname" "info_particle_system"
-"hammerid" "5053632"
+"hammerid" "5078021"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto46"
@@ -24986,7 +24997,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 133.5 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053634"
+"hammerid" "5078023"
 "OnDetonate" "bombtemplate01-InstanceAuto46ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto46PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto46PlaySound15-1"
@@ -25000,7 +25011,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto46"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053647"
+"hammerid" "5078036"
 }
 {
 "angles" "-0 133.5 0"
@@ -25024,7 +25035,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053659"
+"hammerid" "5078048"
 }
 {
 "angles" "-0 133.5 0"
@@ -25048,7 +25059,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053678"
+"hammerid" "5078067"
 }
 {
 "origin" "-1998.43 422.197 -371"
@@ -25065,7 +25076,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 133.5 0"
 "classname" "info_particle_system"
-"hammerid" "5053686"
+"hammerid" "5078075"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto47"
@@ -25083,7 +25094,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 -44 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053688"
+"hammerid" "5078077"
 "OnDetonate" "bombtemplate01-InstanceAuto47ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto47PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto47PlaySound15-1"
@@ -25097,7 +25108,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto47"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053701"
+"hammerid" "5078090"
 }
 {
 "angles" "-0 -44 0"
@@ -25121,7 +25132,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053713"
+"hammerid" "5078102"
 }
 {
 "angles" "-0 -44 0"
@@ -25145,7 +25156,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053732"
+"hammerid" "5078121"
 }
 {
 "origin" "-2801.58 1173.56 -595"
@@ -25162,7 +25173,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -44 0"
 "classname" "info_particle_system"
-"hammerid" "5053740"
+"hammerid" "5078129"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto48"
@@ -25180,7 +25191,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 180 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053742"
+"hammerid" "5078131"
 "OnDetonate" "bombtemplate01-InstanceAuto48ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto48PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto48PlaySound15-1"
@@ -25194,7 +25205,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto48"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053755"
+"hammerid" "5078144"
 }
 {
 "angles" "-0 180 0"
@@ -25218,7 +25229,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053767"
+"hammerid" "5078156"
 }
 {
 "angles" "-0 180 0"
@@ -25242,7 +25253,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053786"
+"hammerid" "5078175"
 }
 {
 "origin" "-3279.69 1317 -592"
@@ -25259,7 +25270,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 180 0"
 "classname" "info_particle_system"
-"hammerid" "5053794"
+"hammerid" "5078183"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto49"
@@ -25277,7 +25288,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 -75 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053796"
+"hammerid" "5078185"
 "OnDetonate" "bombtemplate01-InstanceAuto49ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto49PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto49PlaySound15-1"
@@ -25291,7 +25302,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto49"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053809"
+"hammerid" "5078198"
 }
 {
 "angles" "-0 -75 0"
@@ -25315,7 +25326,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053821"
+"hammerid" "5078210"
 }
 {
 "angles" "-0 -75 0"
@@ -25339,7 +25350,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053840"
+"hammerid" "5078229"
 }
 {
 "origin" "-4070.07 2187.96 -514"
@@ -25356,7 +25367,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -75 0"
 "classname" "info_particle_system"
-"hammerid" "5053848"
+"hammerid" "5078237"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto50"
@@ -25374,7 +25385,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 30.5 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053850"
+"hammerid" "5078239"
 "OnDetonate" "bombtemplate01-InstanceAuto50ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto50PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto50PlaySound15-1"
@@ -25388,7 +25399,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto50"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053863"
+"hammerid" "5078252"
 }
 {
 "angles" "-0 30.5 0"
@@ -25412,7 +25423,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053875"
+"hammerid" "5078264"
 }
 {
 "angles" "-0 30.5 0"
@@ -25436,7 +25447,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053894"
+"hammerid" "5078283"
 }
 {
 "origin" "-4635.29 509.94 -497"
@@ -25453,7 +25464,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 30.5 0"
 "classname" "info_particle_system"
-"hammerid" "5053902"
+"hammerid" "5078291"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto51"
@@ -25471,7 +25482,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 -148 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053904"
+"hammerid" "5078293"
 "OnDetonate" "bombtemplate01-InstanceAuto51ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto51PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto51PlaySound15-1"
@@ -25485,7 +25496,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto51"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053917"
+"hammerid" "5078306"
 }
 {
 "angles" "-0 -148 0"
@@ -25509,7 +25520,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053929"
+"hammerid" "5078318"
 }
 {
 "angles" "-0 -148 0"
@@ -25533,7 +25544,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053948"
+"hammerid" "5078337"
 }
 {
 "origin" "-2025.13 4400.69 -465"
@@ -25550,7 +25561,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -148 0"
 "classname" "info_particle_system"
-"hammerid" "5053956"
+"hammerid" "5078345"
 }
 {
 "targetname" "snowman_bomb01-InstanceAuto52"
@@ -25568,7 +25579,7 @@ Revision: 10
 "damage" "150"
 "angles" "-0 -136 0"
 "classname" "tf_generic_bomb"
-"hammerid" "5053958"
+"hammerid" "5078347"
 "OnDetonate" "bombtemplate01-InstanceAuto52ForceSpawn15-1"
 "OnDetonate" "bombsound01-InstanceAuto52PlaySound0-1"
 "OnDetonate" "bombsound_reappear01-InstanceAuto52PlaySound15-1"
@@ -25582,7 +25593,7 @@ Revision: 10
 "targetname" "bombtemplate01-InstanceAuto52"
 "spawnflags" "3"
 "classname" "point_template"
-"hammerid" "5053971"
+"hammerid" "5078360"
 }
 {
 "angles" "-0 -136 0"
@@ -25606,7 +25617,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5053983"
+"hammerid" "5078372"
 }
 {
 "angles" "-0 -136 0"
@@ -25630,7 +25641,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5054002"
+"hammerid" "5078391"
 }
 {
 "origin" "-2589.84 3054.24 -386"
@@ -25647,7 +25658,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -136 0"
 "classname" "info_particle_system"
-"hammerid" "5054010"
+"hammerid" "5078399"
 }
 {
 "origin" "904.293 3959.83 -396"
@@ -25664,7 +25675,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 105 0"
 "classname" "info_particle_system"
-"hammerid" "5054250"
+"hammerid" "5078639"
 }
 {
 "model" "*161"
@@ -25673,7 +25684,7 @@ Revision: 10
 "origin" "904.293 3959.83 -392"
 "angles" "-0 105 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5054207"
+"hammerid" "5078596"
 }
 {
 "model" "*162"
@@ -25684,7 +25695,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 105 0"
 "classname" "trigger_ignite"
-"hammerid" "5054238"
+"hammerid" "5078627"
 }
 {
 "angles" "-0 105 0"
@@ -25708,7 +25719,7 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5054321"
+"hammerid" "5078710"
 }
 {
 "origin" "1400.29 3639.83 -396"
@@ -25725,7 +25736,7 @@ Revision: 10
 "cpoint1_parent" "0"
 "angles" "-0 -165 0"
 "classname" "info_particle_system"
-"hammerid" "5054561"
+"hammerid" "5078950"
 }
 {
 "model" "*163"
@@ -25734,7 +25745,7 @@ Revision: 10
 "origin" "1400.29 3639.83 -392"
 "angles" "-0 -165 0"
 "classname" "trigger_ignite_arrows"
-"hammerid" "5054518"
+"hammerid" "5078907"
 }
 {
 "model" "*164"
@@ -25745,7 +25756,7 @@ Revision: 10
 "burn_duration" "5"
 "angles" "-0 -165 0"
 "classname" "trigger_ignite"
-"hammerid" "5054549"
+"hammerid" "5078938"
 }
 {
 "angles" "-0 -165 0"
@@ -25769,6 +25780,6 @@ Revision: 10
 "fadeinsecs" "0"
 "cspinup" "0"
 "classname" "ambient_generic"
-"hammerid" "5054632"
+"hammerid" "5079021"
 }
  

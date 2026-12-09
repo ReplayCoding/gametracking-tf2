@@ -1,0 +1,14 @@
+"LightmappedGeneric"
+{
+	"$baseTexture" "pl_sawtooth/patch_base_001"
+//	"$baseTexture" "wood/wood_beam03"
+	"$surfaceprop" "wood"
+	"%keywords" "tf"
+
+	"$detail" "overlays/detail006"
+	"$detailscale" "1"
+	"$detailblendmode" "0"
+	"$detailblendfactor" "2.5"
+
+	"$color" "{ 180 125 108 }"
+}

@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/maps/pl_permafrost/water/water_powerhouse_-1856_-5120_-800.vmt"
+	"insert"
+	{
+		"$waterdepth"		"48"
+	}
+}

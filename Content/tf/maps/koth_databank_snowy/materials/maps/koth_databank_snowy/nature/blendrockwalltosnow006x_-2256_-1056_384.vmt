@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/NATURE/BLENDROCKWALLTOSNOW006X.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/koth_databank_snowy/c-2256_-1056_384"
+	}
+}

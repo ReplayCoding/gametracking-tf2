@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/maps/cp_outpost/water/water_2fort_-2624_2752_256.vmt"
+	"insert"
+	{
+		"$waterdepth"		"8"
+	}
+}

@@ -1,0 +1,58 @@
+"VertexlitGeneric"
+{
+	"$basetexture" 		"models/workshop/player/items/all_class/potato_gear_silver/potato_gear_animation_silver"
+	"$bumpmap"		"models/workshop/player/items/all_class/potato_gear_bronze/potato_gear_animation_normal"
+	"$phong"			"1"
+	"$phongexponent"		"10.000000"
+	"$phongboost"		"6.000000"
+	"$phongfresnelranges"	"[.25 .5 1]"
+	$phongalbedotint		"1"
+	"$cloakPassEnabled"	"1"
+	"$colortint_base"		"{ 255 255 255 }"
+	"$colortint_tmp"		"[0 0 0]"
+	"$yellow"		"0"
+//	$translucent 		1
+	//$additive 		1
+//	$vertexalpha 		1
+//	$vertexcolor 		1
+	$alphatest		1
+
+	"$detail"			"models/workshop/player/items/all_class/potato_gear_silver/potato_gear_animation_silver_red_illum"
+	"$detailscale"		"[ 1 1 ]"
+	"$detailblendfactor"		"5"
+	"$detailblendmode"		"2"
+
+	"Proxies"
+	{
+		"invis"
+		{
+		}
+		"TextureScroll"
+		{
+			"texturescrollvar" "$basetexturetransform"
+
+			"texturescrollrate" -.4
+			"texturescrollangle" 0
+		}
+		"ItemTintColor"
+		{
+			"resultVar"	"$colortint_tmp"
+		}
+		"SelectFirstIfNonZero"
+		{
+			"srcVar1"		"$colortint_tmp"
+			"srcVar2"		"$colortint_base"
+			"resultVar"	"$color2"
+		}
+		"YellowLevel"
+		{
+			"resultVar"	"$yellow"
+		}
+		"Multiply"
+		{
+			"srcVar1"		"$color2"
+			"srcVar2"		"$yellow"
+			"resultVar"	"$color2"
+		}
+	}
+}

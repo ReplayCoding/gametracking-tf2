@@ -1,0 +1,52 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"models/workshop/player/items/all_class/potato_creator/potato_creator_meme_rgb"
+	"$lightwarptexture"		"models/player/pyro/pyro_lightwarp"
+	"$phong"		"1"
+	"$phongexponent"		"5.000000"
+	"$phongboost"		"1.000000"
+	"$phongfresnelranges"		"[.25 .5 1]"
+	"$rimlight"		"1"
+	"$rimlightexponent"		"4.000000"
+	"$rimlightboost"		"1.000000"
+	"$color2"		"{ 255 255 255 }"
+	"$bumpmapalphaphongmask"		"1"
+	"$cloakPassEnabled"		"1"
+	"$detail"		"models/workshop/player/items/all_class/potato_creator/potato_creator_meme_rgb"
+	"$detailscale"		"1"
+	"$detailblendfactor"		"1"
+	"$detailblendmode"		"5"
+	"$yellow"		"0"
+	">=DX90"
+	{
+		"$selfillum"		"0"
+	}
+	"proxies"
+	{
+		"invis"
+		{
+		}
+		"YellowLevel"
+		{
+			"resultVar"		"$yellow"
+		}
+		"Equals"
+		{
+			"srcVar1"		"$yellow"
+			"resultVar"		"$color2"
+		}
+
+		"TextureScroll"
+		{
+			"textureScrollVar" "$basetexturetransform"
+			"textureScrollRate" ".15"
+			"textureScrollAngle" "0"
+		}
+		"TextureScroll"
+		{
+			"textureScrollVar" "$detailtexturetransform"
+			"textureScrollRate" ".15"
+			"textureScrollAngle" "0"
+		}
+	}
+}

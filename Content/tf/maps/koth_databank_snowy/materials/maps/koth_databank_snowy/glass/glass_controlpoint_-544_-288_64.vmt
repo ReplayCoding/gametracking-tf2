@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/GLASS/GLASS_CONTROLPOINT.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/koth_databank_snowy/c-544_-288_64"
+	}
+}

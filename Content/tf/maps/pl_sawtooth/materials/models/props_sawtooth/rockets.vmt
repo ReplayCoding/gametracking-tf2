@@ -1,0 +1,16 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/props_sawtooth/props_sawtooth_rockets_diffuse"
+	"$bumpmap" "models/props_sawtooth/props_sawtooth_rockets_normal"
+	"$phongexponenttexture" "models/props_sawtooth/props_sawtooth_rockets_expmask"
+	$basemapalphaphongmask 0
+	$phong 1
+	$phongexponent			8
+	$phongboost				12.0
+	$phongfresnelranges		"[0 0.5 1]"
+	$rimlight               1
+	$rimlightexponent       4
+	$rimlightboost          2
+	$rimmask 1
+	$lightwarptexture models/buildables/sentry1/sentry1_lightwarp.vtf
+}

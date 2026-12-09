@@ -11614,3 +11614,413 @@
 		"wave" "vo/taunts/pyro/pyro_taunt_flip_fun_11.mp3"
 	}
 }
+
+//TEX SUPPORT VOICELINES
+
+"tex_support_voice_intro"
+
+{
+
+"channel" "CHAN_VOICE"
+"volume" "VOL_NORM"
+"pitch" "PITCH_NORM"
+"soundlevel" "SNDLVL_95dB"
+"rndwave"
+
+{
+"wave" "vo/engineer_meleedare01.mp3"
+"wave" "vo/taunts/engy/eng_taunt_int_02.mp3"
+"wave" "vo/taunts/engy/eng_taunt_int_05.mp3"
+"wave" "vo/taunts/engy/eng_taunt_int_12.mp3"
+}
+
+}
+
+
+"tex_support_voice_coffee_A"
+
+{
+
+"channel" "CHAN_VOICE"
+"volume" "VOL_NORM"
+"pitch" "PITCH_NORM"
+"soundlevel" "SNDLVL_95dB"
+"rndwave"
+
+{
+"wave" "vo/taunts/engy/eng_guzzle_03.mp3"
+}
+
+}
+
+"tex_support_voice_coffee_B"
+
+{
+
+"channel" "CHAN_VOICE"
+"volume" "VOL_NORM"
+"pitch" "PITCH_NORM"
+"soundlevel" "SNDLVL_95dB"
+"rndwave"
+
+{
+"wave" "vo/taunts/engy/eng_taunt_flip_end_04.mp3"
+"wave" "vo/taunts/engy/eng_taunt_flip_end_01.mp3"
+"wave" "vo/taunts/engy/eng_taunt_flip_fun_01.mp3"
+"wave" "vo/compmode/cm_engie_summary_callout_05.mp3"
+"wave" "vo/taunts/engy/eng_taunt_head_end_07.mp3"
+}
+
+}
+
+"tex_support_voice_error_A"
+
+{
+
+"channel" "CHAN_VOICE"
+"volume" "VOL_NORM"
+"pitch" "PITCH_NORM"
+"soundlevel" "SNDLVL_95dB"
+"rndwave"
+
+{
+"wave" "vo/engineer_painsharp02.mp3"
+"wave" "vo/engineer_painsharp08.mp3"
+"wave" "vo/engineer_negativevocalization03.mp3"
+}
+
+}
+
+"tex_support_voice_error_B"
+
+{
+
+"channel" "CHAN_VOICE"
+"volume" "VOL_NORM"
+"pitch" "PITCH_NORM"
+"soundlevel" "SNDLVL_95dB"
+"rndwave"
+
+{
+"wave" "vo/engineer_negativevocalization10.mp3"
+"wave" "vo/engineer_negativevocalization11.mp3"
+"wave" "vo/engineer_gunslingertriplepunchfinal03.mp3"
+}
+
+}
+
+"tex_support_voice_error_C"
+
+{
+
+"channel" "CHAN_VOICE"
+"volume" "VOL_NORM"
+"pitch" "PITCH_NORM"
+"soundlevel" "SNDLVL_95dB"
+"rndwave"
+
+{
+"wave" "vo/engineer_laughevil01.mp3"
+"wave" "vo/engineer_cheers03.mp3"
+"wave" "vo/engineer_gunslingerpunch02.mp3"
+}
+
+}
+
+"tex_support_voice_outro"
+
+{
+
+"channel" "CHAN_VOICE"
+"volume" "VOL_NORM"
+"pitch" "PITCH_NORM"
+"soundlevel" "SNDLVL_95dB"
+"rndwave"
+
+{
+"wave" "vo/compmode/cm_engie_matchwon_03.mp3"
+"wave" "vo/compmode/cm_engie_matchwon_06.mp3"
+}
+
+}
+
+//SOUND EFFECTS (Keyboard sounds are from HL2, they worked fine on my end but please let us know if there are any issues)
+
+"tex_support_keyboard_single"
+
+{
+"channel" "CHAN_STATIC"
+"volume" "0.40000"
+"pitch" "PITCH_NORM"
+"soundlevel" "SNDLVL_95dB"
+"rndwave"
+
+{
+"wave" "items/taunts/tex_support/keyboard1_clicks.wav"
+"wave" "items/taunts/tex_support/keyboard2_clicks.wav"
+"wave" "items/taunts/tex_support/keyboard3_clicks.wav"
+"wave" "aitems/taunts/tex_support/keyboard4_clicks.wav"
+"wave" "items/taunts/tex_support/keyboard5_clicks.wav"
+"wave" "items/taunts/tex_support/keyboard6_clicks.wav"
+}
+}
+
+"tex_support_keyboard_1second"
+
+{
+"channel" "CHAN_STATIC"
+"volume" "0.40000"
+"pitch" "PITCH_NORM"
+"soundlevel" "SNDLVL_95dB"
+"rndwave"
+
+{
+"wave" "items/taunts/tex_support/keyboard_fast1_1second.wav"
+"wave" "items/taunts/tex_support/keyboard_fast2_1second.wav"
+"wave" "items/taunts/tex_support/keyboard_fast3_1second.wav"
+}
+}
+
+"tex_support_keyboard_enter"
+
+{
+"channel" "CHAN_STATIC"
+"volume" "0.40000"
+"pitch" "PITCH_NORM"
+"soundlevel" "SNDLVL_95dB"
+"rndwave"
+
+{
+"wave" "items/taunts/tex_support/keyboard7_clicks_enter.wav"
+}
+}
+
+"tex_support_error_screen"
+
+{
+"channel" "CHAN_STATIC"
+"volume" "0.5"
+"pitch" "90, 110"
+"soundlevel" "SNDLVL_74dB"
+"wave" "replay/cameracontrolerror.wav"
+}
+
+
+"scout_taunt_the_easy_breeze_yawn"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/taunts/scout/scout_taunt_nun_65.mp3"
+  "wave"			"vo/taunts/scout/scout_taunt_nun_71.mp3"
+  "wave"			"vo/taunts/scout/scout_taunt_nun_63.mp3"
+}
+"scout_taunt_the_easy_breeze_laugh"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/scout_laughevil03.mp3"
+  "wave"			"vo/scout_laughevil01.mp3"
+}
+
+"sniper_taunt_the_easy_breeze"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/sniper_domination03.mp3"
+  "wave"			"vo/sniper_domination04.mp3"
+  "wave"			"vo/sniper_domination08.mp3"
+  "wave"			"vo/sniper_domination20.mp3"
+}
+"sniper_taunt_the_easy_breeze_yawn"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/sniper_negativevocalization04.mp3"
+}
+
+
+"soldier_taunt_the_easy_breeze_yawn"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/taunts/soldier/taunt_soldier_coffee_5_coffee_ahh.mp3"
+}
+"soldier_taunt_the_easy_breeze"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/taunts/soldier_taunts14.mp3"
+  "wave"			"vo/taunts/soldier_taunts06.mp3"
+  "wave"			"vo/taunts/soldier_taunts15.mp3"
+  "wave"			"vo/taunts/soldier_taunts02.mp3"
+  "wave"			"vo/taunts/soldier_taunts05.mp3"
+}
+
+"demo_taunt_the_easy_breeze_yawn"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/taunts/demo/taunt_demo_flip_neg_02.mp3"
+}
+"demo_taunt_the_easy_breeze"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/toughbreak/demo_quest_complete_easy_02.mp3"
+  "wave"			"vo/toughbreak/demo_quest_complete_easy_04.mp3"
+  "wave"			"vo/demoman_cheers05.mp3"
+  "wave"			"vo/compmode/cm_demo_matchwon_04.mp3"
+}
+
+
+"medic_taunt_the_easy_breeze_yawn"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/medic_autodejectedtie05.mp3"
+}
+"medic_taunt_the_easy_breeze"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/medic_specialcompleted12.mp3"
+  "wave"			"vo/medic_specialcompleted11.mp3"
+  "wave"			"vo/medic_specialcompleted09.mp3"
+  "wave"			"vo/medic_specialcompleted03.mp3"
+}
+
+
+"heavy_taunt_the_easy_breeze_yawn"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/heavy_autodejectedtie03.mp3"
+}
+"heavy_taunt_the_easy_breeze"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/heavy_domination07.mp3"
+  "wave"			"vo/heavy_domination14.mp3"
+  "wave"			"vo/heavy_domination18.mp3"
+}
+
+
+"pyro_taunt_the_easy_breeze_yawn"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/taunts/pyro/pyro_taunt_ballon_06.wav"
+}
+"pyro_taunt_the_easy_breeze"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/taunts/pyro_taunts01.wav"
+}
+
+
+"spy_taunt_the_easy_breeze_yawn"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/spy_negativevocalization01.mp3"
+}
+"spy_taunt_the_easy_breeze"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/toughbreak/spy_quest_complete_easy_03.mp3"
+  "wave"			"vo/toughbreak/spy_quest_complete_easy_02.mp3"
+  "wave"			"vo/toughbreak/spy_quest_complete_easy_07.mp3"
+}
+
+
+"engineer_taunt_the_easy_breeze_yawn"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/taunts/engy/eng_guzzle_05.mp3"
+}
+"engineer_taunt_the_easy_breeze"
+{
+  "channel"			"CHAN_VOICE"
+  "volume"			"VOL_NORM"
+  "pitch"			"PITCH_NORM"
+  "soundlevel"			"SNDLVL_95dB"
+  "wave"			"vo/taunts/engineer_taunts01.mp3"
+  "wave"			"vo/taunts/engineer_taunts02.mp3"
+  "wave"			"vo/taunts/engineer_taunts05.mp3"
+  "wave"			"vo/taunts/engineer_taunts03.mp3"
+}
+
+
+"taunt_get_well_soon_medic_A"
+{
+"channel" "CHAN_VOICE"
+"volume" "VOL_NORM"
+"pitch" "PITCH_NORM"
+"soundlevel" "SNDLVL_95dB"
+"rndwave"
+{
+"wave" "vo/medic_specialcompleted01.mp3"
+"wave" "vo/medic_mvm_wave_end04.mp3"
+"wave" "vo/medic_mvm_wave_end05.mp3"
+"wave" "vo/medic_specialcompleted08.mp3"
+"wave" "vo/medic_jeers02.mp3"
+"wave" "vo/medic_autodejectedtie01.mp3"
+}
+}
+
+
+"taunt_get_well_soon_medic_B"
+{
+"channel" "CHAN_VOICE"
+"volume" "VOL_NORM"
+"pitch" "PITCH_NORM"
+"soundlevel" "SNDLVL_95dB"
+"rndwave"
+{
+"wave" "vo/medic_laughshort03.mp3"
+"wave" "vo/medic_autodejectedtie05.mp3"
+"wave" "vo/medic_autodejectedtie04.mp3"
+"wave" "misc/null.wav"
+}
+}
+
+
+

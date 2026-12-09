@@ -2201,6 +2201,8 @@ fdopen@GLIBC_2.2.5
 fdopendir@GLIBC_2.4
 fflush@GLIBC_2.2.5
 fileno@GLIBC_2.2.5
+fmod@GLIBC_2.2.5
+fmodf@GLIBC_2.2.5
 fopen64@GLIBC_2.2.5
 fopen@GLIBC_2.2.5
 fprintf@GLIBC_2.2.5
@@ -2292,6 +2294,7 @@ realpath@GLIBC_2.3
 remove@GLIBC_2.2.5
 rename@GLIBC_2.2.5
 rmdir@GLIBC_2.2.5
+round@GLIBC_2.2.5
 scandir@GLIBC_2.2.5
 sched_yield@GLIBC_2.2.5
 secure_getenv@GLIBC_2.17
@@ -2306,6 +2309,8 @@ sinf@GLIBC_2.2.5
 sleep@GLIBC_2.2.5
 snprintf@GLIBC_2.2.5
 sprintf@GLIBC_2.2.5
+sqrt@GLIBC_2.2.5
+sqrtf@GLIBC_2.2.5
 statvfs@GLIBC_2.2.5
 stderr@GLIBC_2.2.5
 stdin@GLIBC_2.2.5

@@ -1,0 +1,11 @@
+"LightmappedGeneric" {
+	"$baseTexture" "glass/glass_controlpoint"
+	"$surfaceprop" "glass"
+	"$translucent" "1"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "0.5"
+	"$envmapcontrast" "0"
+//	"$envmapsaturation" "1"
+	$envmapmask "glass/glass_controlpoint_mask"
+	"%keywords" "tf"
+}

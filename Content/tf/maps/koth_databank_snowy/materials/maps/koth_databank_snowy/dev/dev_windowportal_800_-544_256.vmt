@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/DEV/DEV_WINDOWPORTAL.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/koth_databank_snowy/c800_-544_256"
+	}
+}

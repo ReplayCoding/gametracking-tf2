@@ -1,0 +1,11 @@
+"patch"
+{
+	"include"		"materials/WATER/WATER_POWERHOUSE.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/pl_permafrost/c-1856_-5120_-800"
+		"Proxies"
+		{
+		}
+	}
+}

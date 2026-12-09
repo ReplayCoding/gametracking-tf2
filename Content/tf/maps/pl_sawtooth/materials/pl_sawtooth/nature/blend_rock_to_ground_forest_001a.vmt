@@ -1,0 +1,14 @@
+"WorldVertexTransition"
+{
+	"$basetexture" "Nature/dirtground010"
+//	"$basetexture2" "Nature/rockwall001forest"
+	"$basetexture2" "Nature/rockwall001_island"
+
+	"%tooltexture" "Nature/rockwall001forest"
+	"$blendmodulatetexture" "Nature/dirtground002_blendmask"
+	"$bumpmap" "Nature/rockwall001_normal"
+	"%keywords" "tf"
+	"$surfaceprop" "dirt"
+
+
+}

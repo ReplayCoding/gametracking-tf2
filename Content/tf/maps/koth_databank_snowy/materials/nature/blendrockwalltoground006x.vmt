@@ -1,0 +1,17 @@
+"WorldVertexTransition"
+{
+	"$basetexture" "Nature/rockwall006x"
+	"$basetexture2" "Nature/dirtground010"
+	"%tooltexture" "Nature/rockwall001forest"
+	"$blendmodulatetexture" "Nature/snowwall_blendmask"
+	"$bumpmap" "Nature/rockwall004_bump-ssbump_noalpha"
+	"$bumpmap2" "Nature/dirtground001_height-ssbump"
+	"$ssbump" "1"
+	"$surfaceprop" "rock"
+	"$surfaceprop2" "dirt"
+	// "$detail" "overlays/detail004"
+	// "$detailscale" "[2.1 4.2]"
+	// "$detailblendmode" "0"
+	// "$detailblendfactor" "1"
+	"%keywords" "tf"
+}

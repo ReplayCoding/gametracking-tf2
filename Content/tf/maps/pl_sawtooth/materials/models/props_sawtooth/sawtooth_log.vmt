@@ -1,0 +1,14 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/props_sawtooth/sawtooth_log_diffuse"
+	$basemapalphaphongmask 1
+	$phong 1
+	$phongexponent			8
+	$phongboost				0.0
+	$phongfresnelranges		"[0 0.5 1]"
+	$rimlight               1
+	$rimlightexponent       4
+	$rimlightboost          0.1
+	$rimmask 1
+	$lightwarptexture models/player/pyro/pyro_lightwarp.vtf
+}

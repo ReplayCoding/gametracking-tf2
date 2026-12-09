@@ -1,0 +1,20 @@
+"WorldVertexTransition"
+{
+	"$basetexture" "Nature/rockwall006x"
+	"$basetexture2" "Nature/snow_full001"
+	"%tooltexture" "Nature/rockwall001forest"
+//	"$blendmodulatetexture" "Nature/snowwall_blendmask"
+	"$blendmodulatetexture" "nature/rockwall006x_blendmodulate2"
+	"$bumpmap" "Nature/rockwall004_bump-ssbump_noalpha"
+	"$bumpmap2" "Nature/snow_full001_ssbump"
+	"$ssbump" "1"
+	"$normalmapalphaenvmapmask" 1
+	"$envmap" "env_cubemap"
+	"$surfaceprop" "rock"
+	"$surfaceprop2" "snow"
+	// "$detail" "overlays/detail004"
+	// "$detailscale" "[2.1 4.2]"
+	// "$detailblendmode" "0"
+	// "$detailblendfactor" "1"
+	"%keywords" "tf"
+}

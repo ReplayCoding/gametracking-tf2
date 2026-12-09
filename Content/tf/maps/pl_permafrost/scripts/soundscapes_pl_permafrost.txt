@@ -1,0 +1,173 @@
+"permafrost.InsideLab"
+{
+	"dsp"	"1"
+
+	"playlooping"
+	{
+		"volume"	".9"
+		"pitch"		"100"
+		"wave"		"ambient/atmosphere/underground_hall_loop1.wav"
+	}
+
+	"playlooping"
+	{
+		"volume"	".2"
+		"pitch"		"100"
+		"wave"		"ambient/lighthum.wav"
+	}
+
+	"playlooping"
+	{
+		"volume"	"0.1"
+		"pitch"		"100"
+		"wave"		"ambient/windwinterinside.wav"
+	}
+
+	"playrandom"
+	{
+		"time"		"10,20"
+		"volume"	"1"
+		"pitch"		"100"
+		"rndwave"
+		{			
+			"wave"		"ambient_mp3/shutter4.mp3"
+			"wave"		"ambient_mp3/shutter5.mp3"
+			"wave"		"ambient_mp3/shutter6.mp3"
+
+		}
+	}
+	
+	"playrandom"
+	{
+		"time"		"10,30"
+		"volume"	"0.25"
+		"pitch"		"100"
+		"rndwave"
+		{
+			"wave"		"ambient_mp3/wolf01.mp3"
+			"wave"		"ambient_mp3/wolf02.mp3"
+			"wave"		"ambient_mp3/wolf03.mp3"			
+		}
+	}
+}
+
+"permafrost.Inside"
+{
+	"dsp"	"1"
+
+	"playlooping"
+	{
+		"volume"	".75"
+		"pitch"		"100"
+		"wave"		"ambient/atmosphere/underground_hall_loop1.wav"
+	}
+
+	"playlooping"
+	{
+		"volume"	".45"
+		"pitch"		"100"
+		"wave"		"ambient/desert_wind.wav"
+	}
+
+	"playlooping"
+	{
+		"volume"	"0.5"
+		"pitch"		"100"
+		"wave"		"ambient/windwinterinside.wav" 
+	}
+
+	"playrandom"
+	{
+		"time"		"10,20"
+		"volume"	"1"
+		"pitch"		"100"
+		"rndwave"
+		{			
+			"wave"		"ambient_mp3/shutter4.mp3"
+			"wave"		"ambient_mp3/shutter5.mp3"
+			"wave"		"ambient_mp3/shutter6.mp3"
+
+		}
+	}
+	
+	"playrandom"
+	{
+		"time"		"10,30"
+		"volume"	"0.25"
+		"pitch"		"100"
+		"rndwave"
+		{
+			"wave"		"ambient_mp3/wolf01.mp3"
+			"wave"		"ambient_mp3/wolf02.mp3"
+			"wave"		"ambient_mp3/wolf03.mp3"			
+		}
+	}
+}
+
+
+"permafrost.Outside"
+{
+	"dsp"	"1"
+
+	"playlooping"
+	{
+		"volume"	".75"
+		"pitch"		"100"
+		"wave"		"ambient/desert_wind.wav"
+	}
+
+
+	"playlooping"
+	{
+		"volume"	"1"
+		"pitch"		"100"
+		"wave"		"ambient/lair/wind_elevated_area.wav"
+	}
+
+	"playlooping"
+	{
+		"volume"	"1"
+		"pitch"		"100"
+		"wave"		"ambient/lightwindcreaks.wav"
+	}
+
+	"playrandom"
+	{
+		"time"		"25,50"
+		"volume"	".25"
+		"pitch"		"90,110"
+		"rndwave"
+		{		
+			"wave"		"misc\wolf_howl_01.wav"
+			"wave"		"misc\wolf_howl_02.wav"
+			"wave"		"misc\wolf_howl_03.wav"
+		}
+	}
+
+	"playrandom"
+	{
+		"time"		"10,20"
+		"volume"	".50"
+		"pitch"		"100"
+		"rndwave"
+		{
+			"wave"		"ambient_mp3/owl3.mp3"
+			"wave"		"ambient_mp3/owl4.mp3"
+			"wave"		"ambient_mp3/owl4.mp3"
+			"wave"		"ambient_mp3/shutter4.mp3"
+			"wave"		"ambient_mp3/shutter5.mp3"
+			"wave"		"ambient_mp3/shutter6.mp3"
+			"wave"		"ambient/halloween/windgust_01.wav"
+			"wave"		"ambient/halloween/windgust_02.wav"
+			"wave"		"ambient/halloween/windgust_03.wav"
+			"wave"		"ambient/halloween/windgust_04.wav"
+			"wave"		"ambient/halloween/windgust_05.wav"
+			"wave"		"ambient/halloween/windgust_06.wav"
+			"wave"		"ambient/halloween/windgust_07.wav"
+			"wave"		"ambient/halloween/windgust_08.wav"
+			"wave"		"ambient/halloween/windgust_09.wav"
+			"wave"		"ambient/halloween/windgust_09.wav"			
+		}
+
+	}
+}

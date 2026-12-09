@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/GLASS/GLASSWINDOW005A_CHROME.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/cp_outpost/c-2240_-128_256"
+	}
+}

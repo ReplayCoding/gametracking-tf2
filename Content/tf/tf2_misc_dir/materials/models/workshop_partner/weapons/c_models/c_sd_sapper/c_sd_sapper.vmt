@@ -2,6 +2,7 @@
 {
 	"$baseTexture" "models/workshop_partner/weapons/c_models/c_sd_sapper/c_sd_sapper"
 	"$yellow" "0"
+	"$glowcolor" "1"
 
 	"$colortint_tmp" "[0 0 0]"
 	"$colortint_base" "{253 253 253}"  
@@ -61,6 +62,21 @@
    			"srcVar2" "$colortint_base"
    			"resultVar" "$color2"
   		}
+		"ModelGlowColor"
+		{
+			"resultVar" "$glowcolor"
+		}
+		"Equals"
+		{
+			"srcVar1" "$glowcolor"
+			"resultVar" "$selfillumtint"
+		}
+		"Multiply"
+		{
+			"srcVar1" "$color2"
+			"srcVar2" "$glowcolor"
+			"resultVar" "$color2"
+		}
 		"YellowLevel"
 		{
 			"resultVar" "$yellow"

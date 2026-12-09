@@ -1,0 +1,124 @@
+
+"ScoutLongFall"
+{
+    "channel"       "CHAN_VOICE"
+    "volume"        "VOL_NORM"
+    "pitch"         "PITCH_NORM"
+    "soundlevel"    "SNDLVL_150dB"
+
+    "rndwave"
+    {
+        "wave"      "vo/scout_sf12_falling01.mp3"
+        "wave"      "vo/scout_sf12_falling02.mp3"
+        "wave"      "vo/scout_sf12_falling03.mp3"
+    }
+}
+
+"SniperLongFall"
+{
+    "channel"       "CHAN_VOICE"
+    "volume"        "VOL_NORM"
+    "pitch"         "PITCH_NORM"
+    "soundlevel"    "SNDLVL_150dB"
+
+    "rndwave"
+    {
+        "wave"      "vo/sniper_sf13_scared03.mp3"
+    }
+}
+
+"SoldierLongFall"
+{
+    "channel"       "CHAN_VOICE"
+    "volume"        "VOL_NORM"
+    "pitch"         "PITCH_NORM"
+    "soundlevel"    "SNDLVL_150dB"
+
+    "rndwave"
+    {
+        "wave"      "vo/soldier_sf12_falling01.mp3"
+    }
+}
+
+"DemomanLongFall"
+{
+    "channel"       "CHAN_VOICE"
+    "volume"        "VOL_NORM"
+    "pitch"         "PITCH_NORM"
+    "soundlevel"    "SNDLVL_150dB"
+
+    "rndwave"
+    {
+        "wave"      "vo/demoman_sf12_falling01.mp3"
+    }
+}
+
+"MedicLongFall"
+{
+    "channel"       "CHAN_VOICE"
+    "volume"        "VOL_NORM"
+    "pitch"         "PITCH_NORM"
+    "soundlevel"    "SNDLVL_150dB"
+
+    "rndwave"
+    {
+        "wave"      "vo/medic_sf12_falling01.mp3"
+    }
+}
+
+"HeavyLongFall"
+{
+    "channel"       "CHAN_VOICE"
+    "volume"        "VOL_NORM"
+    "pitch"         "PITCH_NORM"
+    "soundlevel"    "SNDLVL_150dB"
+
+    "rndwave"
+    {
+        "wave"      "vo/heavy_scram2012_falling01.mp3"
+    }
+}
+
+"PyroLongFall"
+{
+    "channel"       "CHAN_VOICE"
+    "volume"        "VOL_NORM"
+    "pitch"         "PITCH_NORM"
+    "soundlevel"    "SNDLVL_150dB"
+
+    "rndwave"
+    {
+        "wave"      "vo/pyro_paincrticialdeath01.mp3"
+		"wave"      "vo/pyro_paincrticialdeath03.mp3"
+    }
+}
+
+"SpyLongFall"
+{
+    "channel"       "CHAN_VOICE"
+    "volume"        "VOL_NORM"
+    "pitch"         "PITCH_NORM"
+    "soundlevel"    "SNDLVL_150dB"
+
+    "rndwave"
+    {
+        "wave"      "vo/spy_sf12_falling01.mp3"
+		"wave"      "vo/spy_sf12_falling02.mp3"
+    }
+}
+
+"EngineerLongFall"
+{
+    "channel"       "CHAN_VOICE"
+    "volume"        "VOL_NORM"
+    "pitch"         "PITCH_NORM"
+    "soundlevel"    "SNDLVL_150dB"
+
+    "rndwave"
+    {
+        "wave"      "vo/engineer_paincrticialdeath01.mp3"
+		"wave"      "vo/engineer_paincrticialdeath02.mp3"
+		"wave"      "vo/engineer_paincrticialdeath05.mp3"
+		"wave"      "vo/engineer_paincrticialdeath06.mp3"
+    }
+}
