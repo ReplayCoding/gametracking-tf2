@@ -1726,7 +1726,6 @@
 "TF_TournamentMedal_Summer2027"	"Léto 2027"
 "TF_TournamentMedal_Autumn2027"	"Podzim 2027"
 "TF_TournamentMedal_Winter2027"	"Zima 2027"
-
 "TF_TournamentMedal_April2019"	"Duben 2019"
 
 "TF_TournamentMedal_Cup1"		"1. turnaj"
@@ -1871,7 +1870,6 @@
 "TF_TournamentMedal_AF_Highlander_Cup_2nd"			"AsiaFortress Highlander Cup 2nd Place"
 "TF_TournamentMedal_AF_Highlander_Cup_3rd"			"AsiaFortress Highlander Cup 3rd Place"
 "TF_TournamentMedal_AF_Highlander_Cup_Participant"	"AsiaFortress Highlander Cup Participant"
-																				   
 "TF_RETF2_EE22_6v6_Winner"					"RETF2 EE22 6v6 Winner"
 "TF_RETF2_EE22_6v6_Participant"				"RETF2 EE22 6v6 Participant"
 "TF_RETF2_EE22_4v4_Winner"					"RETF2 EE22 4v4 Winner"
@@ -2181,6 +2179,7 @@
 "TF_Medal_HugsTF_2017_Desc"		"Tuto medaili získali všichni, kdo podpořili charitu Hugs.tf 2017."
 "TF_Medal_HugsTF_2018"		"Heartfelt Hero" // ADD THE
 "TF_Medal_HugsTF_2018_Desc"		"Tuto medaili získali všichni, kdo podpořili charitu Hugs.tf 2018."
+"TF_Medal_HugsTF_2018_Desc"		"Awarded to those who contributed to or participated in the Hugs.tf 2018 charity event"
 "TF_Medal_HeartfeltHug_2023"		"Heartfelt Hug 2023" // ADD THE
 "TF_Medal_HeartfeltHug_2023_Desc"		"Kdysi dávno nám jeden moudrý člověk prozradil tajemství: jedno vřelé objetí denně zahání všechny problémy! Kdyby tak ale věděl, že ho vezmeme doslovně a spustíme globální objímací šílenství..."
 "TF_Medal_HeartfeltHero_2023"		"Heartfelt Hero 2023" // ADD THE
@@ -2459,7 +2458,6 @@
 "TF_TournamentMedal_RGLgg_6v6_Amateur_Participant"		"RGL.gg - Amateur Participant - 6v6"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Participant"		"RGL.gg - Newcomer Participant - 6v6"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Cup"				"RGL.gg - Newcomer Cup - 6v6"
-
 "TF_TournamentMedal_TitaniumTank_Participant_2017"	"Titanium Tank Participant 2017"
 "TF_TournamentMedal_TitaniumTank_Participant_2017_Desc"	"Odznak pro ty, kteří se nezalekli hord vraždících robotů a postavili se jim čelem. Dobrá práce! Uděleno všem účastníkům komunitních událostí v módu MvM pořádaných serverem Potato's MvM."
 
@@ -3679,9 +3677,6 @@
 "TF_TournamentMedal_Particle2_Staff"					"Particle Mayhem 2 - Staff"
 "TF_TournamentMedal_Particle2_Staff_Desc"				"Dost možná ten nejlepší budík, jaký člověk může mít."
 
-"TF_TournamentMedal_Painters_First"						"Painter's Workshop 1st Place Medal"
-"TF_TournamentMedal_Painters_Second"					"Painter's Workshop 2nd Place Medal"
-"TF_TournamentMedal_Painters_Third"						"Painter's Workshop 3rd Place Medal"
 "TF_TournamentMedal_Painters_Winner"					"Painter's Workshop Winner"
 "TF_TournamentMedal_Painters_Runner"					"Painter's Workshop Runner-up"
 "TF_TournamentMedal_Painters_Mooncrash_Desc"			"Medaile za nadpozemsky skvělý příspěvek do soutěže Operation Mooncrash 2026."
@@ -3892,7 +3887,6 @@
 "TF_Wearable_Wrap"					"Pelerína"
 "TF_Wearable_Crown"					"Koruna"
 "TF_Wearable_Jersey"				"Trikot"
-
 "TF_RobotPart_Type"	"Součástka z robota"
 "TF_CircuitBoard_Type"	"Plošný spoj"
 
@@ -5580,14 +5574,12 @@
 "arena_byre_authors"			"Anya „Idolon“ Spadin\nGavin „Equinoxo“ Sawford\nGuy „Gerbil“ Ross\nHellJumper\nKevin „Ravidge“ Brook\nMatt „Boylee“ Boyle\nSebastian „Seba“ Grus\nUmbratile\nRonin"
 "koth_probed_authors"			"Harlen „UEAKCrash“ Linke\nFissionMetroid101\nMiguel „BANG!“ Melara\nKevin „Ravidge“ Brook\nRonin"
 "cp_gorge_event_authors"		"Paul „puxorb“ Broxup"
-"cp_sunshine_event_authors"		"Rebecca „phi“ Ailes\nKimberly „iiboharz“ Riswick\nHarlen „UEAKCrash“ Linke"
 "koth_moonshine_event_authors"	"Josh „Hey You“ Harris\nHarlen „UEAKCrash“ Linke\nJake „Jukebox“ Jackubowski\nPsyke"
 "pl_millstone_event_authors"	"Tomi „ICS“ Uurainen"
 "pl_snowycoast_authors"			"E-Arkham\nFissionMetroid101"
 "cp_vanguard_authors"			"Maxime „Mimas Torres“ Dupuis\nKevin „Ravidge“ Brook\nGavin „Equinoxo“ Sawford"
 "ctf_landfall_authors"			"Andrew „Dr. Spud“ Thompson\nFay L. „nineaxis“ Fabry\nMark „Shmitz“ Major"
 "koth_highpass_authors"			"Yannick „Bloodhound“ Milhahn\n„Psy“\nJesús „Drawer“ Vera"
-"cp_sunshine_authors"		"Rebecca „phi“ Ailes\nKimberly „iiboharz“ Riswick\nSebastian Grus\nMellowretro\nTim „SediSocks“ Brown Lees"
 "cp_metalworks_authors"		"Ian „Scorpio Uprising“ Cuslidge"
 "pl_swiftwater_final1_authors"	"Aaron „Schwa“ McCallen\nLemon"
 "koth_maple_ridge_event_authors"	"Sammy „Berry“ Bunting\nTheo „TheoF114“ Fletcher"
@@ -5628,7 +5620,6 @@
 "koth_sawmill_event_authors"	"Eric „erk“ Browning\nAeon „Void“ Bollig\nJuniper\nAlex „FGD5“ Stewart"
 "ctf_helltrain_event_authors"	"Matthew „Panckakebro“ Hiller\nElián „iron“ Rodríguez\nPhe\nDenis „xB33“ Varchulik\nRyan „Chill“ Foy\nCaleb „Pixenal“ Dawson\nWilliam „Cheesypuff“ Bartley-Bolster\nBattoign\nBailey „Glitch2“ Hodges\nEmNudge\nOliver „OverPovered“ Pennanen\nJames „Piratefoodog“ Russell"
 "plr_hacksaw_event_authors"		"Liam „Diva Dan“ Moffitt\nViscaedis\nAl „Square“ Rodgers\nE-Arkham\nSeb „Tianes“ Necula\nBenjamin „blaholtzen“ Blåholtz\nAeon „Void“ Bollig\nJuniper\nAlex „FGD5“ Stewart"
-"ctf_crasher_authors"			"Lauren „Yrrzy“ Godfrey\nAse „pont“ Kirkham\nLiam „Diva Dan“ Moffitt\nBenjamin „Benjamoose“ Rudman\nKimberly „iiboharz“ Riswick\nFreyja"
 "pl_sludgepit_event_authors"	"SirPontus\nMichał „AsG_Alligator“ Byczko\nWalter „Waffe“ Grönholm\nAlex „Rexy“ Kreeger"
 "cp_spookeyridge_authors"		"Harlen „UEAKCrash“ Linke\nJoshua „HeyYou“ Harris\nSeth „xzzy“ Graham\nPearForceOne\nFissionMetroid101\nAl „Square“ Rodgers\nLiam „Diva Dan“ Moffitt"
 "cp_frostwatch_authors"			"Elián „iron“ Rodríguez\nRyan „Chill“ Foy\nTristan „Alox“ Haguet\nBattoign\nLouie „bakscratch“ Turner"
@@ -5641,8 +5632,6 @@
 "pl_phoenix_authors"			"Evan „Defcon“ LeBlanc\nLiam „Diva Dan“ Moffitt\nNickolas „KrazyZark“ Fenech\nNeal „Blade x64“ Smart\nStuffy360"
 "pl_cashworks_authors"			"Wojciech „eerieone“Michalak\nMoritz „moe012“ Horn\nSean „Artesia“ Pennock"
 "pl_venice_authors"				"JimWood\nTanookiSuit3"
-"cp_reckoner_authors"			"Bec „phi“ Ailes\nKimberly „iiboharz“ Riswick\nFreyja\nE-Arkham\nMaxime „Fubar“ Dupuis\nZoey Smith\nJen „NeoDement“ Burnett\nAl „Square“ Rodgers\n'Rito\nAlex „Rexy“ Kreeger\nSebastian Grus"
-"cp_sulfur_authors"				"Freyja\nE-Arkham\nSarexicus\n'Rito\ndonhonk\nKimberly „iiboharz“ Riswick\nLauren „Yrrzy“ Godfrey\nMaxime „Fubar“ Dupuis"
 "cp_hardwood_final_authors"		"Ben „Squishy“ Dowman\nEmil Sharafeev\nFaye\nPuinguin \nLiam „Diva Dan“ Moffitt\nE-Arkham\nRoman „FanCyy“ Malashkevich"
 "ctf_pelican_peak_authors"		"Chris „Another Bad Pun“ Williams\nBec „phi“ Ailes\nJames „chin“ Hayes\nEric „erk“ Browning\nLiam „Diva Dan“ Moffitt\nStuffy360\nAeon „Void“ Bollig\nNickolas „KrazyZark“ Fenech\nEmil Sharafeev"
 "pd_selbyen_authors"			"Joel „zythe_“ Morscher\nRhafael „Rhamkin“ Oliveira\nAlex „FGD5“ Stewart\nBenjamin „blaholtzen“ Blåholtz\nMatthew „MegapiemanPHD“ Simmons\nLo-fi Longcat"
@@ -5697,9 +5686,7 @@
 "vsh_maul_authors"				"Matthew Scott „MegapiemanPHD“ Simmons\nBrandon „Bonk Nickeltoon“ Koller\nSzabó „Maxxy“ Attila\nPatrick „Zeus“ Hennessy\nLizard Of Oz\nStuffy360\nJames Jameson\nPhe\nMattie Konig\nAlex „FGD5“ Stewart\nMaksim „Velly“ Streltsov\nJason „Yaki“ Herman\nJesse „Custard1“ Budd\nJoaquim „JPRAS“ Silva\nSamuel „ChargingTurnip“ Turner\nAlex „Lacry“ Couto\nJames „McGuinnsBook“ McGuinn\nTorkil „TheLazerSofa“ Malvik Bidtnes\nSky"
 "pl_citadel_authors"			"Evan „Defcon“ LeBlanc\nNickolas „KrazyZark“ Fenech\nSarexicus\nFreyja\nFicool2"
 "pl_aquarius_authors"			"Alien31\nAndrew „Bengali Hedgehog“ Mishchuk\nChristoph „Gadget“ Manschitz\nDansky\nLogan „Cipherlock“ Eaton\nLucky\nMitchell „AltraNade“ Leyte\nNeal „Blade x64“ Smart\nSzabó „Maxxy“ Attila\nTorkil „TheLazerSofa“ Malvik Bidtnes\nMaxime „Fubar“ Dupuis"
-"cp_fulgur_authors"				"Michał „AsG_Alligator“ Byczko\nAeon „Void“ Bollig\nKimberly „iiboharz“ Riswick\nAlex „Rexy“ Kreeger\nJuniper\nBerry\nMaxime „Fubar“ Dupuis"
 "cp_cargo_authors"				"Phe\nJoel „zythe_“ Morscher\nIlija „Potat Master“ Radošević\nChristoph „Gadget“ Manschitz\nFreyja\nAlex „FGD5“ Stewart\nBenjamin „blaholtzen“ Blåholtz\nSonoma „Sono“ Bryer"
-"cp_conifer_authors"			"Michał „AsG_Alligator“ Byczko\nAeon „Void“ Bollig\nKimberly „iiboharz“ Riswick\nIvan „Crowbar“ Sokolov\nEArkham\nAlex „MaccyF“ MacFarquhar\nMaxime „Fubar“ Dupuis"
 "koth_boardwalk_authors"		"Aeon „Void“ Bollig\nJuniper\nCody „MasterGir“ Littlefield\nLiam „Diva Dan“ Moffitt\nFreyja\nZoey\nBenjamin „blaholtzen“ Blåholtz"
 "koth_blowout_authors"			"Joel „zythe_“ Morscher\nPhe\nAlex „FGD5“ Stewart\nBenjamin „blaholtzen“ Blåholtz\nLothudus\nMitchell „AltraNade“ Leyte"
 "koth_mannhole_authors"			"Harlen „UEAKCrash“ Linke\nAeon „Void“ Bollig\nBenjamin „blaholtzen“ Blåholtz\nAlex „FGD5“ Stewart\nAl „Square“ Rodgers\nNorman „Mikusch“ Masanek\nJuniper\ndonhonk\nFreyja"
@@ -5727,7 +5714,6 @@
 "koth_trainsawlaser_authors"	"Harlen „UEAKCrash“ Linke\nAeon „Void“ Bollig\nficool2\nBen „UEAKSpearmint“ Lombard\nFissionMetroid101\nJuniper\nFreyja"
 "ctf_medi_evil_authors"			"Tristan „Alox“ Haguet\nChristoph „Gadget“ Manschitz\nAeon „Void“ Bollig\nFreyja"
 "cp_wildcat_event_authors"		"Cin „Cincomma“ Lupus\nMadelyn Mâché\nIshmael „I dinne ken“ Norman\nPatrik „Nat-Tea“ Naplava\nLiam „Diva Dan“ Moffitt"
-
 "TF_YourStats"					"Tvoje statistiky"
 "TF_DuckPromoList"				"– Kosmetický předmět pro všechny herní třídy s 11 styly\n– Zaznamenává tvoje statistiky získané během události End of the Line\n– Odemyká žebříčky, díky kterým můžeš soutěžit se svými přáteli\n– Zakoupením podpoříš komunitní tvůrce aktualizace End of the Line"
 "TF_GetDucky"					"Rozjeď to"
@@ -5882,7 +5868,6 @@
 "TF_MapToken_GorgeEvent_AdText"	"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Gorge Event"
 "TF_Map_SunshineEvent"			"Sinshine"
 "TF_MapToken_SunshineEvent"		"Známka mapy – Sinshine"
-"TF_MapToken_SunshineEvent_Desc"	"Mapa módu Control Point\n\nVytvořili ji Rebecca „phi“ Ailes, Kimberly „iiboharz“ Riswick a Harlen „UEAKCrash“ Linke\n\nZakoupením tohoto předmětu podpoříš přímo tvůrce mapy Sinshine. Podpoř je ještě dnes!"
 "TF_MapToken_SunshineEvent_AdText"	"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Sinshine"
 "TF_Map_MoonshineEvent"				"Moonshine Event"
 "TF_MapToken_MoonshineEvent"		"Známka mapy – Moonshine Event"
@@ -5910,7 +5895,6 @@
 "TF_MapToken_Highpass_AdText"		"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Highpass"
 "TF_Map_Sunshine"					"Sunshine"
 "TF_MapToken_Sunshine"				"Známka mapy – Sunshine"
-"TF_MapToken_Sunshine_Desc"			"Mapa módu Control Point\n\nVytvořili ji Rebecca „phi“ Ailes, Kimberly „iiboharz“ Riswick, Sebastian Grus, Mellowretro a Tim „SedimentarySocks“ BL\n\nZakoupením tohoto předmětu podpoříš přímo tvůrce mapy Sunshine. Podpoř je ještě dnes!"
 "TF_MapToken_Sunshine_AdText"		"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Sunshine"
 "TF_Map_Metalworks"					"Metalworks"
 "TF_MapToken_Metalworks"			"Známka mapy – Metalworks"
@@ -6074,7 +6058,6 @@
 "TF_MapToken_Bonesaw_AdText"		"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Bonesaw"
 "TF_Map_Crasher"					"Crasher"
 "TF_MapToken_Crasher"				"Známka mapy – Crasher"
-"TF_MapToken_Crasher_Desc"			"Mapa módu Capture the Flag\n\nVytvořili ji Lauren „Yrrzy“ Godfrey, Ase „pont“ Kirkham, Liam „Diva Dan“ Moffitt, Benjamin „Benjamoose“ Rudman, Kimberly „iiboharz“ Riswick a Freyja\n\nZakoupením tohoto předmětu podpoříš přímo tvůrce mapy Crasher. Podpoř je ještě dnes!"
 "TF_MapToken_Crasher_AdText"		"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Crasher"
 "TF_Map_Ghoulpit"					"Ghoulpit"
 "TF_MapToken_Ghoulpit"				"Známka mapy – Ghoulpit"
@@ -6126,11 +6109,9 @@
 "TF_MapToken_Venice_AdText"			"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Venice"
 "TF_Map_Reckoner"					"Reckoner"
 "TF_MapToken_Reckoner"				"Známka mapy – Reckoner"
-"TF_MapToken_Reckoner_Desc"			"Mapa módu Control Point\n\nVytvořili ji Bec „phi“ Ailes, Kimberly „iiboharz“ Riswick, Freyja, E-Arkham, Maxime „Fubar“ Dupuis, Zoey Smith, Jen „NeoDement“ Burnett, Al „Square“ Rodgers, 'Rito, Alex „Rexy“ Kreeger a Sebastian Grus\n\nZakoupením tohoto předmětu podpoříš přímo tvůrce mapy Reckoner. Podpoř je ještě dnes!"
 "TF_MapToken_Reckoner_AdText"		"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Reckoner"
 "TF_Map_Sulfur"						"Sulfur"
 "TF_MapToken_Sulfur"				"Známka mapy – Sulfur"
-"TF_MapToken_Sulfur_Desc"			"Mapa módu Control Point (Útok/Obrana)\n\nVytvořili ji Freyja, E-Arkham, Sarexicus, 'Rito, donhonk, Kimberly „iiboharz“ Riswick, Lauren „Yrrzy“ Godfrey a Maxime „Fubar“ Dupuis\n\nZakoupením tohoto předmětu podpoříš přímo tvůrce mapy Sulfur. Podpoř je ještě dnes!"
 "TF_MapToken_Sulfur_AdText"			"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Sulfur"
 "TF_Map_Hardwood"					"Hardwood"
 "TF_MapToken_Hardwood"				"Známka mapy – Hardwood"
@@ -6350,7 +6331,6 @@
 "TF_MapToken_Aquarius_AdText"		"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Aquarius"
 "TF_Map_Fulgur"						"Fulgur"
 "TF_MapToken_Fulgur"				"Známka mapy – Fulgur"
-"TF_MapToken_Fulgur_Desc"			"Mapa módu Control Point (Útok/Obrana)\n\nVytvořili ji Michał „AsG_Alligator“ Byczko, Aeon „Void“ Bollig, Kimberly „iiboharz“ Riswick, Alex „Rexy“ Kreeger, Juniper, Berry a Maxime „Fubar“ Dupuis\n\nZakoupením tohoto předmětu podpoříš přímo tvůrce mapy Fulgur. Podpoř je ještě dnes!"
 "TF_MapToken_Fulgur_AdText"			"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Fulgur"
 "TF_Map_Cargo"						"Cargo"
 "TF_MapToken_Cargo"					"Známka mapy – Cargo"
@@ -6358,7 +6338,6 @@
 "TF_MapToken_Cargo_AdText"			"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Cargo"
 "TF_Map_Conifer"					"Conifer"
 "TF_MapToken_Conifer"				"Známka mapy – Conifer"
-"TF_MapToken_Conifer_Desc"			"Mapa módu Control Point (Útok/Obrana)\n\nVytvořili ji Michał „AsG_Alligator“ Byczko, Aeon „Void“ Bollig, Kimberly „iiboharz“ Riswick, Ivan „Crowbar“ Sokolov, EArkham, Alex „MaccyF“ MacFarquhar a Maxime „Fubar“ Dupuis\n\nZakoupením tohoto předmětu podpoříš přímo tvůrce mapy Conifer. Podpoř je ještě dnes!"
 "TF_MapToken_Conifer_AdText"		"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Conifer"
 "TF_Map_Boardwalk"					"Boardwalk"
 "TF_MapToken_Boardwalk"				"Známka mapy – Boardwalk"
@@ -6468,7 +6447,6 @@
 "TF_MapToken_ScaredyCat"			"Známka mapy – Scaredy-Cat"
 "TF_MapToken_ScaredyCat_Desc"		"Mapa módu Control Point (Útok/Obrana)\n\nVytvořili ji Cin „Cincomma“ Lupus, Madelyn Mâché, Ishmael „I dinne ken“ Norman, Patrik „Nat-Tea“ Naplava a Liam „Diva Dan“ Moffitt\n\nZakoupením tohoto předmětu podpoříš přímo tvůrce mapy Scaredy-Cat. Podpoř je ještě dnes!"
 "TF_MapToken_ScaredyCat_AdText"		"– Zakoupením tohoto předmětu podpoříš přímo tvůrce mapy Scaredy-Cat"
-
 "TF_Map_Unknown"				"Mapa nebyla nalezena!"
 "TF_Map_cp_powerhouse"			"Powerhouse"
 "TF_Map_cp_dustbowl"			"Dustbowl"
@@ -6709,7 +6687,6 @@
 "TF_Map_Trainsawlaser_StrangePrefix"	" Hazardous"
 "TF_Map_MediEvil_StrangePrefix"			" Demoniac"
 "TF_Map_ScaredyCat_StrangePrefix"		" Gourdgeous"
-
 "TF_MapDonationLevel_Bronze"	"Bronz:"
 "TF_MapDonationLevel_Silver"	"Stříbro:"
 "TF_MapDonationLevel_Gold"	"Zlato:"
@@ -7542,7 +7519,6 @@
 "ctf_medi_evil_goal"					"Ukradni truhlu z nepřátelské základny."
 "cp_holyhell_red_wins"					"Zvítězil Červený tým!"
 "cp_holyhell_blue_wins"					"Zvítězil Modrý tým!"
-
 // Win panel strings
 "Winpanel_Team1"			"TÝM"
 "Winpanel_Team2"			"Tým"
@@ -9705,9 +9681,7 @@
 "TF_MVM_SENTRY_BUSTER_FRIENDLY_FIRE_NAME"				"Bot-Buster"
 "TF_MVM_SENTRY_BUSTER_FRIENDLY_FIRE_DESC"				"Jediným výbuchem Sentry Bustera znič 5 robotů."
 "TF_MVM_SNIPER_COLLECT_HEADSHOT_MONEY_NAME"				"Bank On It"
-"TF_MVM_SNIPER_COLLECT_HEADSHOT_MONEY_DESC"				"Při hraní za Snipera sesbírej za jednu misi 500 dolarů bez toho, abys sebral byť jediný balíček vypadlý z robotů."
 "TF_MVM_MEDIC_SHIELD_BLOCK_DAMAGE_NAME"					"Wall Of Pain"
-"TF_MVM_MEDIC_SHIELD_BLOCK_DAMAGE_DESC"					"V jediném životě odraz pomocí Medicova štítu 5000 bodů poškození."
 "TF_MVM_MEDIC_REVIVE_TEAMMATES_NAME"					"Reanimator 2"
 "TF_MVM_MEDIC_REVIVE_TEAMMATES_DESC"					"Jednou Überchargí oživ 2 spoluhráče během 5 sekund."
 "TF_MVM_ROCKET_SPECIALIST_KILL_GRIND_NAME"				"Robot Flush"
@@ -10803,7 +10777,6 @@
 "TF_StrangeFilter_CommunityMapMediEvil_Desc"		"Přidání tohoto Strange filtru ke tvému Strange předmětu umožní omezit sledování jedné z jeho statistik pouze na mapu Medi-Evil."
 "TF_StrangeFilter_CommunityMapScaredyCat"			"Strange Filter: Scaredy-Cat (Community)"
 "TF_StrangeFilter_CommunityMapScaredyCat_Desc"		"Přidání tohoto Strange filtru ke tvému Strange předmětu umožní omezit sledování jedné z jeho statistik pouze na mapu Scaredy-Cat."
-
 "TF_StrangeFilter_Map2fort"				"Strange Filter: 2Fort"
 "TF_StrangeFilter_Map2fort_Desc"		"Přidání tohoto Strange filtru ke tvému Strange předmětu umožní omezit sledování jedné z jeho statistik pouze na mapu 2Fort."
 "TF_StrangeFilter_MapDustbowl"				"Strange Filter: Dustbowl"
@@ -11684,7 +11657,6 @@
 "Winter2025Cosmetics_collection_desc"		"Předměty z kolekce kosmetických předmětů Vánoce 2025:"
 "Summer2026Cosmetics_collection"			"Kolekce kosmetických předmětů Léto 2026"
 "Summer2026Cosmetics_collection_desc"		"Předměty z kolekce kosmetických předmětů Léto 2026:"
-
 "Footer_GunMettleCosmetics"					"Předměty mohou být kvality Strange nebo Unusual"
 "TF_GunMettleCosmeticCase"					"Gun Mettle Cosmetic Case"
 "TF_GunMettleCosmeticCase_desc"				"Tato bedna je uzamčená a pro otevření\nvyžaduje klíč Gun Mettle Cosmetic Key.\n\nObsahuje komunitou vytvořené\npředměty z kolekce kosmetických předmětů\nkampaně Gun Mettle."
@@ -13501,7 +13473,6 @@
 "Attrib_Particle426"			"Screaming Soul"
 "Attrib_Particle427"			"Screeching Soul"
 "Attrib_Particle428"			"Shrieking Soul"
-
 // Weapon Unusual
 "Attrib_Particle701"			"Hot"
 "Attrib_Particle702"			"Isotope"
@@ -13791,7 +13762,6 @@
 "Attrib_Particle3240"		"Gamma Rays"
 "Attrib_Particle3241"		"Meltdown"
 "Attrib_Particle3242"		"Radioactive"
-
 // End Unusual taunt FX
 
 "Attrib_KillStreakEffect"	"Efekt při sérii zabití: %s1"
@@ -20413,7 +20383,6 @@ Pohybuj se pomocí směrového kříže, spouště = zrychlení, tlačítkem A l
 "TF_hwn2026_crown_kingdom"				"Crown of the Ye Olde Kingdom"
 "TF_hwn2026_scaled_surcoat"				"Scaled Surcoat"
 "TF_hwn2026_twain_tassets"				"Twain Tassets"
-
 "TF_style_bullets"						"S nábojnicemi"
 "TF_style_nobullets"					"Bez nábojnic"
 "TF_style_grenades"						"S granáty"

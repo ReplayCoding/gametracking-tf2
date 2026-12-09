@@ -1728,7 +1728,6 @@
 "TF_TournamentMedal_Summer2027"	"Лято 2027"
 "TF_TournamentMedal_Autumn2027"	"Есен 2027"
 "TF_TournamentMedal_Winter2027"	"Зима 2027"
-
 "TF_TournamentMedal_April2019"	"Април 2019"
 
 "TF_TournamentMedal_Cup1"		"Купа 1"
@@ -1874,7 +1873,6 @@
 "TF_TournamentMedal_AF_Highlander_Cup_2nd"			"AsiaFortress Highlander купа — II място"
 "TF_TournamentMedal_AF_Highlander_Cup_3rd"			"AsiaFortress Highlander купа — III място"
 "TF_TournamentMedal_AF_Highlander_Cup_Participant"	"AsiaFortress Highlander купа — Участник"
-																				   
 "TF_RETF2_EE22_6v6_Winner"					"Победител в RETF2 EE22 6 срещу 6"
 "TF_RETF2_EE22_6v6_Participant"				"RETF2 EE22 6 срещу 6 — Участник"
 "TF_RETF2_EE22_4v4_Winner"					"Победител в RETF2 EE22 4 срещу 4"
@@ -2184,6 +2182,7 @@
 "TF_Medal_HugsTF_2017_Desc"		"Връчвано на онези, които са допринесли или участвали в благотворителното събитие Hugs.tf през 2017."
 "TF_Medal_HugsTF_2018"		"Прочувственият герой" // ADD THE
 "TF_Medal_HugsTF_2018_Desc"		"Връчвано на онези, които са допринесли или участвали в благотворителното събитие Hugs.tf през 2018."
+"TF_Medal_HugsTF_2018_Desc"		"Awarded to those who contributed to or participated in the Hugs.tf 2018 charity event"
 "TF_Medal_HeartfeltHug_2023"		"Прочувствената прегръдка 2023" // ADD THE
 "TF_Medal_HeartfeltHug_2023_Desc"		"Нявга една мъдра душа сподели с нас следната тайна — винаги давайте по една сърдечна прегръдка на ден! Надали са знаели, че сме го приели буквално и ще започнем глобално безумие по гушкане."
 "TF_Medal_HeartfeltHero_2023"		"Прочувственият герой 2023" // ADD THE
@@ -2462,7 +2461,6 @@
 "TF_TournamentMedal_RGLgg_6v6_Amateur_Participant"		"RGL.gg — Аматьори — Участник — 6 с/у 6"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Participant"		"RGL.gg — Новаци — Участник — 6 с/у 6"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Cup"				"RGL.gg — Новаци — Купа — 6 с/у 6"
-
 "TF_TournamentMedal_TitaniumTank_Participant_2017"	"Titanium Tank 2017 — Участник"
 "TF_TournamentMedal_TitaniumTank_Participant_2017_Desc"	"Тази значка е доказателство, че сте заслужили своята доблест срещу ожесточена орда от роботи! Добра работа, друже! Връчвано на всички участници от обществените МсМ събития за МсМ сървърите на Potato!"
 
@@ -3682,9 +3680,6 @@
 "TF_TournamentMedal_Particle2_Staff"					"Particle Mayhem 2 — Персонал"
 "TF_TournamentMedal_Particle2_Staff_Desc"				"Това мъниче е най-добрия будилник."
 
-"TF_TournamentMedal_Painters_First"						"Painter's Workshop — Медал за I място"
-"TF_TournamentMedal_Painters_Second"					"Painter's Workshop — Медал за II място"
-"TF_TournamentMedal_Painters_Third"						"Painter's Workshop — Медал за III място"
 "TF_TournamentMedal_Painters_Winner"					"Painter's Workshop — Победител"
 "TF_TournamentMedal_Painters_Runner"					"Painter's Workshop — Подгласник"
 "TF_TournamentMedal_Painters_Mooncrash_Desc"			"За неземен принос към събитието „Операция „Лунен трясък“ 2026."
@@ -3895,7 +3890,6 @@
 "TF_Wearable_Wrap"					"Обвивка"
 "TF_Wearable_Crown"					"Корона"
 "TF_Wearable_Jersey"				"Яке"
-
 "TF_RobotPart_Type"	"Роботска част"
 "TF_CircuitBoard_Type"	"Платка"
 
@@ -5583,14 +5577,12 @@
 "arena_byre_authors"			"Аня „Idolon“ Спадин\nГавин „Equinoxo“ Соуфорд\nГай „Gerbil“ Рос\n„HellJumper“\nКевин „Ravidge“ Бруук\nМат „Boylee“ Бойл\nСебастиан „Seba“ Грус\n„Umbratile“\n„The Ronin“"
 "koth_probed_authors"			"Харлен „UEAKCrash“ Линке\n„FissionMetroid101“\nМигел „BANG!“ Мелара\nКевин „Ravidge“ Бруук\n„The Ronin“"
 "cp_gorge_event_authors"		"Пол „puxorb“ Броксъп"
-"cp_sunshine_event_authors"		"Ребека „phi“ Айлис\nКимбърли „iiboharz“ Ризуик\nХарлен „UEAKCrash“ Линке"
 "koth_moonshine_event_authors"	"Джош „Hey You“ Харис\nХарлен „UEAKCrash“ Линке\nДжейк „Jukebox“ Джакубовски\n„Psyke“"
 "pl_millstone_event_authors"	"Томи „ICS“ Юрайнен"
 "pl_snowycoast_authors"			"„E-Arkham“\n„FissionMetroid101“"
 "cp_vanguard_authors"			"Максим „Mimas Torres“ Дюпуи\nКевин „Ravidge“ Бруук\nГавин „Equinoxo“ Соуфорд"
 "ctf_landfall_authors"			"Андрю „Dr. Spud“ Томпсън\nФей Л. „nineaxis“ Фарби\nМарк „Shmitz“ Мейджър"
 "koth_highpass_authors"			"Яник „Bloodhound“ Милан\n„Psy“\nИсус „Drawer“ Вера"
-"cp_sunshine_authors"		"Ребека „phi“ Айлис\nКимбърли „iiboharz“ Ризуик\nСебастиан „Seba“ Грус\n„Mellowretro“\nТим „SediSocks“ Браун Лийс"
 "cp_metalworks_authors"		"Иън „Scorpio Uprising“ Къслидж"
 "pl_swiftwater_final1_authors"	"Арън „Schwa“ Мак Калън\n„Lemon“"
 "koth_maple_ridge_event_authors"	"Сами „Berry“ Бънтинг\nТео „TheoF114“ Флетчър"
@@ -5631,7 +5623,6 @@
 "koth_sawmill_event_authors"	"Ерик „erk“ Браунинг\nАеон „Void“ Болиг\n„Juniper“\nАлекс „FGD5“ Стюарт"
 "ctf_helltrain_event_authors"	"Матю „Panckakebro“ Хилер\nЕлиан „iron“ Родригес\n„Phe“\nДенис „xB33“ Варчулик\nРайън „Chill“ Фой\nКалеб „Pixenal“ Доусън\nУилям „Cheesypuff“ Бартли-Болстър\n„Battoign“\nБейли „Glitch2“ Ходжис\n„EmNudge“\nОливър „OverPovered“ Пенанен\nДжеймс „Piratefoodog“ Ръсел"
 "plr_hacksaw_event_authors"		"Лиъм „Diva Dan“ Мофит\n„Viscaedis“\nАл „Square“ Роджърс\n„E-Arkham“\nСеб „Tianes“ Некула\nБенджамин „blaholtzen“ Блахолтц\nАеон „Void“ Болиг\n„Juniper“\nАлекс „FGD5“ Стюарт"
-"ctf_crasher_authors"			"Лоурен „Yrrzy“ Годфрей\nЕйс „Pont“ Киркхъм\nЛиъм „Diva Dan“ Мофит\nБенджамин „Benjamoose“ Рудман\nКимбърли „iiboharz“ Ризуик\n„Freyja“"
 "pl_sludgepit_event_authors"	"„SirPontus“\nМихал „AsG_Alligator“ Бучко\nУолтър „Waffe“ Грьонхолм\nАлекс „Rexy“ Крийгър"
 "cp_spookeyridge_authors"		"Харлен „UEAKCrash“ Линке\nДжошуа „HeyYou“ Харис\nСет „xzzy“ Греъм\n„PearForceOne“\n„FissionMetroid101“\nАл „Square“ Роджърс\nЛиъм „Diva Dan“ Мофит"
 "cp_frostwatch_authors"			"Елиан „iron“ Родригес\nРайън „Chill“ Фой\nТристан „Alox“ Хаге\n„Battoign“\nЛуи „bakscratch“ Търнър"
@@ -5644,8 +5635,6 @@
 "pl_phoenix_authors"			"Евън „Defcon“ Лебланк\nЛиъм „Diva Dan“ Мофит\nНиколас „KrazyZark“ Фенек\nНийл „Blade x64“ Смарт\n„Stuffy360“"
 "pl_cashworks_authors"			"Войчех „eerieone“ Михалак\nМориц „moe012“ Хорн\nШон „Artesia“ Пенок"
 "pl_venice_authors"				"„JimWood“\n„TanookiSuit3“"
-"cp_reckoner_authors"			"Бека „phi“ Айлис\nКимбърли „iiboharz“ Ризуик\n„Freyja“\n„E-Arkham“\nМаксим „Fubar“ Дюпуи\nЗоуи Смит\nДжен „NeoDement“ Бърнет\nАл „Square“ Роджърс\n„'Rito“\nАлекс „Rexy“ Крийгър\nСебастиан Грус"
-"cp_sulfur_authors"				"„Freyja“\n„E-Arkham“\n„Sarexicus\n„Rito“\n„donhonk“\nКимбърли „iiboharz“ Ризуик\nЛоурен „Yrrzy“ Годфрей\nМаксим „Fubar“ Дюпуи"
 "cp_hardwood_final_authors"		"Бен „Squishy“ Дауман\nЕмил Шарафеев\n„Faye“\n„Puinguin“\nЛиъм „Diva Dan“ Мофит\n„E-Arkham“\nРоман „FanCyy“ Малашкевич"
 "ctf_pelican_peak_authors"		"Крис „Another Bad Pun“ Уилиямс\nБека „phi“ Айлис\nДжеймс „chin“ Хейс\nЕрик „erk“ Браунинг\nЛиъм „Diva Dan“ Мофит\n„Stuffy360“\nАеон „Void“ Болиг\nНиколас „KrazyZark“ Фенек\nЕмил Шарафеев"
 "pd_selbyen_authors"			"Джоел „zythe_“ Моршер\nРафаел „Rhamkin“ Оливейра\nАлекс „FGD5“ Стюарт\nБенджамин „blaholtzen“ Блахолтц\nМатю „MegapiemanPHD“ Симънс\n„Lo-fi Longcat“"
@@ -5700,9 +5689,7 @@
 "vsh_maul_authors"				"Матю Скот „MegapiemanPHD“ Симънс\nБрандън „Bonk Nickeltoon“ Колър\nСабо „Maxxy“ Атила\nПатрик „Zeus“ Хенеси\n„Lizard of Oz“\n„Stuffy360“\nДжеймс Джеймсън\n„Phe“\nМати Конинг\nАлекс „FGD5“ Стюарт\nМаксим „Velly“ Стрелцов\nДжейсън „Yaki“ Херман\nДжеси „Custard1“ Бъд\nХоаким „JPRAS“ Силва\nСамюел „ChargingTurnip“ Търнър\nАлекс „Lacry“ Коуто\nДжеймс „McGuinnsBook“ Макгийн\nТоркил „TheLazerSofa“ Малвик Бидтнес\n„Sky“"
 "pl_citadel_authors"			"Евън „Defcon“ Лебланк\nНиколас „KrazyZark“ Фенек\n„Sarexicus“\n„Freyja“\n„Ficool2“"
 "pl_aquarius_authors"			"„Alien31“\nАндрю „Bengali Hedgehog“ Мишчук\nКристоф „Gadget“ Маншитц\n„Dansky“\nЛоган „Cipherlock“ Итън\n„Lucky“\nМичъл „AltraNade“ Лейте\nНийл „Blade x64“ Смарт\nСабо „Maxxy“ Атила\nТоркил „TheLazerSofa“ Малвик Бидтнес\nМаксим „Fubar“ Дюпуи"
-"cp_fulgur_authors"				"Михал „AsG_Alligator“ Бучко\nАеон „Void“ Болиг\nКимбърли „iiboharz“ Ризуик\nАлекс „Rexy“ Крийгър\n„Juniper“\n„Berry“\nМаксим „Fubar“ Дюпуи"
 "cp_cargo_authors"				"„Phe“\nДжоел „zythe_“ Моршер\nИлия „Potat Master“ Радошевич\nКристоф „Gadget“ Маншитц\n„Freyja“\nАлекс „FGD5“ Стюарт\nБенджамин „blaholtzen“ Блахолтц\nСонома „Sono“ Брайър"
-"cp_conifer_authors"			"Михал „AsG_Alligator“ Бучко\nАеон „Void“ Болиг\nКимбърли „iiboharz“ Ризуик\nИван „Crowbar“ Соколов\n„E-Arkham“\nАлекс „MaccyF“ Макфаргухар\nМаксим „Fubar“ Дюпуи"
 "koth_boardwalk_authors"		"Аеон „Void“ Болиг\n„Juniper“\nКоуди „MasterGir“ Литълфийлд\nЛиъм „Diva Dan“ Мофит\n„Freyja“\nЗоуи Смит\nБенджамин „blaholtzen“ Блахолтц"
 "koth_blowout_authors"			"Джоел „zythe_“ Моршер\n„Phe“\nАлекс „FGD5“ Стюарт\nБенджамин „blaholtzen“ Блахолтц\n„Lothudus“\nМичъл „AltraNade“ Лейте"
 "koth_mannhole_authors"			"Харлен „UEAKCrash“ Линке\nАеон „Void“ Болиг\nБенджамин „blaholtzen“ Блахолтц\nАлекс „FGD5“ Стюарт\nАл „Square“ Роджърс\nНорман „Микуш“ Масанек\n„Juniper“\n„donhonk“\n„Freyja“"
@@ -5730,7 +5717,6 @@
 "koth_trainsawlaser_authors"	"Харлен „UEAKCrash“ Линке\nАеон „Void“ Болиг\n„ficool2“\nБен „UEAKSpearmint“ Ломбард\n„FissionMetroid101“\n„Juniper“\n„Freyja“"
 "ctf_medi_evil_authors"			"Тристан „Alox“ Хаге\nКристоф „Gadget“ Маншитц\nАеон „Void“ Болиг\n„Freyja“"
 "cp_wildcat_event_authors"		"Цин „Cincomma“ Лупус\nМаделин Маше\nИшмаил „I dinne ken“ Норман\nПатрик „Nat-Tea“ Наплава\nЛиъм „Diva Dan“ Мофит"
-
 "TF_YourStats"					"Статистиките Ви"
 "TF_DuckPromoList"				"—Козметичен артикул с единадесет стила за всички класове;\n—Проследява статистиката Ви, докато трае събитието „End of the Line“ („Краят на релсите“)\n—Преглеждайте класациите и се съревновавайте с приятелите си\n—Продажбите подкрепят екипа на „End of the Line“"
 "TF_GetDucky"					"Получаване на патица"
@@ -5885,7 +5871,6 @@
 "TF_MapToken_GorgeEvent_AdText"	"— Закупуването на този артикул директно подкрепя творците на обществената карта „Събитие Gorge“."
 "TF_Map_SunshineEvent"			"Sinshine"
 "TF_MapToken_SunshineEvent"		"Марка на карта — Sinshine"
-"TF_MapToken_SunshineEvent_Desc"	"Карта в режим „Контролни точки“\n\nНаправена от Ребека „phi“ Айлис, Кимбърли „iiboharz“ Ризуик и Харлен „UEAKCrash“ Линке.\n\nЗакупуването на този артикул директно подкрепя творците на обществената карта „Sinshine“. Покажете своята подкрепа още днес!"
 "TF_MapToken_SunshineEvent_AdText"	"— Закупуването на този артикул директно подкрепя творците на обществената карта Sinshine."
 "TF_Map_MoonshineEvent"				"Събитие „Moonshine“"
 "TF_MapToken_MoonshineEvent"		"Марка на карта — Събитие „Moonshine“"
@@ -5913,7 +5898,6 @@
 "TF_MapToken_Highpass_AdText"		"— Закупуването на този артикул директно подкрепя творците на обществената карта Highpass."
 "TF_Map_Sunshine"					"Sunshine"
 "TF_MapToken_Sunshine"				"Марка на карта — Sunshine"
-"TF_MapToken_Sunshine_Desc"			"Карта в режим „Контролни точки“\n\nНаправена от Ребека „phi“ Айлис, Кимбърли „iiboharz“ Ризуик, Себастиан Грус, „Mellowretro“ и Тим „SedimentarySocks“ БЛ.\n\nЗакупуването на този артикул директно подкрепя творците на обществената карта „Sunshine“. Покажете своята подкрепа още днес!"
 "TF_MapToken_Sunshine_AdText"		"— Закупуването на този артикул директно подкрепя творците на обществената карта Sunshine."
 "TF_Map_Metalworks"					"Metalworks"
 "TF_MapToken_Metalworks"			"Марка на карта — Metalworks"
@@ -6077,7 +6061,6 @@
 "TF_MapToken_Bonesaw_AdText"		"— Закупуването на този артикул директно подкрепя творците на обществената карта „Bonesaw“."
 "TF_Map_Crasher"					"Crasher"
 "TF_MapToken_Crasher"				"Марка на карта — Crasher"
-"TF_MapToken_Crasher_Desc"			"Карта в режим „Превземане на флага“\n\nНаправена от Лоурен „Yrrzy“ Годфрей, Ейс „Pont“ Киркхъм, Лиъм „Diva Dan“ Мофит, Бенджамин „Benjamoose“ Рудман, Кимбърли „iiboharz“ Ризуик и „Freyja“.\n\nЗакупуването на този артикул директно подкрепя творците на обществената карта „Crasher“. Покажете своята подкрепа още днес!"
 "TF_MapToken_Crasher_AdText"		"— Закупуването на този артикул директно подкрепя творците на обществената карта „Crasher“."
 "TF_Map_Ghoulpit"					"Ghoulpit"
 "TF_MapToken_Ghoulpit"				"Марка на карта — Ghoulpit"
@@ -6129,11 +6112,9 @@
 "TF_MapToken_Venice_AdText"			"— Закупуването на този артикул директно подкрепя творците на обществената карта „Venice“."
 "TF_Map_Reckoner"					"Reckoner"
 "TF_MapToken_Reckoner"				"Марка на карта — Reckoner"
-"TF_MapToken_Reckoner_Desc"			"Карта в режим „Контролни точки“\n\nНаправена от Бека „phi“ Айлис, Кимбърли „iiboharz“ Ризуик, „Freyja“, „E-Arkham“, Максим „Fubar“ Дюпуи, Зоуи Смит, Джен „NeoDement“ Бърнет, Ал „Square“ Роджърс, „'Rito“, Алекс „Rexy“ Крийгър и Себастиан Грус.\n\nЗакупуването на този артикул директно подкрепя твореца на обществената карта „Reckoner“. Покажете своята подкрепа още днес!"
 "TF_MapToken_Reckoner_AdText"		"— Закупуването на този артикул директно подкрепя творците на обществената карта „Venice“."
 "TF_Map_Sulfur"						"Sulfur"
 "TF_MapToken_Sulfur"				"Марка на карта — Sulfur"
-"TF_MapToken_Sulfur_Desc"			"Карта за „Атакуване/Защитаване на контролни точки“\n\nНаправена от „Freyja“, „E-Arkham“, „Sarexicus“, „'Rito“, „donhonk“, Кимбърли „iiboharz“ Ризуик, Лоурен „Yrrzy“ Годфрей и Максим „Fubar“ Дюпуи.\n\nЗакупуването на този артикул директно подкрепя твореца на обществената карта „Sulfur“. Покажете своята подкрепа още днес!"
 "TF_MapToken_Sulfur_AdText"			"— Закупуването на този артикул директно подкрепя творците на обществената карта „Sulfur“."
 "TF_Map_Hardwood"					"Hardwood"
 "TF_MapToken_Hardwood"				"Марка на карта — Hardwood"
@@ -6353,7 +6334,6 @@
 "TF_MapToken_Aquarius_AdText"		"— Закупуването на този артикул директно подкрепя творците на обществената карта Aquarius."
 "TF_Map_Fulgur"						"Fulgur"
 "TF_MapToken_Fulgur"				"Марка на карта — Fulgur"
-"TF_MapToken_Fulgur_Desc"			"Карта за „Атакуване/Защитаване на контролни точки“\n\nНаправена от Михал „AsG_Alligator“ Бучко, Аеон „Void“ Болиг, Кимбърли „iiboharz“ Ризуик, Алекс „Rexy“ Крийгър, „Juniper“, „Berry“ и Максим „Fubar“ Дюпуи.\n\nЗакупуването на този артикул директно подкрепя твореца на обществената карта „Fulgur“. Покажете своята подкрепа още днес!"
 "TF_MapToken_Fulgur_AdText"			"— Закупуването на този артикул директно подкрепя творците на обществената карта „Fulgur“."
 "TF_Map_Cargo"						"Cargo"
 "TF_MapToken_Cargo"					"Марка на карта — Cargo"
@@ -6361,7 +6341,6 @@
 "TF_MapToken_Cargo_AdText"			"— Закупуването на този артикул директно подкрепя творците на обществената карта „Cargo“."
 "TF_Map_Conifer"					"Conifer"
 "TF_MapToken_Conifer"				"Марка на карта — Conifer"
-"TF_MapToken_Conifer_Desc"			"Карта за „Атакуване/Защитаване на контролни точки“\n\nНаправена от Михал „AsG_Alligator“ Бучко, Аеон „Void“ Болиг, Кимбърли „iiboharz“ Ризуик, Иван „Crowbar“ Соколов, „E-Arkham“, Алекс „MaccyF“ Макфаргухари Максим „Fubar“ Дюпуи.\n\nЗакупуването на този артикул директно подкрепя твореца на обществената карта „Conifer“. Покажете своята подкрепа още днес!"
 "TF_MapToken_Conifer_AdText"		"— Закупуването на този артикул директно подкрепя творците на обществената карта „Conifer“."
 "TF_Map_Boardwalk"					"Boardwalk"
 "TF_MapToken_Boardwalk"				"Марка на карта — Boardwalk"
@@ -6471,7 +6450,6 @@
 "TF_MapToken_ScaredyCat"			"Марка на карта — Scaredy-Cat"
 "TF_MapToken_ScaredyCat_Desc"		"Карта за „Атакуване/Защитаване на контролни точки“\n\nНаправена от Цин „Cincomma“ Лупус, Маделин Маше, Ишмаил „I dinne ken“ Норман, Патрик „Nat-Tea“ Наплава и Лиъм „Diva Dan“ Мофит.\n\nЗакупуването на този артикул директно подкрепя творците на обществената карта „Scaredy-Cat“. Покажете своята подкрепа още днес!"
 "TF_MapToken_ScaredyCat_AdText"		"— Закупуването на този артикул директно подкрепя творците на обществената карта „Scaredy-Cat“."
-
 "TF_Map_Unknown"				"Картата не е намерена!"
 "TF_Map_cp_powerhouse"			"Powerhouse"
 "TF_Map_cp_dustbowl"			"Dustbowl"
@@ -6712,7 +6690,6 @@
 "TF_Map_Trainsawlaser_StrangePrefix"	" опасна"
 "TF_Map_MediEvil_StrangePrefix"			" демонска"
 "TF_Map_ScaredyCat_StrangePrefix"		" великолепно кратунена"
-
 "TF_MapDonationLevel_Bronze"	"Бронзово:"
 "TF_MapDonationLevel_Silver"	"Сребърно:"
 "TF_MapDonationLevel_Gold"	"Златно:"
@@ -7545,7 +7522,6 @@
 "ctf_medi_evil_goal"					"Откраднете сандъчето със сведенията от вражеската база."
 "cp_holyhell_red_wins"					"ЧЕРВЕНИТЕ печелят играта!"
 "cp_holyhell_blue_wins"					"СИНИТЕ печелят играта!"
-
 // Win panel strings
 "Winpanel_Team1"			"ОТБОР"
 "Winpanel_Team2"			"Отбор"
@@ -9708,9 +9684,7 @@
 "TF_MVM_SENTRY_BUSTER_FRIENDLY_FIRE_NAME"				"Разрушител на роботи"
 "TF_MVM_SENTRY_BUSTER_FRIENDLY_FIRE_DESC"				"Убийте 5 робота в една експлозия, когато взривите разрушител на сензорни картечници."
 "TF_MVM_SNIPER_COLLECT_HEADSHOT_MONEY_NAME"				"На печалба"
-"TF_MVM_SNIPER_COLLECT_HEADSHOT_MONEY_DESC"				"Като Снайперист, съберете 500 $ в мисия, без да преминавате върху пакетите с валута."
 "TF_MVM_MEDIC_SHIELD_BLOCK_DAMAGE_NAME"					"Стена от болка"
-"TF_MVM_MEDIC_SHIELD_BLOCK_DAMAGE_DESC"					"Като Медик, блокирайте 5 000 щети в един живот, използвайки щита."
 "TF_MVM_MEDIC_REVIVE_TEAMMATES_NAME"					"Реаниматор 2"
 "TF_MVM_MEDIC_REVIVE_TEAMMATES_DESC"					"Използвайте един убер заряд, така че бързо да съживите 2 съотборника в рамките на 5 секунди."
 "TF_MVM_ROCKET_SPECIALIST_KILL_GRIND_NAME"				"Роботска чистка"
@@ -10806,7 +10780,6 @@
 "TF_StrangeFilter_CommunityMapMediEvil_Desc"		"Добавянето на този „Странен филтър“ към артикул със странно качество и избирайки една от следените статистики, ще ограничи да се отчитат само събития в Medi-Evil."
 "TF_StrangeFilter_CommunityMapScaredyCat"			"Странен филтър — Scaredy-Cat (обществена)"
 "TF_StrangeFilter_CommunityMapScaredyCat_Desc"		"Добавянето на този „Странен филтър“ към артикул със странно качество и избирайки една от следените статистики, ще ограничи да се отчитат само събития в Scaredy-Cat."
-
 "TF_StrangeFilter_Map2fort"				"Странен филтър — 2Fort"
 "TF_StrangeFilter_Map2fort_Desc"		"Добавянето на този „Странен филтър“ към артикул със странно качество и избирайки една от следените статистики, ще ограничи да се отчитат само събития в 2Fort."
 "TF_StrangeFilter_MapDustbowl"				"Странен филтър — Dustbowl"
@@ -11689,7 +11662,6 @@
 "Winter2025Cosmetics_collection_desc"		"Артикули от козметичната колекция „Зима 2025“:"
 "Summer2026Cosmetics_collection"			"Козметична колекция „Лято 2026“"
 "Summer2026Cosmetics_collection_desc"		"Артикули от козметичната колекция „Лято 2026“:"
-
 "Footer_GunMettleCosmetics"					"Възможно е съдържанието да е странна или необичайна шапка от „Оръжеен темперамент“"
 "TF_GunMettleCosmeticCase"					"Сандък с козметични артикули от „Оръжеен темперамент“"
 "TF_GunMettleCosmeticCase_desc"				"Този сандък е заключен и се изисква \n ключ за козметичната колекция „Оръжеен темперамент“, така че да бъде отворен.\n\nСъдържа артикул, създаден от общността\nза козметичната колекция от „Оръжеен темперамент“."
@@ -13513,7 +13485,6 @@
 "Attrib_Particle426"			"Ревяща душа"
 "Attrib_Particle427"			"Креслива душа"
 "Attrib_Particle428"			"Крещяща душа"
-
 // Weapon Unusual
 "Attrib_Particle701"			"Нажежено"
 "Attrib_Particle702"			"Изотоп"
@@ -13803,7 +13774,6 @@
 "Attrib_Particle3240"		"Гама лъчи"
 "Attrib_Particle3241"		"Разпад"
 "Attrib_Particle3242"		"Радиоактивно"
-
 // End Unusual taunt FX
 
 "Attrib_KillStreakEffect"	"Сериен убиец: %s1"
@@ -20433,7 +20403,6 @@
 "TF_hwn2026_crown_kingdom"				"Короната на отколешното кралство"
 "TF_hwn2026_scaled_surcoat"				"Люспестата туника"
 "TF_hwn2026_twain_tassets"				"Чифтът набедреници"
-
 "TF_style_bullets"						"С куршуми"
 "TF_style_nobullets"					"Без куршуми"
 "TF_style_grenades"						"С гранати"

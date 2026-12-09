@@ -1727,6 +1727,9 @@
 "TF_TournamentMedal_Summer2027"	"Verão 2027"
 "TF_TournamentMedal_Autumn2027"	"Outono 2027"
 "TF_TournamentMedal_Winter2027"	"Inverno 2027"
+"TF_TournamentMedal_Spring2028"	"Primavera 2028"
+"TF_TournamentMedal_Summer2028"	"Verão 2028"
+"TF_TournamentMedal_Winter2028"	"Inverno 2028"
 
 "TF_TournamentMedal_April2019"	"Abril 2019"
 
@@ -1872,7 +1875,6 @@
 "TF_TournamentMedal_AF_Highlander_Cup_2nd"			"Segundo Lugar - AsiaFortress Highlander Cup"
 "TF_TournamentMedal_AF_Highlander_Cup_3rd"			"Terceiro Lugar - AsiaFortress Highlander Cup"
 "TF_TournamentMedal_AF_Highlander_Cup_Participant"	"Participante - AsiaFortress Highlander Cup"
-																				   
 "TF_RETF2_EE22_6v6_Winner"					"Vencedor - RETF2 EE22 6v6"
 "TF_RETF2_EE22_6v6_Participant"				"Participante - RETF2 EE22 6v6"
 "TF_RETF2_EE22_4v4_Winner"					"Vencedor - RETF2 EE22 4v4"
@@ -2182,6 +2184,7 @@
 "TF_Medal_HugsTF_2017_Desc"		"Atribuído àqueles que contribuíram ou participaram no evento de caridade \"Hugs.tf 2017\"."
 "TF_Medal_HugsTF_2018"		"Heartfelt Hero" // ADD THE
 "TF_Medal_HugsTF_2018_Desc"		"Atribuído àqueles que contribuíram ou participaram no evento de caridade \"Hugs.tf 2018\"."
+"TF_Medal_HugsTF_2018_Desc"		"Awarded to those who contributed to or participated in the Hugs.tf 2018 charity event"
 "TF_Medal_HeartfeltHug_2023"		"Heartfelt Hug 2023" // ADD THE
 "TF_Medal_HeartfeltHug_2023_Desc"		"Era uma vez uma alma sábia que partilhou um conselho secreto connosco: dá sempre um abraço caloroso por dia! Só que depois levámos o conselho a peito e demos início a uma campanha abraçadora global."
 "TF_Medal_HeartfeltHero_2023"		"Heartfelt Hero 2023" // ADD THE
@@ -2461,7 +2464,6 @@
 "TF_TournamentMedal_RGLgg_6v6_Amateur_Participant"		"Participante - RGL.gg Amateur - 6v6"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Participant"		"Participante - RGL.gg Newcomer - 6v6"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Cup"				"RGL.gg - Newcomer Cup - 6v6"
-
 "TF_TournamentMedal_TitaniumTank_Participant_2017"	"Participante - Titanium Tank 2017"
 "TF_TournamentMedal_TitaniumTank_Participant_2017_Desc"	"Esta medalha é a prova da coragem que ganhaste ao enfrentar uma horda de robôs furiosos! Bom trabalho, campeão! Atribuída a todos os participantes dos eventos MvM da comunidade de Potato's MvM Servers!"
 
@@ -3682,9 +3684,6 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_TournamentMedal_Particle2_Staff"					"Organização - Particle Mayhem 2"
 "TF_TournamentMedal_Particle2_Staff_Desc"				"Este pequenote dá jeito como despertador."
 
-"TF_TournamentMedal_Painters_First"						"Primeiro Lugar - Painter's Workshop"
-"TF_TournamentMedal_Painters_Second"					"Segundo Lugar - Painter's Workshop"
-"TF_TournamentMedal_Painters_Third"						"Terceiro Lugar - Painter's Workshop"
 "TF_TournamentMedal_Painters_Winner"					"Vencedor - Painter's Workshop"
 "TF_TournamentMedal_Painters_Runner"					"Finalista - Painter's Workshop"
 "TF_TournamentMedal_Painters_Mooncrash_Desc"			"Uma medalha em reconhecimento de uma contribuição de outro mundo para o evento Operation Mooncrash de 2026."
@@ -3895,7 +3894,6 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_Wearable_Wrap"					"Xaile"
 "TF_Wearable_Crown"					"Coroa"
 "TF_Wearable_Jersey"				"Camisola"
-
 "TF_RobotPart_Type"	"Peça de Robot"
 "TF_CircuitBoard_Type"	"Placa de Circuito"
 
@@ -5583,14 +5581,14 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "arena_byre_authors"			"Anya \"Idolon\" Spadin\nGavin \"Equinoxo\" Sawford\nGuy \"Gerbil\" Ross\nHellJumper\nKevin \"Ravidge\" Brook\nMatt \"Boylee\" Boyle\nSebastian \"Seba\" Grus\nUmbratile\nThe Ronin"
 "koth_probed_authors"			"Harlen \"UEAKCrash\" Linke\nFissionMetroid101\nMiguel \"BANG!\" Melara\nKevin \"Ravidge\" Brook\nThe Ronin"
 "cp_gorge_event_authors"		"Paul \"puxorb\" Broxup"
-"cp_sunshine_event_authors"		"Rebecca \"phi\" Ailes\nKimberly \"iiboharz\" Riswick\nHarlen \"UEAKCrash\" Linke"
+"cp_sunshine_event_authors"		"Rebecca \"phi\" Ailes\nKim \"iiboharz\" Riswick\nHarlen \"UEAKCrash\" Linke"
 "koth_moonshine_event_authors"	"Josh \"Hey You\" Harris\nHarlen \"UEAKCrash\" Linke\nJake \"Jukebox\" Jackubowski\nPsyke"
 "pl_millstone_event_authors"	"Tomi \"ICS\" Uurainen"
 "pl_snowycoast_authors"			"E-Arkham\nFissionMetroid101"
 "cp_vanguard_authors"			"Maxime \"Mimas Torres\" Dupuis\nKevin \"Ravidge\" Brook\nGavin \"Equinoxo\" Sawford"
 "ctf_landfall_authors"			"Andrew \"Dr. Spud\" Thompson\nFay L. \"nineaxis\" Fabry\nMark \"Shmitz\" Major"
 "koth_highpass_authors"			"Yannick \"Bloodhound\" Milhahn\n\"Psy\"\nJesús \"Drawer\" Vera"
-"cp_sunshine_authors"		"Rebecca \"phi\" Ailes\nKimberly \"iiboharz\" Riswick\nSebastian \"Seba\" Grus\nMellowretro\nTim \"SediSocks\" Brown Lees"
+"cp_sunshine_authors"		"Rebecca \"phi\" Ailes\nKim \"iiboharz\" Riswick\nSebastian \"Seba\" Grus\nMellowretro\nTim \"SediSocks\" Brown Lees"
 "cp_metalworks_authors"		"Ian \"Scorpio Uprising\" Cuslidge"
 "pl_swiftwater_final1_authors"	"Aaron \"Schwa\" McCallen\nLemon"
 "koth_maple_ridge_event_authors"	"Sammy \"Berry\" Bunting\nTheo \"TheoF114\" Fletcher"
@@ -5631,7 +5629,7 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "koth_sawmill_event_authors"	"Eric \"erk\" Browning\nAeon \"Void\" Bollig\nJuniper\nAlex \"FGD5\" Stewart"
 "ctf_helltrain_event_authors"	"Matthew \"Panckakebro\" Hiller\nElián \"iron\" Rodríguez\nPhe\nDenis \"xB33\" Varchulik\nRyan \"Chill\" Foy\nCaleb \"Pixenal\" Dawson\nWilliam \"Cheesypuff\" Bartley-Bolster\nBattoign\nBailey \"Glitch2\" Hodges\nEmNudge\nOliver \"OverPovered\" Pennanen\nJames \"Piratefoodog\" Russell"
 "plr_hacksaw_event_authors"		"Liam \"Diva Dan\" Moffitt\nViscaedis\nAl \"Square\" Rodgers\nE-Arkham\nSeb \"Tianes\" Necula\nBenjamin \"blaholtzen\" Blåholtz\nAeon \"Void\" Bollig\nJuniper\nAlex \"FGD5\" Stewart"
-"ctf_crasher_authors"			"Lauren \"Yrrzy\" Godfrey\nAse \"pont\" Kirkham\nLiam \"Diva Dan\" Moffitt\nBenjamin \"Benjamoose\" Rudman\nKimberly \"iiboharz\" Riswick\nFreyja"
+"ctf_crasher_authors"			"Lauren \"Yrrzy\" Godfrey\nAse \"pont\" Kirkham\nLiam \"Diva Dan\" Moffitt\nBenjamin \"Benjamoose\" Rudman\nKim \"iiboharz\" Riswick\nFreyja"
 "pl_sludgepit_event_authors"	"SirPontus\nMichał \"AsG_Alligator\" Byczko\nWalter \"Waffe\" Grönholm\nAlex \"Rexy\" Kreeger"
 "cp_spookeyridge_authors"		"Harlen \"UEAKCrash\" Linke\nJoshua \"HeyYou\" Harris\nSeth \"xzzy\" Graham\nPearForceOne\nFissionMetroid101\nAl \"Square\" Rodgers\nLiam \"Diva Dan\" Moffitt"
 "cp_frostwatch_authors"			"Elián \"iron\" Rodríguez\nRyan \"Chill\" Foy\nTristan \"Alox\" Haguet\nBattoign\nLouie \"bakscratch\" Turner"
@@ -5644,8 +5642,8 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "pl_phoenix_authors"			"Evan \"Defcon\" LeBlanc\nLiam \"Diva Dan\" Moffitt\nNickolas \"KrazyZark\" Fenech\nNeal \"Blade x64\" Smart\nStuffy360"
 "pl_cashworks_authors"			"Wojciech \"eerieone\" Michalak\nMoritz \"moe012\" Horn\nSean \"Artesia\" Pennock"
 "pl_venice_authors"				"JimWood\nTanookiSuit3"
-"cp_reckoner_authors"			"Bec \"phi\" Ailes\nKimberly \"iiboharz\" Riswick\nFreyja\nE-Arkham\nMaxime \"Fubar\" Dupuis\nZoey Smith\nJen \"NeoDement\" Burnett\nAl \"Square\" Rodgers\n'Rito\nAlex \"Rexy\" Kreeger\nSebastian Grus"
-"cp_sulfur_authors"				"Freyja\nE-Arkham\nSarexicus\n'Rito\ndonhonk\nKimberly \"iiboharz\" Riswick\nLauren \"Yrrzy\" Godfrey\nMaxime \"Fubar\" Dupuis"
+"cp_reckoner_authors"			"Bec \"phi\" Ailes\nKim \"iiboharz\" Riswick\nFreyja\nE-Arkham\nMaxime \"Fubar\" Dupuis\nZoey Smith\nJen \"NeoDement\" Burnett\nAl \"Square\" Rodgers\n'Rito\nAlex \"Rexy\" Kreeger\nSebastian Grus"
+"cp_sulfur_authors"				"Freyja\nE-Arkham\nSarexicus\n'Rito\ndonhonk\nKim \"iiboharz\" Riswick\nLauren \"Yrrzy\" Godfrey\nMaxime \"Fubar\" Dupuis"
 "cp_hardwood_final_authors"		"Ben \"Squishy\" Dowman\nEmil Sharafeev\nFaye\nPuinguin \nLiam \"Diva Dan\" Moffitt\nE-Arkham\nRoman \"FanCyy\" Malashkevich"
 "ctf_pelican_peak_authors"		"Chris \"Another Bad Pun\" Williams\nBec \"phi\" Ailes\nJames \"chin\" Hayes\nEric \"erk\" Browning\nLiam \"Diva Dan\" Moffitt\nStuffy360\nAeon \"Void\" Bollig\nNickolas \"KrazyZark\" Fenech\nEmil Sharafeev"
 "pd_selbyen_authors"			"Joel \"zythe_\" Morscher\nRhafael \"Rhamkin\" Oliveira\nAlex \"FGD5\" Stewart\nBenjamin \"blaholtzen\" Blåholtz\nMatthew \"MegapiemanPHD\" Simmons\nLo-fi Longcat"
@@ -5700,9 +5698,9 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "vsh_maul_authors"				"Matthew Scott \"MegapiemanPHD\" Simmons\nBrandon \"Bonk Nickeltoon\" Koller\nSzabó \"Maxxy\" Attila\nPatrick \"Zeus\" Hennessy\nLizard Of Oz\nStuffy360\nJames Jameson\nPhe\nMattie Konig\nAlex \"FGD5\" Stewart\nMaksim \"Velly\" Streltsov\nJason \"Yaki\" Herman\nJesse \"Custard1\" Budd\nJoaquim \"JPRAS\" Silva\nSamuel \"ChargingTurnip\" Turner\nAlex \"Lacry\" Couto\nJames \"McGuinnsBook\" McGuinn\nTorkil \"TheLazerSofa\" Malvik Bidtnes\nSky"
 "pl_citadel_authors"			"Evan \"Defcon\" LeBlanc\nNickolas \"KrazyZark\" Fenech\nSarexicus\nFreyja\nFicool2"
 "pl_aquarius_authors"			"Alien31\nAndrew \"Bengali Hedgehog\" Mishchuk\nChristoph \"Gadget\" Manschitz\nDansky\nLogan \"Cipherlock\" Eaton\nLucky\nMitchell \"AltraNade\" Leyte\nNeal \"Blade x64\" Smart\nSzabó \"Maxxy\" Attila\nTorkil \"TheLazerSofa\" Malvik Bidtnes\nMaxime \"Fubar\" Dupuis"
-"cp_fulgur_authors"				"Michał \"AsG_Alligator\" Byczko\nAeon \"Void\" Bollig\nKimberly \"iiboharz\" Riswick\nAlex \"Rexy\" Kreeger\nJuniper\nBerry\nMaxime \"Fubar\" Dupuis"
+"cp_fulgur_authors"				"Michał \"AsG_Alligator\" Byczko\nAeon \"Void\" Bollig\nKim \"iiboharz\" Riswick\nAlex \"Rexy\" Kreeger\nJuniper\nBerry\nMaxime \"Fubar\" Dupuis"
 "cp_cargo_authors"				"Phe\nJoel \"zythe_\" Morscher\nIlija \"Potat Master\" Radošević\nChristoph \"Gadget\" Manschitz\nFreyja\nAlex \"FGD5\" Stewart\nBenjamin \"blaholtzen\" Blåholtz\nSonoma \"Sono\" Bryer"
-"cp_conifer_authors"			"Michał \"AsG_Alligator\" Byczko\nAeon \"Void\" Bollig\nKimberly \"iiboharz\" Riswick\nIvan \"Crowbar\" Sokolov\nEArkham\nAlex \"MaccyF\" MacFarquhar\nMaxime \"Fubar\" Dupuis"
+"cp_conifer_authors"			"Michał \"AsG_Alligator\" Byczko\nAeon \"Void\" Bollig\nKim \"iiboharz\" Riswick\nIvan \"Crowbar\" Sokolov\nEArkham\nAlex \"MaccyF\" MacFarquhar\nMaxime \"Fubar\" Dupuis"
 "koth_boardwalk_authors"		"Aeon \"Void\" Bollig\nJuniper\nCody \"MasterGir\" Littlefield\nLiam \"Diva Dan\" Moffitt\nFreyja\nZoey\nBenjamin \"blaholtzen\" Blåholtz"
 "koth_blowout_authors"			"Joel \"zythe_\" Morscher\nPhe\nAlex \"FGD5\" Stewart\nBenjamin \"blaholtzen\" Blåholtz\nLothudus\nMitchell \"AltraNade\" Leyte"
 "koth_mannhole_authors"			"Harlen \"UEAKCrash\" Linke\nAeon \"Void\" Bollig\nBenjamin \"blaholtzen\" Blåholtz\nAlex \"FGD5\" Stewart\nAl \"Square\" Rodgers\nNorman \"Mikusch\" Masanek\nJuniper\ndonhonk\nFreyja"
@@ -5730,7 +5728,10 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "koth_trainsawlaser_authors"	"Harlen \"UEAKCrash\" Linke\nAeon \"Void\" Bollig\nficool2\nBen \"UEAKSpearmint\" Lombard\nFissionMetroid101\nJuniper\nFreyja"
 "ctf_medi_evil_authors"			"Tristan \"Alox\" Haguet\nChristoph \"Gadget\" Manschitz\nAeon \"Void\" Bollig\nFreyja"
 "cp_wildcat_event_authors"		"Cin \"Cincomma\" Lupus\nMadelyn Mâché\nIshmael \"I dinne ken\" Norman\nPatrik \"Nat-Tea\" Naplava\nLiam \"Diva Dan\" Moffitt"
-
+"pl_permafrost_authors"			"Artemy \"FlowerShopGuy\" Maltsev\nOliver \"OverPovered\" Pennanen\nAeon \"Void\" Bollig\nStuffy360"
+"pl_sawtooth_authors"			"Joel \"zythe_\" Morscher\nViscaedis\nFreyja\nKirill \"BadassCook\" Ruzanov\nAl \"Square\" Rodgers\nLiam \"Diva Dan\" Moffitt"
+"cp_outpost_authors"			"Tristan \"Alox\" Haguet\nJoel \"zythe_\" Morscher\nAeon \"Void\" Bollig\nStuffy360"
+"koth_fjord_authors"			"Aleksei \"Fiddleford\" Istomin\nTorkil \"TheLazerSofa\" Malvik Bidtnes\nOperabay\nGlebotron"
 "TF_YourStats"					"As tuas estatísticas"
 "TF_DuckPromoList"				"-Acessório para todas as classes com 11 estilos\n-Regista as tuas estatísticas durante o evento do 'End of the Line'\n-Vê as estatísticas dos teus amigos e compete com eles\n-Lucros das vendas remetem para a equipa do 'End of the Line'"
 "TF_GetDucky"					"Vamos lá"
@@ -5886,7 +5887,7 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_MapToken_GorgeEvent_AdText"	"-Com a compra deste item estarás a apoiar diretamente o criador do mapa comunitário Gorge Event."
 "TF_Map_SunshineEvent"			"Sinshine"
 "TF_MapToken_SunshineEvent"		"Selo de Mapa - Sinshine"
-"TF_MapToken_SunshineEvent_Desc"	"Um mapa de Pontos de Controlo\n\nCriado por Rebecca \"phi\" Ailes, Kimberly \"iiboharz\" Riswick e Harlen \"UEAKCrash\" Linke\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Sinshine. Mostra o teu apoio hoje!"
+"TF_MapToken_SunshineEvent_Desc"	"Um mapa de Pontos de Controlo\n\nCriado por Rebecca \"phi\" Ailes, Kim \"iiboharz\" Riswick e Harlen \"UEAKCrash\" Linke\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Sinshine. Mostra o teu apoio hoje!"
 "TF_MapToken_SunshineEvent_AdText"	"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Sinshine."
 "TF_Map_MoonshineEvent"				"Moonshine Event"
 "TF_MapToken_MoonshineEvent"		"Selo de Mapa - Moonshine Event"
@@ -5914,7 +5915,7 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_MapToken_Highpass_AdText"		"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Highpass."
 "TF_Map_Sunshine"					"Sunshine"
 "TF_MapToken_Sunshine"				"Selo de Mapa - Sunshine"
-"TF_MapToken_Sunshine_Desc"			"Um mapa de Pontos de Controlo\n\nCriado por Rebecca \"phi\" Ailes, Kimberly \"iiboharz\" Riswick, Sebastian Grus, Mellowretro e Tim \"SedimentarySocks\" BL\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Sunshine. Mostra o teu apoio hoje!"
+"TF_MapToken_Sunshine_Desc"			"Um mapa de Pontos de Controlo\n\nCriado por Rebecca \"phi\" Ailes, Kim \"iiboharz\" Riswick, Sebastian Grus, Mellowretro e Tim \"SedimentarySocks\" BL\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Sunshine. Mostra o teu apoio hoje!"
 "TF_MapToken_Sunshine_AdText"		"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Sunshine."
 "TF_Map_Metalworks"					"Metalworks"
 "TF_MapToken_Metalworks"			"Selo de Mapa - Metalworks"
@@ -6078,7 +6079,7 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_MapToken_Bonesaw_AdText"		"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa Bonesaw."
 "TF_Map_Crasher"					"Crasher"
 "TF_MapToken_Crasher"				"Selo de Mapa - Crasher"
-"TF_MapToken_Crasher_Desc"			"Um mapa de Capturar a Mala\n\nCriado por Lauren \"Yrrzy\" Godfrey, Ase \"pont\" Kirkham, Liam \"Diva Dan\" Moffitt, Benjamin \"Benjamoose\" Rudman, Kimberly \"iiboharz\" Riswick e Freyja\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Crasher. Mostra o teu apoio hoje!"
+"TF_MapToken_Crasher_Desc"			"Um mapa de Capturar a Mala\n\nCriado por Lauren \"Yrrzy\" Godfrey, Ase \"pont\" Kirkham, Liam \"Diva Dan\" Moffitt, Benjamin \"Benjamoose\" Rudman, Kim \"iiboharz\" Riswick e Freyja\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Crasher. Mostra o teu apoio hoje!"
 "TF_MapToken_Crasher_AdText"		"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Crasher."
 "TF_Map_Ghoulpit"					"Ghoulpit"
 "TF_MapToken_Ghoulpit"				"Selo de Mapa - Ghoulpit"
@@ -6130,11 +6131,11 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_MapToken_Venice_AdText"			"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Venice."
 "TF_Map_Reckoner"					"Reckoner"
 "TF_MapToken_Reckoner"				"Selo de Mapa - Reckoner"
-"TF_MapToken_Reckoner_Desc"			"Um mapa de Pontos de Controlo\n\nCriado por Bec \"phi\" Ailes, Kimberly \"iiboharz\" Riswick, Freyja, E-Arkham, Maxime \"Fubar\" Dupuis, Zoey Smith, Jen \"NeoDement\" Burnett, Al \"Square\" Rodgers, 'Rito, Alex \"Rexy\" Kreeger e Sebastian Grus\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Reckoner. Mostra o teu apoio hoje!"
+"TF_MapToken_Reckoner_Desc"			"Um mapa de Pontos de Controlo\n\nCriado por Bec \"phi\" Ailes, Kim \"iiboharz\" Riswick, Freyja, E-Arkham, Maxime \"Fubar\" Dupuis, Zoey Smith, Jen \"NeoDement\" Burnett, Al \"Square\" Rodgers, 'Rito, Alex \"Rexy\" Kreeger e Sebastian Grus\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Reckoner. Mostra o teu apoio hoje!"
 "TF_MapToken_Reckoner_AdText"		"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Reckoner."
 "TF_Map_Sulfur"						"Sulfur"
 "TF_MapToken_Sulfur"				"Selo de Mapa - Sulfur"
-"TF_MapToken_Sulfur_Desc"			"Um mapa de Ataque/Defesa de Pontos de Controlo\n\nCriado por Freyja, E-Arkham, Sarexicus, 'Rito, donhonk, Kimberly \"iiboharz\" Riswick, Lauren \"Yrrzy\" Godfrey e Maxime \"Fubar\" Dupuis\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Sulfur. Mostra o teu apoio hoje!"
+"TF_MapToken_Sulfur_Desc"			"Um mapa de Ataque/Defesa de Pontos de Controlo\n\nCriado por Freyja, E-Arkham, Sarexicus, 'Rito, donhonk, Kim \"iiboharz\" Riswick, Lauren \"Yrrzy\" Godfrey e Maxime \"Fubar\" Dupuis\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Sulfur. Mostra o teu apoio hoje!"
 "TF_MapToken_Sulfur_AdText"			"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Sulfur."
 "TF_Map_Hardwood"					"Hardwood"
 "TF_MapToken_Hardwood"				"Selo de Mapa - Hardwood"
@@ -6354,7 +6355,7 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_MapToken_Aquarius_AdText"		"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Aquarius."
 "TF_Map_Fulgur"						"Fulgur"
 "TF_MapToken_Fulgur"				"Selo de Mapa - Fulgur"
-"TF_MapToken_Fulgur_Desc"			"Um mapa de Ataque/Defesa de Pontos de Controlo\n\nCriado por Michał \"AsG_Alligator\" Byczko, Aeon \"Void\" Bollig, Kimberly \"iiboharz\" Riswick, Alex \"Rexy\" Kreeger, Juniper, Berry e Maxime \"Fubar\" Dupuis\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Fulgur. Mostra o teu apoio hoje!"
+"TF_MapToken_Fulgur_Desc"			"Um mapa de Ataque/Defesa de Pontos de Controlo\n\nCriado por Michał \"AsG_Alligator\" Byczko, Aeon \"Void\" Bollig, Kim \"iiboharz\" Riswick, Alex \"Rexy\" Kreeger, Juniper, Berry e Maxime \"Fubar\" Dupuis\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Fulgur. Mostra o teu apoio hoje!"
 "TF_MapToken_Fulgur_AdText"			"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Fulgur."
 "TF_Map_Cargo"						"Cargo"
 "TF_MapToken_Cargo"					"Selo de Mapa - Cargo"
@@ -6362,7 +6363,7 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_MapToken_Cargo_AdText"			"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Cargo."
 "TF_Map_Conifer"					"Conifer"
 "TF_MapToken_Conifer"				"Selo de Mapa - Conifer"
-"TF_MapToken_Conifer_Desc"			"Um mapa de Ataque/Defesa de Pontos de Controlo\n\nCriado por Michał \"AsG_Alligator\" Byczko, Aeon \"Void\" Bollig, Kimberly \"iiboharz\" Riswick, Ivan \"Crowbar\" Sokolov, EArkham, Alex \"MaccyF\" MacFarquhar e Maxime \"Fubar\" Dupuis\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Conifer. Mostra o teu apoio hoje!"
+"TF_MapToken_Conifer_Desc"			"Um mapa de Ataque/Defesa de Pontos de Controlo\n\nCriado por Michał \"AsG_Alligator\" Byczko, Aeon \"Void\" Bollig, Kim \"iiboharz\" Riswick, Ivan \"Crowbar\" Sokolov, EArkham, Alex \"MaccyF\" MacFarquhar e Maxime \"Fubar\" Dupuis\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Conifer. Mostra o teu apoio hoje!"
 "TF_MapToken_Conifer_AdText"		"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Conifer."
 "TF_Map_Boardwalk"					"Boardwalk"
 "TF_MapToken_Boardwalk"				"Selo de Mapa - Boardwalk"
@@ -6472,7 +6473,11 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_MapToken_ScaredyCat"			"Selo de Mapa - Scaredy-Cat"
 "TF_MapToken_ScaredyCat_Desc"		"Um mapa de Ataque/Defesa de Pontos de Controlo\n\nCriado por Cin \"Cincomma\" Lupus, Madelyn Mâché, Ishmael \"I dinne ken\" Norman, Patrik \"Nat-Tea\" Naplava, and Liam \"Diva Dan\" Moffitt\n\nCom a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Scaredy-Cat. Mostra o teu apoio hoje!"
 "TF_MapToken_ScaredyCat_AdText"		"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Scaredy-Cat."
-
+"TF_Map_Permafrost"					"Permafrost"
+"TF_MapToken_Permafrost"			"Selo de Mapa - Permafrost"
+"TF_MapToken_Permafrost_AdText"		"-Com a compra deste item estarás a apoiar diretamente os criadores do mapa comunitário Permafrost."
+"TF_Map_Sawtooth"					"Sawtooth"
+"TF_MapToken_Sawtooth"				"Selo de Mapa - Sawtooth"
 "TF_Map_Unknown"				"Mapa não encontrado!"
 "TF_Map_cp_powerhouse"			"Powerhouse"
 "TF_Map_cp_dustbowl"			"Dustbowl"
@@ -6713,7 +6718,6 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_Map_Trainsawlaser_StrangePrefix"	" e Perigoso"
 "TF_Map_MediEvil_StrangePrefix"			" e Demoníaco"
 "TF_Map_ScaredyCat_StrangePrefix"		" e Aboborado"
-
 "TF_MapDonationLevel_Bronze"	"Bronze:"
 "TF_MapDonationLevel_Silver"	"Prata:"
 "TF_MapDonationLevel_Gold"	"Ouro:"
@@ -7546,7 +7550,6 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "ctf_medi_evil_goal"					"Rouba a arca de informações secretas da base inimiga."
 "cp_holyhell_red_wins"					"Vitória da equipa RED!"
 "cp_holyhell_blue_wins"					"Vitória da equipa BLU!"
-
 // Win panel strings
 "Winpanel_Team1"			"EQUIPA"
 "Winpanel_Team2"			"Equipa"
@@ -9701,7 +9704,7 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_MVM_MAPS_MANNHATTAN_MYSTERY_NAME"					"Agora Legal de se Comer"
 "TF_MVM_MAPS_MANNHATTAN_MYSTERY_DESC"					"Em Manhattan, uuuhh UUH AHH AAAHHH!!!"
 "TF_MVM_MAPS_MANNHATTAN_NO_GATES_NAME"					"Saiam do Meu Relvado"
-"TF_MVM_MAPS_MANNHATTAN_NO_GATES_DESC"					"Completa uma missão avançada sem perder um único portão em Mannhatten."
+"TF_MVM_MAPS_MANNHATTAN_NO_GATES_DESC"					"Completa uma missão avançada sem perder um único portão em Mannhattan."
 "TF_MVM_MAPS_MANNHATTAN_STUN_RADIOWAVE_NAME"			"Desinstalação de Software"
 "TF_MVM_MAPS_MANNHATTAN_STUN_RADIOWAVE_DESC"			"Juntamente com a tua equipa, destrói 50 robots atordoados pelas ondas de rádio numa missão avançada em Mannhattan."
 "TF_MVM_MAPS_MANNHATTAN_BOMB_BOT_GRIND_NAME"			"Ataque Urbano"
@@ -9709,9 +9712,7 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_MVM_SENTRY_BUSTER_FRIENDLY_FIRE_NAME"				"Rebenta-robots"
 "TF_MVM_SENTRY_BUSTER_FRIENDLY_FIRE_DESC"				"Destrói 5 robots com uma única explosão proveniente da detonação de um rebenta-sentinelas."
 "TF_MVM_SNIPER_COLLECT_HEADSHOT_MONEY_NAME"				"Banca!"
-"TF_MVM_SNIPER_COLLECT_HEADSHOT_MONEY_DESC"				"Enquanto Sniper, adquire 500 créditos numa missão sem nunca passares por cima dos maços de notas."
 "TF_MVM_MEDIC_SHIELD_BLOCK_DAMAGE_NAME"					"Muro da Dor"
-"TF_MVM_MEDIC_SHIELD_BLOCK_DAMAGE_DESC"					"Enquanto Medic, bloqueia 5000 de dano com o escudo numa só vida."
 "TF_MVM_MEDIC_REVIVE_TEAMMATES_NAME"					"O Reanimador Implacável 2"
 "TF_MVM_MEDIC_REVIVE_TEAMMATES_DESC"					"Usa uma ÜberCarga para ressuscitar rapidamente 2 companheiros de equipa em 5 segundos."
 "TF_MVM_ROCKET_SPECIALIST_KILL_GRIND_NAME"				"Limpeza de Robots"
@@ -10807,7 +10808,6 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "TF_StrangeFilter_CommunityMapMediEvil_Desc"		"Adicionar este Filtro Estranho a um item Estranho e selecionar uma das suas estatísticas irá restringir a contagem dessa estatística a eventos ocorrentes no mapa Medi-Evil."
 "TF_StrangeFilter_CommunityMapScaredyCat"			"Filtro Estranho: Scaredy-Cat (Comunidade)"
 "TF_StrangeFilter_CommunityMapScaredyCat_Desc"		"Adicionar este Filtro Estranho a um item Estranho e selecionar uma das suas estatísticas irá restringir a contagem dessa estatística a eventos ocorrentes no mapa Scaredy-Cat."
-
 "TF_StrangeFilter_Map2fort"				"Filtro Estranho: 2Fort"
 "TF_StrangeFilter_Map2fort_Desc"		"Adicionar este Filtro Estranho a um item Estranho e selecionar uma das suas estatísticas irá restringir a contagem dessa estatística a eventos ocorrentes no mapa 2Fort."
 "TF_StrangeFilter_MapDustbowl"				"Filtro Estranho: Dustbowl"
@@ -11691,7 +11691,6 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "Winter2025Cosmetics_collection_desc"		"Itens da Coleção de Acessórios de Inverno 2025:"
 "Summer2026Cosmetics_collection"			"Coleção de Acessórios de Verão 2026"
 "Summer2026Cosmetics_collection_desc"		"Itens da Coleção de Acessórios de Verão 2026:"
-
 "Footer_GunMettleCosmetics"					"Pode conter itens Estranhos ou Inusuais da Gun Mettle"
 "TF_GunMettleCosmeticCase"					"Caixa de Acessórios Gun Mettle"
 "TF_GunMettleCosmeticCase_desc"				"Esta caixa está trancada e necessita de uma Chave da Caixa de Acessórios Gun Mettle para ser aberta.\n\nContém um item comunitário da Coleção de Acessórios Gun Mettle."
@@ -13515,7 +13514,6 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "Attrib_Particle426"			"Semblante Gritante"
 "Attrib_Particle427"			"Semblante Uivante"
 "Attrib_Particle428"			"Semblante Berrante"
-
 // Weapon Unusual
 "Attrib_Particle701"			"Quente"
 "Attrib_Particle702"			"Isótopo"
@@ -13805,7 +13803,6 @@ Item entregue àqueles que fizeram donativos durante a tour de caridade de novem
 "Attrib_Particle3240"		"Raios Gama"
 "Attrib_Particle3241"		"Fusão Nuclear"
 "Attrib_Particle3242"		"Radioatividade"
-
 // End Unusual taunt FX
 
 "Attrib_KillStreakEffect"	"Efeito Killstreak: %s1"
@@ -19040,6 +19037,8 @@ D-pad = mover, gatilhos = mais rápido, Botão A = linha seguinte."
 "TF_taunt_sear_you_later"					"Provocação: Adeus Ardente"
 "TF_taunt_sear_you_later_Desc"				"Nome original inglês: TAUNT: SEAR YOU LATER\n\nProvocação para o Pyro criada pela comunidade."
 "TF_taunt_sear_you_later_AdText"			"-Provocação para o Pyro criada pela comunidade"
+"TF_taunt_get_well_soon_AdText"				"-Provocação para o Medic criada pela\ncomunidade"
+"TF_taunt_no_sweat_AdText"					"-Provocação para todas as classes criada pela\ncomunidade"
 // END WORKSHOP ITEMS
 
 "TF_BreatherBag"					"O Saco Respiratório"	// ADD THE
@@ -20431,7 +20430,6 @@ D-pad = mover, gatilhos = mais rápido, Botão A = linha seguinte."
 "TF_hwn2026_crown_kingdom"				"Coroa d'El-Rei"
 "TF_hwn2026_scaled_surcoat"				"Equipamento de Escamas"
 "TF_hwn2026_twain_tassets"				"Botas Beligerentes"
-
 "TF_style_bullets"						"Com balas"
 "TF_style_nobullets"					"Sem balas"
 "TF_style_grenades"						"Com granadas"

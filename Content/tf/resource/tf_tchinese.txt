@@ -1726,7 +1726,6 @@
 "TF_TournamentMedal_Summer2027"	"2027 夏季"
 "TF_TournamentMedal_Autumn2027"	"2027 年秋季"
 "TF_TournamentMedal_Winter2027"	"2027 冬季"
-
 "TF_TournamentMedal_April2019"	"2019 年 4 月"
 
 "TF_TournamentMedal_Cup1"		"盃賽 1"
@@ -1871,7 +1870,6 @@
 "TF_TournamentMedal_AF_Highlander_Cup_2nd"			"AsiaFortress Highlander 盃亞軍"
 "TF_TournamentMedal_AF_Highlander_Cup_3rd"			"AsiaFortress Highlander 盃季軍"
 "TF_TournamentMedal_AF_Highlander_Cup_Participant"	"AsiaFortress Highlander 盃參賽者"
-																				   
 "TF_RETF2_EE22_6v6_Winner"					"RETF2 EE22 6v6 贏家"
 "TF_RETF2_EE22_6v6_Participant"				"RETF2 EE22 6v6 參與者"
 "TF_RETF2_EE22_4v4_Winner"					"RETF2 EE22 4v4 贏家"
@@ -2181,6 +2179,7 @@
 "TF_Medal_HugsTF_2017_Desc"		"頒給參加或者是在 Hugs.tf 2017 慈善活動中做出貢獻的人"
 "TF_Medal_HugsTF_2018"		"誠摯的英雄" // ADD THE
 "TF_Medal_HugsTF_2018_Desc"		"頒給參加或者是在 Hugs.tf 2018 慈善活動中做出貢獻的人"
+"TF_Medal_HugsTF_2018_Desc"		"Awarded to those who contributed to or participated in the Hugs.tf 2018 charity event"
 "TF_Medal_HeartfeltHug_2023"		"2023 年衷心擁抱" // ADD THE
 "TF_Medal_HeartfeltHug_2023_Desc"		"很久很久以前，有個睿智的靈魂告訴了我們一個秘密：每天都要給出一個溫暖的擁抱！但他不知道的是：我們照著字面意義執行，而且還掀起了一股全球抱抱風潮。"
 "TF_Medal_HeartfeltHero_2023"		"2023 年誠摯的英雄" // ADD THE
@@ -2461,7 +2460,6 @@
 "TF_TournamentMedal_RGLgg_6v6_Amateur_Participant"		"RGL.gg - 業餘組參賽者 - 6v6"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Participant"		"RGL.gg - 新手組參賽者 - 6v6"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Cup"				"RGL.gg - 新手盃 - 6v6"
-
 "TF_TournamentMedal_TitaniumTank_Participant_2017"	"2017 年 Titanium Tank Participant 參加者"
 "TF_TournamentMedal_TitaniumTank_Participant_2017_Desc"	"這枚徽章證明了你曾英勇面對瘋狂機器人大軍！做得好啊，老兄！頒給所有參與 Potato MvM 伺服器社群 MvM 活動的參與者！"
 
@@ -3681,9 +3679,6 @@
 "TF_TournamentMedal_Particle2_Staff"					"Particle Mayhem 2 - 工作人員"
 "TF_TournamentMedal_Particle2_Staff_Desc"				"這個小傢伙拿來當鬧鐘再適合不過了。"
 
-"TF_TournamentMedal_Painters_First"						"Painter's Workshop 冠軍勳章"
-"TF_TournamentMedal_Painters_Second"					"Painter's Workshop 亞軍勳章"
-"TF_TournamentMedal_Painters_Third"						"Painter's Workshop 季軍勳章"
 "TF_TournamentMedal_Painters_Winner"					"Painter's Workshop 獲勝者"
 "TF_TournamentMedal_Painters_Runner"					"Painter's Workshop 獲獎者"
 "TF_TournamentMedal_Painters_Mooncrash_Desc"			"感謝您對 2026 年「月墜行動」活動做出超凡脫俗的貢獻。"
@@ -3894,7 +3889,6 @@
 "TF_Wearable_Wrap"					"披肩"
 "TF_Wearable_Crown"					"頭冠"
 "TF_Wearable_Jersey"				"運動服"
-
 "TF_RobotPart_Type"	"機器人零件"
 "TF_CircuitBoard_Type"	"迴路板"
 
@@ -5584,14 +5578,12 @@
 "arena_byre_authors"			"Anya 'Idolon' Spadin\nGavin 'Equinoxo' Sawford\nGuy 'Gerbil' Ross\nHellJumper\nKevin 'Ravidge' Brook\nMatt 'Boylee' Boyle\nSebastian 'Seba' Grus\nUmbratile\nThe Ronin"
 "koth_probed_authors"			"Harlen 'UEAKCrash' Linke\nFissionMetroid101\nMiguel 'BANG!' Melara\nKevin 'Ravidge' Brook\nThe Ronin"
 "cp_gorge_event_authors"		"Paul 'puxorb' Broxup"
-"cp_sunshine_event_authors"		"Rebecca 'phi' Ailes\nKimberly 'iiboharz' Riswick\nHarlen 'UEAKCrash' Linke"
 "koth_moonshine_event_authors"	"Josh 'Hey You' Harris\nHarlen 'UEAKCrash' Linke\nJake 'Jukebox' Jackubowski\nPsyke"
 "pl_millstone_event_authors"	"Tomi 'ICS' Uurainen"
 "pl_snowycoast_authors"			"E-Arkham\nFissionMetroid101"
 "cp_vanguard_authors"			"Maxime 'Fubar' Dupuis\nKevin 'Ravidge' Brook\nGavin 'Equinoxo' Sawford"
 "ctf_landfall_authors"			"Andrew 'Dr. Spud' Thompson\nWade 'Nineaxis' Fabry\nMark 'Shmitz' Major\n"
 "koth_highpass_authors"			"Yannick 'Bloodhound' Milhahn\n'Psy'\nJesús 'Drawer' Vera"
-"cp_sunshine_authors"		"Rebecca 'phi' Ailes\nKimberly 'iiboharz' Riswick\nSebastian Grus\nMellowretro\nTim 'SedimentarySocks' BL"
 "cp_metalworks_authors"		"Ian 'Scorpio Uprising' Cuslidge"
 "pl_swiftwater_final1_authors"	"Aaron 'Schwa' McCallen\nLemon"
 "koth_maple_ridge_event_authors"	"Sammy 'Berry' Bunting\nTheo 'TheoF114' Fletcher"
@@ -5632,7 +5624,6 @@
 "koth_sawmill_event_authors"	"Eric 'erk' Browning\nAeon 'Void' Bollig\nJuniper\nAlex 'FGD5' Stewart"
 "ctf_helltrain_event_authors"	"Matthew 'Panckakebro' Hiller\nElián 'iron' Rodríguez\nPhe\nDenis 'xB33' Varchulik\nRyan 'Chill' Foy\nCaleb 'Pixenal' Dawson\nWilliam 'Cheesypuff' Bartley-Bolster\nBattoign\nBailey 'Glitch2' Hodges\nEmNudge\nOliver 'OverPovered' Pennanen\nJames 'Piratefoodog' Russell"
 "plr_hacksaw_event_authors"		"Liam 'Diva Dan' Moffitt\nViscaedis\nAl 'Square' Rodgers\nE-Arkham\nSeb 'Tianes' Necula\nBenjamin 'blaholtzen' Blåholtz\nAeon 'Void' Bollig\nJuniper\nAlex 'FGD5' Stewart"
-"ctf_crasher_authors"			"Lauren 'Yrrzy' Godfrey\nAse 'pont' Kirkham\nLiam 'Diva Dan' Moffitt\nBenjamin 'Benjamoose' Rudman\nKimberly 'iiboharz' Riswick\nFreyja"
 "pl_sludgepit_event_authors"	"SirPontus\nMichał 'AsG_Alligator' Byczko\nWalter 'Waffe' Grönholm\nAlex 'Rexy' Kreeger"
 "cp_spookeyridge_authors"		"Harlen 'UEAKCrash' Linke\nJoshua 'HeyYou' Harris\nSeth 'xzzy' Graham\nPearForceOne\nFissionMetroid101\nAl 'Square' Rodgers\nLiam 'Diva Dan' Moffitt"
 "cp_frostwatch_authors"			"Elián 'iron' Rodríguez\nRyan 'Chill' Foy\nTristan 'Alox' Haguet\nBattoign\nLouie 'bakscratch' Turner"
@@ -5645,8 +5636,6 @@
 "pl_phoenix_authors"			"Evan 'Defcon' LeBlanc\nLiam 'Diva Dan' Moffitt\nNickolas 'KrazyZark' Fenech\nNeal 'Blade x64' Smart\nStuffy360"
 "pl_cashworks_authors"			"Wojciech 'eerieone' Michalak\nMoritz 'moe012' Horn\nSean 'Artesia' Pennock"
 "pl_venice_authors"				"JimWood\nTanookiSuit3"
-"cp_reckoner_authors"			"Bec 'phi' Ailes\nKimberly 'iiboharz' Riswick\nFreyja\nE-Arkham\nMaxime 'Fubar' Dupuis\nZoey Smith\nJen 'NeoDement' Burnett\nAl 'Square' Rodgers\n'Rito\nAlex 'Rexy' Kreeger\nSebastian Grus"
-"cp_sulfur_authors"				"Freyja\nE-Arkham\nSarexicus\n'Rito\ndonhonk\nKimberly 'iiboharz' Riswick\nLauren 'Yrrzy' Godfrey\nMaxime 'Fubar' Dupuis"
 "cp_hardwood_final_authors"		"Ben 'Squishy' Dowman\nEmil Sharafeev\nFaye\nPuinguin \nLiam 'Diva Dan' Moffitt\nE-Arkham\nRoman 'FanCyy' Malashkevich"
 "ctf_pelican_peak_authors"		"Chris 'Another Bad Pun' Williams\nBec 'phi' Ailes\nJames 'chin' Hayes\nEric 'erk' Browning\nLiam 'Diva Dan' Moffitt\nStuffy360\nAeon 'Void' Bollig\nNickolas 'KrazyZark' Fenech\nEmil Sharafeev"
 "pd_selbyen_authors"			"Joel 'zythe_' Morscher\nRhafael 'Rhamkin' Oliveira\nAlex 'FGD5' Stewart\nBenjamin 'blaholtzen' Blåholtz\nMatthew 'MegapiemanPHD' Simmons\nLo-fi Longcat"
@@ -5701,9 +5690,7 @@
 "vsh_maul_authors"				"Matthew Scott 'MegapiemanPHD' Simmons\nBrandon 'Bonk Nickeltoon' Koller\nSzabó 'Maxxy' Attila\nPatrick 'Zeus' Hennessy\nLizard Of Oz\nStuffy360\nJames Jameson\nPhe\nMattie Konig\nAlex 'FGD5' Stewart\nMaksim 'Velly' Streltsov\nJason 'Yaki' Herman\nJesse 'Custard1' Budd\nJoaquim 'JPRAS' Silva\nSamuel 'ChargingTurnip' Turner\nAlex 'Lacry' Couto\nJames 'McGuinnsBook' McGuinn\nTorkil 'TheLazerSofa' Malvik Bidtnes\nSky"
 "pl_citadel_authors"			"Evan 'Defcon' LeBlanc\nNickolas 'KrazyZark' Fenech\nSarexicus\nFreyja\nFicool2"
 "pl_aquarius_authors"			"Alien31\nAndrew 'Bengali Hedgehog' Mishchuk\nChristoph 'Gadget' Manschitz\nDansky\nLogan 'Cipherlock' Eaton\nLucky\nMitchell 'AltraNade' Leyte\nNeal 'Blade x64' Smart\nSzabó 'Maxxy' Attila\nTorkil 'TheLazerSofa' Malvik Bidtnes\nMaxime 'Fubar' Dupuis"
-"cp_fulgur_authors"				"Michał 'AsG_Alligator' Byczko\nAeon 'Void' Bollig\nKimberly 'iiboharz' Riswick\nAlex 'Rexy' Kreeger\nJuniper\nBerry\nMaxime 'Fubar' Dupuis"
 "cp_cargo_authors"				"Phe\nJoel 'zythe_' Morscher\nIlija 'Potat Master' Radošević\nChristoph 'Gadget' Manschitz\nFreyja\nAlex 'FGD5' Stewart\nBenjamin 'blaholtzen' Blåholtz\nSonoma 'Sono' Bryer"
-"cp_conifer_authors"			"Michał 'AsG_Alligator' Byczko\nAeon 'Void' Bollig\nKimberly 'iiboharz' Riswick\nIvan 'Crowbar' Sokolov\nEArkham\nAlex 'MaccyF' MacFarquhar\nMaxime 'Fubar' Dupuis"
 "koth_boardwalk_authors"		"Aeon 'Void' Bollig\nJuniper\nCody 'MasterGir' Littlefield\nLiam 'Diva Dan' Moffitt\nFreyja\nZoey\nBenjamin 'blaholtzen' Blåholtz"
 "koth_blowout_authors"			"Joel 'zythe_' Morscher\nPhe\nAlex 'FGD5' Stewart\nBenjamin 'blaholtzen' Blåholtz\nLothudus\nMitchell 'AltraNade' Leyte"
 "koth_mannhole_authors"			"Harlen 'UEAKCrash' Linke\nAeon 'Void' Bollig\nBenjamin 'blaholtzen' Blåholtz\nAlex 'FGD5' Stewart\nAl 'Square' Rodgers\nNorman 'Mikusch' Masanek\nJuniper\ndonhonk\nFreyja"
@@ -5731,7 +5718,6 @@
 "koth_trainsawlaser_authors"	"Harlen 'UEAKCrash' Linke\nAeon 'Void' Bollig\nficool2\nBen 'UEAKSpearmint' Lombard\nFissionMetroid101\nJuniper\nFreyja"
 "ctf_medi_evil_authors"			"Tristan 'Alox' Haguet\nChristoph 'Gadget' Manschitz\nAeon 'Void' Bollig\nFreyja"
 "cp_wildcat_event_authors"		"Cin 'Cincomma' Lupus\nMadelyn Mâché\nIshmael 'I dinne ken' Norman\nPatrik 'Nat-Tea' Naplava\nLiam 'Diva Dan' Moffitt"
-
 "TF_YourStats"					"您的狀態"
 "TF_DuckPromoList"				"擁有 11 種樣式的全職業飾品\n-在鐵道盡頭期間記錄您的活動資料\n-登上排行榜並與您的好友們一較高下\n-銷售盈餘將資助給鐵道盡頭的製作團隊"
 "TF_GetDucky"					"行鴨運"
@@ -5886,7 +5872,6 @@
 "TF_MapToken_GorgeEvent_AdText"	"-購買此物品以贊助 Gorge Event 社群地圖的製作者。"
 "TF_Map_SunshineEvent"			"Sinshine"
 "TF_MapToken_SunshineEvent"		"地圖郵票－Sinshine"
-"TF_MapToken_SunshineEvent_Desc"	"控制點地圖\n\n由 Rebecca 'phi' Ailes、 Kimberly 'iiboharz' Riswick 和 Harlen 'UEAKCrash' Linke 製作\n\n購買此物品以贊助 Sinshine 社群地圖製作者。馬上來表達您的支持吧！"
 "TF_MapToken_SunshineEvent_AdText"	"-購買此物品以贊助 Sinshine 社群地圖的製作者。"
 "TF_Map_MoonshineEvent"				"Moonshine Event"
 "TF_MapToken_MoonshineEvent"		"地圖郵票－Moonshine Event"
@@ -5914,7 +5899,6 @@
 "TF_MapToken_Highpass_AdText"		"-購買此物品以贊助 Highpass 社群地圖的製作者。"
 "TF_Map_Sunshine"					"Sunshine"
 "TF_MapToken_Sunshine"				"地圖郵票 - Sunshine"
-"TF_MapToken_Sunshine_Desc"			"控制點地圖\n\n由 Rebecca 'phi' Ailes、Kimberly 'iiboharz' Riswick、Sebastian Grus、Mellowretro，和 Tim 'SedimentarySocks' BL 製作\n\n購買此物品以贊助 Sunshine 社群地圖製作者。馬上來表達您的支持吧！"
 "TF_MapToken_Sunshine_AdText"		"-購買此物品以直接贊助 Sunshine 社群地圖的製作者。"
 "TF_Map_Metalworks"					"Metalworks"
 "TF_MapToken_Metalworks"			"地圖郵票 - Metalworks"
@@ -6078,7 +6062,6 @@
 "TF_MapToken_Bonesaw_AdText"		"-購買此物品以贊助 Bonesaw 社群地圖製作者。"
 "TF_Map_Crasher"					"Crasher"
 "TF_MapToken_Crasher"				"地圖郵票 - Crasher"
-"TF_MapToken_Crasher_Desc"			"搶奪情報箱地圖\n\n由 Lauren 'Yrrzy' Godfrey、Ase 'pont' Kirkham、Liam 'Diva Dan' Moffitt、Benjamin 'Benjamoose' Rudman、Kimberly 'iiboharz' Riswick 和 Freyja 製作\n\n購買此物品以贊助 Crasher 社群地圖製作者。馬上來表達您的支持吧！"
 "TF_MapToken_Crasher_AdText"		"-購買此物品以贊助 Crasher 社群地圖的製作者。"
 "TF_Map_Ghoulpit"					"Ghoulpit"
 "TF_MapToken_Ghoulpit"				"地圖郵票 - Ghoulpit"
@@ -6130,11 +6113,9 @@
 "TF_MapToken_Venice_AdText"			"-購買此物品以贊助 Venice 社群地圖的製作者。"
 "TF_Map_Reckoner"					"Reckoner"
 "TF_MapToken_Reckoner"				"地圖郵票 - Reckoner"
-"TF_MapToken_Reckoner_Desc"			"控制點地圖\n\n由 Bec 'phi' Ailes、Kimberly 'iiboharz' Riswick、Freyja、E-Arkham、Maxime 'Fubar' Dupuis、Zoey Smith、Jen 'NeoDement' Burnett、Al 'Square' Rodgers、'Rito、Alex 'Rexy' Kreeger 和 Sebastian Grus 製作\n\n購買此物品以贊助 Reckoner 社群地圖的製作者。馬上來表達您的支持吧！"
 "TF_MapToken_Reckoner_AdText"		"-購買此物品以贊助 Reckoner 社群地圖的製作者。"
 "TF_Map_Sulfur"						"Sulfur"
 "TF_MapToken_Sulfur"				"地圖郵票 - Sulfur"
-"TF_MapToken_Sulfur_Desc"			"攻擊 / 防守控制點地圖\n\n由 Freyja, E-Arkham、Sarexicus、'Rito、donhonk、Kimberly 'iiboharz' Riswick、Lauren 'Yrrzy' Godfrey 和 Maxime 'Fubar' Dupuis 製作\n\n購買此物品以贊助 Sulfur 社群地圖製作者。馬上來表達您的支持吧！"
 "TF_MapToken_Sulfur_AdText"			"-購買此物品以贊助 Sulfur 社群地圖的製作者。"
 "TF_Map_Hardwood"					"Hardwood"
 "TF_MapToken_Hardwood"				"地圖郵票 - Hardwood"
@@ -6354,7 +6335,6 @@
 "TF_MapToken_Aquarius_AdText"		"-購買此物品以贊助 Aquarius 社群地圖製作者。"
 "TF_Map_Fulgur"						"Fulgur"
 "TF_MapToken_Fulgur"				"地圖郵票 - Fulgur"
-"TF_MapToken_Fulgur_Desc"			"攻擊 / 防守控制點地圖\n\n由 Michał 'AsG_Alligator' Byczko、Aeon 'Void' Bollig、Kimberly 'iiboharz' Riswick、Alex 'Rexy' Kreeger、Juniper、Berry 和 Maxime 'Fubar' Dupuis 製作\n\n購買此物品以贊助 Fulgur 社群地圖製作者。馬上來表達您的支持吧！"
 "TF_MapToken_Fulgur_AdText"			"-購買此物品以贊助 Fulgur 社群地圖的製作者。"
 "TF_Map_Cargo"						"Cargo"
 "TF_MapToken_Cargo"					"地圖郵票 - Cargo"
@@ -6362,7 +6342,6 @@
 "TF_MapToken_Cargo_AdText"			"-購買此物品以贊助 Cargo 社群地圖的製作者。"
 "TF_Map_Conifer"					"Conifer"
 "TF_MapToken_Conifer"				"地圖郵票 - Conifer"
-"TF_MapToken_Conifer_Desc"			"攻擊 / 防守控制點地圖\n\n由 Michał 'AsG_Alligator' Byczko、Aeon 'Void' Bollig、Kimberly 'iiboharz' Riswick、Ivan 'Crowbar' Sokolov、EArkham、Alex 'MaccyF' MacFarquhar 和 Maxime 'Fubar' Dupuis 製作\n\n購買此物品以贊助 Conifer 社群地圖製作者。馬上來表達您的支持吧！"
 "TF_MapToken_Conifer_AdText"		"-購買此物品以贊助 Conifer 社群地圖的製作者。"
 "TF_Map_Boardwalk"					"Boardwalk"
 "TF_MapToken_Boardwalk"				"地圖郵票 - Boardwalk"
@@ -6472,7 +6451,6 @@
 "TF_MapToken_ScaredyCat"			"地圖郵票 - Scaredy-Cat"
 "TF_MapToken_ScaredyCat_Desc"		"攻擊 / 防守控制點地圖\n\n由 Cin 'Cincomma' Lupus、Madelyn Mâché、Ishmael 'I dinne ken' Norman、Patrik 'Nat-Tea' Naplava 和 Liam 'Diva Dan' Moffitt 製作\n\n購買此物品以贊助 Scaredy-Cat 社群地圖製作者。馬上來表達您的支持吧！"
 "TF_MapToken_ScaredyCat_AdText"		"-購買此物品以贊助 Scaredy-Cat 社群地圖製作者。"
-
 "TF_Map_Unknown"				"找不到地圖！"
 "TF_Map_cp_powerhouse"			"Powerhouse"
 "TF_Map_cp_dustbowl"			"Dustbowl"
@@ -6713,7 +6691,6 @@
 "TF_Map_Trainsawlaser_StrangePrefix"	"危險的"
 "TF_Map_MediEvil_StrangePrefix"			"惡魔的"
 "TF_Map_ScaredyCat_StrangePrefix"		"瓜裡瓜氣的"
-
 "TF_MapDonationLevel_Bronze"	"銅牌："
 "TF_MapDonationLevel_Silver"	"銀牌："
 "TF_MapDonationLevel_Gold"	"金牌："
@@ -7546,7 +7523,6 @@
 "ctf_medi_evil_goal"					"從敵方基地偷走情報箱。"
 "cp_holyhell_red_wins"					"紅隊獲勝！"
 "cp_holyhell_blue_wins"					"藍隊獲勝！"
-
 // Win panel strings
 "Winpanel_Team1"			"隊伍"
 "Winpanel_Team2"			"隊伍"
@@ -9709,9 +9685,7 @@
 "TF_MVM_SENTRY_BUSTER_FRIENDLY_FIRE_NAME"				"機械終結者"
 "TF_MVM_SENTRY_BUSTER_FRIENDLY_FIRE_DESC"				"藉由步哨破壞者的爆炸一次炸毀 5 台機器人。"
 "TF_MVM_SNIPER_COLLECT_HEADSHOT_MONEY_NAME"				"寄予厚望"
-"TF_MVM_SNIPER_COLLECT_HEADSHOT_MONEY_DESC"				"擔任 Sniper 時在沒有拾取任何彈藥包的情況下在單一任務中收集 $500。"
 "TF_MVM_MEDIC_SHIELD_BLOCK_DAMAGE_NAME"					"苦痛之牆"
-"TF_MVM_MEDIC_SHIELD_BLOCK_DAMAGE_DESC"					"擔任 Medic 時只用一條命就用護盾抵擋 5,000 點傷害。"
 "TF_MVM_MEDIC_REVIVE_TEAMMATES_NAME"					"魔鬼復活者２"
 "TF_MVM_MEDIC_REVIVE_TEAMMATES_DESC"					"在 5 秒內使用一次 ÜberCharge 迅速復活 2 名隊友。"
 "TF_MVM_ROCKET_SPECIALIST_KILL_GRIND_NAME"				"機械清剿"
@@ -10807,7 +10781,6 @@
 "TF_StrangeFilter_CommunityMapMediEvil_Desc"		"將這個奇異過濾器裝到奇異物品上並選擇其中一種數據後，武器的數據只會在玩家於 Medi-Evil 時記錄。"
 "TF_StrangeFilter_CommunityMapScaredyCat"			"奇異過濾器：Scaredy-Cat（社群）"
 "TF_StrangeFilter_CommunityMapScaredyCat_Desc"		"將這個奇異過濾器裝到奇異物品上並選擇其中一種數據後，武器的數據只會在玩家於 Scaredy-Cat 時記錄。"
-
 "TF_StrangeFilter_Map2fort"				"奇異過濾器：2Fort"
 "TF_StrangeFilter_Map2fort_Desc"		"將這個奇異過濾器裝到奇異物品上並選擇其中一種數據後，武器的數據只會在玩家於 2Fort 時記錄。"
 "TF_StrangeFilter_MapDustbowl"				"奇異過濾器：Dustbowl"
@@ -11689,7 +11662,6 @@
 "Winter2025Cosmetics_collection_desc"		"來自 2025 冬季飾品收藏的物品："
 "Summer2026Cosmetics_collection"			"2026 夏季飾品收藏"
 "Summer2026Cosmetics_collection_desc"		"來自 2026 夏季飾品收藏的物品："
-
 "Footer_GunMettleCosmetics"					"有機會獲得奇異武器或異常大顯槍手系列飾品"
 "TF_GunMettleCosmeticCase"					"大顯槍手裝飾品補給箱"
 "TF_GunMettleCosmeticCase_desc"				"這箱子被鎖住了，需要\n一把大顯槍手裝飾品箱鑰匙開鎖。\n\n裡頭有著來自大顯槍手裝飾品組合\n的一項社群物品。"
@@ -13503,7 +13475,6 @@
 "Attrib_Particle426"			"尖叫之魂"
 "Attrib_Particle427"			"慘叫之魂"
 "Attrib_Particle428"			"嘶叫之魂"
-
 // Weapon Unusual
 "Attrib_Particle701"			"炙熱化學"
 "Attrib_Particle702"			"同位素"
@@ -13793,7 +13764,6 @@
 "Attrib_Particle3240"		"伽瑪射線"
 "Attrib_Particle3241"		"熔毀"
 "Attrib_Particle3242"		"輻射"
-
 // End Unusual taunt FX
 
 "Attrib_KillStreakEffect"	"連殺效果：%s1"
@@ -20417,7 +20387,6 @@ ________________________________________
 "TF_hwn2026_crown_kingdom"				"古王國皇冠"
 "TF_hwn2026_scaled_surcoat"				"鱗甲戰袍"
 "TF_hwn2026_twain_tassets"				"雙邊腿甲"
-
 "TF_style_bullets"						"有子彈"
 "TF_style_nobullets"					"無子彈"
 "TF_style_grenades"						"手榴彈"

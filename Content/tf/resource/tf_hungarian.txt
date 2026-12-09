@@ -1727,7 +1727,6 @@
 "TF_TournamentMedal_Summer2027"	"2027. nyár"
 "TF_TournamentMedal_Autumn2027"	"2027. ősz"
 "TF_TournamentMedal_Winter2027"	"2027. tél"
-
 "TF_TournamentMedal_April2019"	"2019 április"
 
 "TF_TournamentMedal_Cup1"		"1. kupa"
@@ -1872,7 +1871,6 @@
 "TF_TournamentMedal_AF_Highlander_Cup_2nd"			"AsiaFortress Hegylakó Kupa második helyezett"
 "TF_TournamentMedal_AF_Highlander_Cup_3rd"			"AsiaFortress Hegylakó Kupa harmadik helyezett"
 "TF_TournamentMedal_AF_Highlander_Cup_Participant"	"AsiaFortress Hegylakó Kupa résztvevő"
-																				   
 "TF_RETF2_EE22_6v6_Winner"					"RETF2 EE22 6v6 győztes"
 "TF_RETF2_EE22_6v6_Participant"				"RETF2 EE22 6v6 résztvevő"
 "TF_RETF2_EE22_4v4_Winner"					"RETF2 EE22 4v4 győztes"
@@ -2182,6 +2180,7 @@
 "TF_Medal_HugsTF_2017_Desc"		"Azok kapják, akik a „Hugs.tf 2017” jótékonysági eseményhez hozzájárultak, vagy részt vettek rajta."
 "TF_Medal_HugsTF_2018"		"Hiteles Hős" // ADD THE
 "TF_Medal_HugsTF_2018_Desc"		"Azok kapják, akik a „Hugs.tf 2018” jótékonysági eseményhez hozzájárultak, vagy részt vettek rajta."
+"TF_Medal_HugsTF_2018_Desc"		"Awarded to those who contributed to or participated in the Hugs.tf 2018 charity event"
 "TF_Medal_HeartfeltHug_2023"		"Őszinte Ölelés 2023" // ADD THE
 "TF_Medal_HeartfeltHug_2023_Desc"		"Egyszer régen egy bölcs lélek megosztott velünk egy titkot: minden nap ölelj meg valakit szívből jövően! Fogalma sem volt róla, hogy szó szerint fogjuk érteni, és globális ölelkezéshullámot indítunk el."
 "TF_Medal_HeartfeltHero_2023"		"Hiteles Hős 2023" // ADD THE
@@ -2460,7 +2459,6 @@
 "TF_TournamentMedal_RGLgg_6v6_Amateur_Participant"		"RGL.gg 6v6 - Amatőr résztvevő"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Participant"		"RGL.gg 6v6 - Újonc résztvevő"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Cup"				"RGL.gg 6v6 - Újonc kupa"
-
 "TF_TournamentMedal_TitaniumTank_Participant_2017"	"Titanium Tank 2017 résztvevő"
 "TF_TournamentMedal_TitaniumTank_Participant_2017_Desc"	"Ez az érem bizonyítja, hogy bátran helytálltál robotok vérszomjas hordái ellen! Szép munka, haver! A Potato's MvM Server közösségi MvM eseményeinek résztvevői kapták!"
 
@@ -3680,9 +3678,6 @@
 "TF_TournamentMedal_Particle2_Staff"					"Particle Mayhem 2 – Személyzet"
 "TF_TournamentMedal_Particle2_Staff_Desc"				"Ebből a kis fickóból a legjobb ébresztőóra válik."
 
-"TF_TournamentMedal_Painters_First"						"Painter's Workshop első helyezett érem"
-"TF_TournamentMedal_Painters_Second"					"Painter's Workshop második helyezett érem"
-"TF_TournamentMedal_Painters_Third"						"Painter's Workshop harmadik helyezett érem"
 "TF_TournamentMedal_Painters_Winner"					"Painter's Workshop győztes"
 "TF_TournamentMedal_Painters_Runner"					"Painter's Workshop résztvevő"
 "TF_TournamentMedal_Painters_Mooncrash_Desc"			"A 2026-os Mooncrash hadművelet eseményhez nyújtott földöntúli hozzájárulásért."
@@ -3893,7 +3888,6 @@
 "TF_Wearable_Wrap"					"poncsó"
 "TF_Wearable_Crown"					"korona"
 "TF_Wearable_Jersey"				"mez"
-
 "TF_RobotPart_Type"	"Robotalkatrész"
 "TF_CircuitBoard_Type"	"Nyomtatott áramkör"
 
@@ -5582,14 +5576,12 @@
 "arena_byre_authors"			"Anya 'Idolon' Spadin\nGavin 'Equinoxo' Sawford\nGuy 'Gerbil' Ross\nHellJumper\nKevin 'Ravidge' Brook\nMatt 'Boylee' Boyle\nSebastian 'Seba' Grus\nUmbratile\nThe Ronin"
 "koth_probed_authors"			"Harlen 'UEAKCrash' Linke\nFissionMetroid101\nMiguel 'BANG!' Melara\nKevin 'Ravidge' Brook\nThe Ronin"
 "cp_gorge_event_authors"		"Paul 'puxorb' Broxup"
-"cp_sunshine_event_authors"		"Rebecca 'phi' Ailes\nKimberly 'iiboharz' Riswick\nHarlen 'UEAKCrash' Linke"
 "koth_moonshine_event_authors"	"Josh 'Hey You' Harris\nHarlen 'UEAKCrash' Linke\nJake 'Jukebox' Jackubowski\nPsyke"
 "pl_millstone_event_authors"	"Tomi 'ICS' Uurainen"
 "pl_snowycoast_authors"			"E-Arkham\nFissionMetroid101"
 "cp_vanguard_authors"			"Maxime 'Mimas Torres' Dupuis\nKevin 'Ravidge' Brook\nGavin 'Equinoxo' Sawford"
 "ctf_landfall_authors"			"Andrew 'Dr. Spud' Thompson\nFay L. 'nineaxis' Fabry\nMark 'Shmitz' Major"
 "koth_highpass_authors"			"Yannick 'Bloodhound' Milhahn\n'Psy'\nJesús 'Drawer' Vera"
-"cp_sunshine_authors"		"Rebecca 'phi' Ailes\nKimberly 'iiboharz' Riswick\nSebastian 'Seba' Grus\nMellowretro\nTim 'SediSocks' Brown Lees"
 "cp_metalworks_authors"		"Ian 'Scorpio Uprising' Cuslidge"
 "pl_swiftwater_final1_authors"	"Aaron 'Schwa' McCallen\nLemon"
 "koth_maple_ridge_event_authors"	"Sammy 'Berry' Bunting\nTheo 'TheoF114' Fletcher"
@@ -5630,7 +5622,6 @@
 "koth_sawmill_event_authors"	"Eric 'erk' Browning\nAeon 'Void' Bollig\nJuniper\nAlex 'FGD5' Stewart"
 "ctf_helltrain_event_authors"	"Matthew 'Panckakebro' Hiller\nElián 'iron' Rodríguez\nPhe\nDenis 'xB33' Varchulik\nRyan 'Chill' Foy\nCaleb 'Pixenal' Dawson\nWilliam 'Cheesypuff' Bartley-Bolster\nBattoign\nBailey 'Glitch2' Hodges\nEmNudge\nOliver 'OverPovered' Pennanen\nJames 'Piratefoodog' Russell"
 "plr_hacksaw_event_authors"		"Liam 'Diva Dan' Moffitt\nViscaedis\nAl 'Square' Rodgers\nE-Arkham\nSeb 'Tianes' Necula\nBenjamin 'blaholtzen' Blåholtz\nAeon 'Void' Bollig\nJuniper\nAlex 'FGD5' Stewart"
-"ctf_crasher_authors"			"Lauren 'Yrrzy' Godfrey\nAse 'pont' Kirkham\nLiam 'Diva Dan' Moffitt\nBenjamin 'Benjamoose' Rudman\nKimberly 'iiboharz' Riswick\nFreyja"
 "pl_sludgepit_event_authors"	"SirPontus\nMichał 'AsG_Alligator' Byczko\nWalter 'Waffe' Grönholm\nAlex 'Rexy' Kreeger"
 "cp_spookeyridge_authors"		"Harlen 'UEAKCrash' Linke\nJoshua 'HeyYou' Harris\nSeth 'xzzy' Graham\nPearForceOne\nFissionMetroid101\nAl 'Square' Rodgers\nLiam 'Diva Dan' Moffitt"
 "cp_frostwatch_authors"			"Elián 'iron' Rodríguez\nRyan 'Chill' Foy\nTristan 'Alox' Haguet\nBattoign\nLouie 'bakscratch' Turner"
@@ -5643,8 +5634,6 @@
 "pl_phoenix_authors"			"Evan 'Defcon' LeBlanc\nLiam 'Diva Dan' Moffitt\nNickolas 'KrazyZark' Fenech\nNeal 'Blade x64' Smart\nStuffy360"
 "pl_cashworks_authors"			"Wojciech 'eerieone' Michalak\nMoritz 'moe012' Horn\nSean 'Artesia' Pennock"
 "pl_venice_authors"				"JimWood\nTanookiSuit3"
-"cp_reckoner_authors"			"Bec 'phi' Ailes\nKimberly 'iiboharz' Riswick\nFreyja\nE-Arkham\nMaxime 'Fubar' Dupuis\nZoey Smith\nJen 'NeoDement' Burnett\nAl 'Square' Rodgers\n'Rito\nAlex 'Rexy' Kreeger\nSebastian Grus"
-"cp_sulfur_authors"				"Freyja\nE-Arkham\nSarexicus\n'Rito\ndonhonk\nKimberly 'iiboharz' Riswick\nLauren 'Yrrzy' Godfrey\nMaxime 'Fubar' Dupuis"
 "cp_hardwood_final_authors"		"Ben 'Squishy' Dowman\nEmil Sharafeev\nFaye\nPuinguin \nLiam 'Diva Dan' Moffitt\nE-Arkham\nRoman 'FanCyy' Malashkevich"
 "ctf_pelican_peak_authors"		"Chris 'Another Bad Pun' Williams\nBec 'phi' Ailes\nJames 'chin' Hayes\nEric 'erk' Browning\nLiam 'Diva Dan' Moffitt\nStuffy360\nAeon 'Void' Bollig\nNickolas 'KrazyZark' Fenech\nEmil Sharafeev"
 "pd_selbyen_authors"			"Joel 'zythe_' Morscher\nRhafael 'Rhamkin' Oliveira\nAlex 'FGD5' Stewart\nBenjamin 'blaholtzen' Blåholtz\nMatthew 'MegapiemanPHD' Simmons\nLo-fi Longcat"
@@ -5699,9 +5688,7 @@
 "vsh_maul_authors"				"Matthew Scott 'MegapiemanPHD' Simmons\nBrandon 'Bonk Nickeltoon' Koller\nSzabó 'Maxxy' Attila\nPatrick 'Zeus' Hennessy\nLizard Of Oz\nStuffy360\nJames Jameson\nPhe\nMattie Konig\nAlex 'FGD5' Stewart\nMaksim 'Velly' Streltsov\nJason 'Yaki' Herman\nJesse 'Custard1' Budd\nJoaquim 'JPRAS' Silva\nSamuel 'ChargingTurnip' Turner\nAlex 'Lacry' Couto\nJames 'McGuinnsBook' McGuinn\nTorkil 'TheLazerSofa' Malvik Bidtnes\nSky"
 "pl_citadel_authors"			"Evan 'Defcon' LeBlanc\nNickolas 'KrazyZark' Fenech\nSarexicus\nFreyja\nFicool2"
 "pl_aquarius_authors"			"Alien31\nAndrew 'Bengali Hedgehog' Mishchuk\nChristoph 'Gadget' Manschitz\nDansky\nLogan 'Cipherlock' Eaton\nLucky\nMitchell 'AltraNade' Leyte\nNeal 'Blade x64' Smart\nSzabó 'Maxxy' Attila\nTorkil 'TheLazerSofa' Malvik Bidtnes\nMaxime 'Fubar' Dupuis"
-"cp_fulgur_authors"				"Michał 'AsG_Alligator' Byczko\nAeon 'Void' Bollig\nKimberly 'iiboharz' Riswick\nAlex 'Rexy' Kreeger\nJuniper\nBerry\nMaxime 'Fubar' Dupuis"
 "cp_cargo_authors"				"Phe\nJoel 'zythe_' Morscher\nIlija 'Potat Master' Radošević\nChristoph 'Gadget' Manschitz\nFreyja\nAlex 'FGD5' Stewart\nBenjamin 'blaholtzen' Blåholtz\nSonoma 'Sono' Bryer"
-"cp_conifer_authors"			"Michał 'AsG_Alligator' Byczko\nAeon 'Void' Bollig\nKimberly 'iiboharz' Riswick\nIvan 'Crowbar' Sokolov\nEArkham\nAlex 'MaccyF' MacFarquhar\nMaxime 'Fubar' Dupuis"
 "koth_boardwalk_authors"		"Aeon 'Void' Bollig\nJuniper\nCody 'MasterGir' Littlefield\nLiam 'Diva Dan' Moffitt\nFreyja\nZoey\nBenjamin 'blaholtzen' Blåholtz"
 "koth_blowout_authors"			"Joel 'zythe_' Morscher\nPhe\nAlex 'FGD5' Stewart\nBenjamin 'blaholtzen' Blåholtz\nLothudus\nMitchell 'AltraNade' Leyte"
 "koth_mannhole_authors"			"Harlen 'UEAKCrash' Linke\nAeon 'Void' Bollig\nBenjamin 'blaholtzen' Blåholtz\nAlex 'FGD5' Stewart\nAl 'Square' Rodgers\nNorman 'Mikusch' Masanek\nJuniper\ndonhonk\nFreyja"
@@ -5729,7 +5716,6 @@
 "koth_trainsawlaser_authors"	"Harlen 'UEAKCrash' Linke\nAeon 'Void' Bollig\nficool2\nBen 'UEAKSpearmint' Lombard\nFissionMetroid101\nJuniper\nFreyja"
 "ctf_medi_evil_authors"			"Tristan 'Alox' Haguet\nChristoph 'Gadget' Manschitz\nAeon 'Void' Bollig\nFreyja"
 "cp_wildcat_event_authors"		"Cin 'Cincomma' Lupus\nMadelyn Mâché\nIshmael 'I dinne ken' Norman\nPatrik 'Nat-Tea' Naplava\nLiam 'Diva Dan' Moffitt"
-
 "TF_YourStats"					"Statisztikáid"
 "TF_DuckPromoList"				"- Díszítő tárgy tizenegy stílussal, minden osztálynak\n- Nyomon követi statisztikáid a Végállomás esemény alatt\n- Nézd meg a ranglistákat és versengj barátaiddal\n- Az eladások a Végállomás csapatot támogatják"
 "TF_GetDucky"					"Légy Kacsás"
@@ -5884,7 +5870,6 @@
 "TF_MapToken_GorgeEvent_AdText"	"- E tárgy megvásárlásával közvetlenül a Gorge Event közösségi pálya készítőjét támogatod."
 "TF_Map_SunshineEvent"			"Sinshine"
 "TF_MapToken_SunshineEvent"		"Pályabélyeg - Sinshine"
-"TF_MapToken_SunshineEvent_Desc"	"Ellenőrzőpontos pálya\n\nKészítette: Rebecca 'phi' Ailes, Kimberly 'iiboharz' Riswick és Harlen 'UEAKCrash' Linke\n\nE tárgy megvásárlásával közvetlenül a Sinshine közösségi pálya készítőit támogatod. Mutasd ki támogatásod!"
 "TF_MapToken_SunshineEvent_AdText"	"- E tárgy megvásárlásával közvetlenül a Sinshine közösségi pálya készítőit támogatod."
 "TF_Map_MoonshineEvent"				"Moonshine Event"
 "TF_MapToken_MoonshineEvent"		"Pályabélyeg - Moonshine Event"
@@ -5912,7 +5897,6 @@
 "TF_MapToken_Highpass_AdText"		"- E tárgy megvásárlásával közvetlenül a Highpass közösségi pálya készítőit támogatod."
 "TF_Map_Sunshine"					"Sunshine"
 "TF_MapToken_Sunshine"				"Pályabélyeg - Sunshine"
-"TF_MapToken_Sunshine_Desc"			"Ellenőrzőpontos pálya\n\nKészítette: Rebecca 'phi' Ailes, Kimberly 'iiboharz' Riswick, Sebastian Grus, Mellowretro és Tim 'SedimentarySocks' BL\n\nE tárgy megvásárlásával közvetlenül a Sunshine közösségi pálya készítőit támogatod. Mutasd ki támogatásod!"
 "TF_MapToken_Sunshine_AdText"		"- E tárgy megvásárlásával közvetlenül a Sunshine közösségi pálya készítőit támogatod."
 "TF_Map_Metalworks"					"Metalworks"
 "TF_MapToken_Metalworks"			"Pályabélyeg - Metalworks"
@@ -6076,7 +6060,6 @@
 "TF_MapToken_Bonesaw_AdText"		"- E tárgy megvásárlásával közvetlenül a Bonesaw közösségi pálya készítőit támogatod."
 "TF_Map_Crasher"					"Crasher"
 "TF_MapToken_Crasher"				"Pályabélyeg - Crasher"
-"TF_MapToken_Crasher_Desc"			"Zászlórablásos pálya\n\nKészítette: Lauren 'Yrrzy' Godfrey, Ase 'pont' Kirkham, Liam 'Diva Dan' Moffitt, Benjamin 'Benjamoose' Rudman, Kimberly 'iiboharz' Riswick és Freyja\n\nE tárgy megvásárlásával közvetlenül a Crasher közösségi pálya készítőit támogatod. Mutasd ki támogatásod!"
 "TF_MapToken_Crasher_AdText"		"- E tárgy megvásárlásával közvetlenül a Crasher közösségi pálya készítőit támogatod."
 "TF_Map_Ghoulpit"					"Ghoulpit"
 "TF_MapToken_Ghoulpit"				"Pályabélyeg - Ghoulpit"
@@ -6128,11 +6111,9 @@
 "TF_MapToken_Venice_AdText"			"- E tárgy megvásárlásával közvetlenül a Venice közösségi pálya készítőit támogatod."
 "TF_Map_Reckoner"					"Reckoner"
 "TF_MapToken_Reckoner"				"Pályabélyeg - Reckoner"
-"TF_MapToken_Reckoner_Desc"			"Ellenőrzőpontos pálya\n\nKészítette: Bec 'phi' Ailes, Kimberly 'iiboharz' Riswick, Freyja, E-Arkham, Maxime 'Fubar' Dupuis, Zoey Smith, Jen 'NeoDement' Burnett, Al 'Square' Rodgers, Rito, Alex 'Rexy' Kreeger és Sebastian Grus\n\nE tárgy megvásárlásával közvetlenül a Reckoner közösségi pálya készítőit támogatod. Mutasd ki támogatásod!"
 "TF_MapToken_Reckoner_AdText"		"- E tárgy megvásárlásával közvetlenül a Reckoner közösségi pálya készítőit támogatod."
 "TF_Map_Sulfur"						"Sulfur"
 "TF_MapToken_Sulfur"				"Pályabélyeg - Sulfur"
-"TF_MapToken_Sulfur_Desc"			"Támadó/védő ellenőrzőpontos pálya\n\nKészítette: Freyja, E-Arkham, Sarexicus, Rito, donhonk, Kimberly 'iiboharz' Riswick, Lauren 'Yrrzy' Godfrey és Maxime 'Fubar' Dupuis\n\nE tárgy megvásárlásával közvetlenül a Sulfur közösségi pálya készítőit támogatod. Mutasd ki támogatásod!"
 "TF_MapToken_Sulfur_AdText"			"- E tárgy megvásárlásával közvetlenül a Sulfur közösségi pálya készítőit támogatod."
 "TF_Map_Hardwood"					"Hardwood"
 "TF_MapToken_Hardwood"				"Pályabélyeg - Hardwood"
@@ -6352,7 +6333,6 @@
 "TF_MapToken_Aquarius_AdText"		"- E tárgy megvásárlásával közvetlenül az Aquarius közösségi pálya készítőit támogatod."
 "TF_Map_Fulgur"						"Fulgur"
 "TF_MapToken_Fulgur"				"Pályabélyeg - Fulgur"
-"TF_MapToken_Fulgur_Desc"			"Támadó/védő ellenőrzőpontos pálya\n\nKészítette: Michał 'AsG_Alligator' Byczko, Aeon 'Void' Bollig, Kimberly 'iiboharz' Riswick, Alex 'Rexy' Kreeger, Juniper, Berry és Maxime 'Fubar' Dupuis\n\nE tárgy megvásárlásával közvetlenül a Fulgur közösségi pálya készítőit támogatod. Mutasd ki támogatásod!"
 "TF_MapToken_Fulgur_AdText"			"- E tárgy megvásárlásával közvetlenül a Fulgur közösségi pálya készítőit támogatod."
 "TF_Map_Cargo"						"Cargo"
 "TF_MapToken_Cargo"					"Pályabélyeg - Cargo"
@@ -6360,7 +6340,6 @@
 "TF_MapToken_Cargo_AdText"			"- E tárgy megvásárlásával közvetlenül a Cargo közösségi pálya készítőit támogatod."
 "TF_Map_Conifer"					"Conifer"
 "TF_MapToken_Conifer"				"Pályabélyeg - Conifer"
-"TF_MapToken_Conifer_Desc"			"Támadó/védő ellenőrzőpontos pálya\n\nKészítette: Michał 'AsG_Alligator' Byczko, Aeon 'Void' Bollig, Kimberly 'iiboharz' Riswick, Ivan 'Crowbar' Sokolov, EArkham, Alex 'MaccyF' MacFarquhar és Maxime 'Fubar' Dupuis\n\nE tárgy megvásárlásával közvetlenül a Conifer közösségi pálya készítőit támogatod. Mutasd ki támogatásod!"
 "TF_MapToken_Conifer_AdText"		"- E tárgy megvásárlásával közvetlenül a Conifer közösségi pálya készítőit támogatod."
 "TF_Map_Boardwalk"					"Boardwalk"
 "TF_MapToken_Boardwalk"				"Pályabélyeg - Boardwalk"
@@ -6470,7 +6449,6 @@
 "TF_MapToken_ScaredyCat"			"Pályabélyeg - Scaredy-Cat"
 "TF_MapToken_ScaredyCat_Desc"		"Támadó/védő ellenőrzőpontos pálya\n\nCin 'Cincomma' Lupus, Madelyn Mâché, Ishmael 'I dinne ken' Norman, Patrik 'Nat-Tea' Naplava és Liam 'Diva Dan' Moffitt\n\nE tárgy megvásárlásával közvetlenül a Scaredy-Cat közösségi pálya készítőit támogatod. Mutasd ki támogatásod!"
 "TF_MapToken_ScaredyCat_AdText"		"- E tárgy megvásárlásával közvetlenül a Scaredy-Cat közösségi pálya készítőit támogatod."
-
 "TF_Map_Unknown"				"A pálya nem található!"
 "TF_Map_cp_powerhouse"			"Powerhouse"
 "TF_Map_cp_dustbowl"			"Dustbowl"
@@ -6711,7 +6689,6 @@
 "TF_Map_Trainsawlaser_StrangePrefix"	" Veszélyes"
 "TF_Map_MediEvil_StrangePrefix"			" Démonikus"
 "TF_Map_ScaredyCat_StrangePrefix"		" Tök-életes"
-
 "TF_MapDonationLevel_Bronze"	"Bronz:"
 "TF_MapDonationLevel_Silver"	"Ezüst:"
 "TF_MapDonationLevel_Gold"	"Arany:"
@@ -7545,7 +7522,6 @@
 "ctf_medi_evil_goal"					"Lopjátok el az információs ládát az ellenséges bázisról."
 "cp_holyhell_red_wins"					"A RED nyerte a játékot!"
 "cp_holyhell_blue_wins"					"A BLU nyerte a játékot!"
-
 // Win panel strings
 "Winpanel_Team1"			"CSAPAT"
 "Winpanel_Team2"			"Csapat"
@@ -9708,9 +9684,7 @@
 "TF_MVM_SENTRY_BUSTER_FRIENDLY_FIRE_NAME"				"Bot-irtó"
 "TF_MVM_SENTRY_BUSTER_FRIENDLY_FIRE_DESC"				"Ölj meg 5 robotot egyetlen robbanásban egy Őrtoronyirtó felrobbantásával."
 "TF_MVM_SNIPER_COLLECT_HEADSHOT_MONEY_NAME"				"Számíthatsz rá"
-"TF_MVM_SNIPER_COLLECT_HEADSHOT_MONEY_DESC"				"Mesterlövészként, gyűjts össze 500 dollárt anélkül, hogy pénzcsomagokat vennél fel."
 "TF_MVM_MEDIC_SHIELD_BLOCK_DAMAGE_NAME"					"A Fájdalom Fala"
-"TF_MVM_MEDIC_SHIELD_BLOCK_DAMAGE_DESC"					"Szanitécként, blokkolj 5000 sebzést a pajzzsal egyetlen élet alatt."
 "TF_MVM_MEDIC_REVIVE_TEAMMATES_NAME"					"Újraélesztő 2"
 "TF_MVM_MEDIC_REVIVE_TEAMMATES_DESC"					"Használj egy ÜberTöltést 2 csapattársad felélesztésére 5 másodpercen belül."
 "TF_MVM_ROCKET_SPECIALIST_KILL_GRIND_NAME"				"Robot-bukta"
@@ -10806,7 +10780,6 @@
 "TF_StrangeFilter_CommunityMapMediEvil_Desc"		"Ha ezt a Fura Szűrőt egy Fura ritkaságú tárgyhoz adod, és kiválasztod az egyik statisztikát, akkor csak a Medi-Evil pályán fogja számolni azt."
 "TF_StrangeFilter_CommunityMapScaredyCat"			"Fura Szűrő: Scaredy-Cat (közösségi)"
 "TF_StrangeFilter_CommunityMapScaredyCat_Desc"		"Ha ezt a Fura Szűrőt egy Fura ritkaságú tárgyhoz adod, és kiválasztod az egyik statisztikát, akkor csak a Scaredy-Cat pályán fogja számolni azt."
-
 "TF_StrangeFilter_Map2fort"				"Fura Szűrő: 2Fort"
 "TF_StrangeFilter_Map2fort_Desc"		"Ha ezt a Fura Szűrőt egy Fura ritkaságú tárgyhoz adod, és kiválasztod az egyik statisztikát, akkor csak a 2Fort pályán fogja számolni azt."
 "TF_StrangeFilter_MapDustbowl"				"Fura Szűrő: Dustbowl"
@@ -11687,7 +11660,6 @@
 "Winter2025Cosmetics_collection_desc"		"Tárgyak a Tél 2025 Díszítő Gyűjteményből:"
 "Summer2026Cosmetics_collection"			"Nyár 2026 Díszítő Gyűjtemény"
 "Summer2026Cosmetics_collection_desc"		"Tárgyak a Nyár 2026 Díszítő Gyűjteményből:"
-
 "Footer_GunMettleCosmetics"					"Tartalma lehet Fura vagy egy Rendkívüli Fegyverre Termett sapka."
 "TF_GunMettleCosmeticCase"					"Fegyverre Termett Díszítő Táska"
 "TF_GunMettleCosmeticCase_desc"				"Ez a táska zárva van, és a kinyitásához\nFegyverre Termett Díszítő Kulcs szükséges.\n\nEgy közösség-készítette tárgyat tartalmaz\na Fegyverre Termett Díszítő Gyűjteményből."
@@ -13505,7 +13477,6 @@
 "Attrib_Particle426"			"Sikoltó lélek"
 "Attrib_Particle427"			"Rikácsoló lélek"
 "Attrib_Particle428"			"Visító lélek"
-
 // Weapon Unusual
 "Attrib_Particle701"			"Forróság"
 "Attrib_Particle702"			"Izotóp"
@@ -13795,7 +13766,6 @@
 "Attrib_Particle3240"		"Gamma-sugarak"
 "Attrib_Particle3241"		"Leolvadás"
 "Attrib_Particle3242"		"Radioaktív"
-
 // End Unusual taunt FX
 
 "Attrib_KillStreakEffect"	"Ámokfutó: %s1"
@@ -20419,7 +20389,6 @@ D-pad mozgatás, ravaszok=gyorsabb, A-gomb-köv. sor."
 "TF_hwn2026_crown_kingdom"				"A Régmúlt Királyság Koronája"
 "TF_hwn2026_scaled_surcoat"				"Pikkelyes Kabát"
 "TF_hwn2026_twain_tassets"				"Combos Combvért"
-
 "TF_style_bullets"						"Tölténnyel"
 "TF_style_nobullets"					"Töltény nélkül"
 "TF_style_grenades"						"Gránátokkal"

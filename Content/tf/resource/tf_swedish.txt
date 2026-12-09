@@ -1726,7 +1726,6 @@
 "TF_TournamentMedal_Summer2027"	"Sommaren 2027"
 "TF_TournamentMedal_Autumn2027"	"Hösten 2027"
 "TF_TournamentMedal_Winter2027"	"Vintern 2027"
-
 "TF_TournamentMedal_April2019"	"April 2019"
 
 "TF_TournamentMedal_Cup1"		"Cup 1"
@@ -1871,7 +1870,6 @@
 "TF_TournamentMedal_AF_Highlander_Cup_2nd"			"AsiaFortress Highlander Cup – andra plats"
 "TF_TournamentMedal_AF_Highlander_Cup_3rd"			"AsiaFortress Highlander Cup – tredje plats"
 "TF_TournamentMedal_AF_Highlander_Cup_Participant"	"AsiaFortress Highlander Cup – deltagare"
-																				   
 "TF_RETF2_EE22_6v6_Winner"					"RETF2 EE22 6v6, vinnare"
 "TF_RETF2_EE22_6v6_Participant"				"RETF2 EE22 6v6 – Deltagare"
 "TF_RETF2_EE22_4v4_Winner"					"RETF2 EE22 4v4, vinnare"
@@ -2181,6 +2179,7 @@
 "TF_Medal_HugsTF_2017_Desc"		"Tilldelas dem som bidrog till eller deltog i välgörenhetsevenemanget Hugs.tf 2017"
 "TF_Medal_HugsTF_2018"		"Hjärtlig Hjälte" // ADD THE
 "TF_Medal_HugsTF_2018_Desc"		"Tilldelas dem som bidrog till eller deltog i välgörenhetsevenemanget Hugs.tf 2018"
+"TF_Medal_HugsTF_2018_Desc"		"Awarded to those who contributed to or participated in the Hugs.tf 2018 charity event"
 "TF_Medal_HeartfeltHug_2023"		"Hjärtlig kram 2023" // ADD THE
 "TF_Medal_HeartfeltHug_2023_Desc"		"En gång i tiden delade en klok själ en hemlighet med oss: ge alltid en varm omfamning per dag! Föga anade de att vi tog det bokstavligt och startade en global kramfest."
 "TF_Medal_HeartfeltHero_2023"		"Hjärtlig hjälte 2023" // ADD THE
@@ -2459,7 +2458,6 @@
 "TF_TournamentMedal_RGLgg_6v6_Amateur_Participant"		"RGL.gg Amateur 6v6 – Deltagare"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Participant"		"RGL.gg Newcomer 6v6 – Deltagare"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Cup"				"RGL.gg Newcomer Cup 6v6"
-
 "TF_TournamentMedal_TitaniumTank_Participant_2017"	"Titanium Tank 2017 – deltagare"
 "TF_TournamentMedal_TitaniumTank_Participant_2017_Desc"	"Denna medalj är bevis på uppvisad duglighet vid bekämpningen av en aggressiv robotarmé! Bra jobbat, grabben! Tilldelas alla som deltog i Potato's MvM Servers gemenskapsevent!"
 
@@ -3679,9 +3677,6 @@
 "TF_TournamentMedal_Particle2_Staff"					"Particle Mayhem 2 – personal"
 "TF_TournamentMedal_Particle2_Staff_Desc"				"Den här lilla krabaten är den bästa väckarklockan."
 
-"TF_TournamentMedal_Painters_First"						"Painter's Workshop – förstaplatsmedalj"
-"TF_TournamentMedal_Painters_Second"					"Painter's Workshop – andraplatsmedalj"
-"TF_TournamentMedal_Painters_Third"						"Painter's Workshop – tredjeplatsmedalj"
 "TF_TournamentMedal_Painters_Winner"					"Painter's Workshop – vinnare"
 "TF_TournamentMedal_Painters_Runner"					"Painter's Workshop – finalist"
 "TF_TournamentMedal_Painters_Mooncrash_Desc"			"För ett galaktiskt fint bidrag till Operation Mooncrash-eventet 2026."
@@ -3892,7 +3887,6 @@
 "TF_Wearable_Wrap"					"Sjal"
 "TF_Wearable_Crown"					"Krona"
 "TF_Wearable_Jersey"				"Tröja"
-
 "TF_RobotPart_Type"	"Robotdel"
 "TF_CircuitBoard_Type"	"Kretskort"
 
@@ -5580,14 +5574,12 @@
 "arena_byre_authors"			"Anya ”Idolon” Spadin\nGavin ”Equinoxo” Sawford\nGuy ”Gerbil” Ross\nHellJumper\nKevin ”Ravidge” Brook\nMatt ”Boylee” Boyle\nSebastian ”Seba” Grus\nUmbratile\nThe Ronin"
 "koth_probed_authors"			"Harlen 'UEAKCrash' Linke\nFissionMetroid101\nMiguel 'BANG!' Melara\nKevin 'Ravidge' Brook\nThe Ronin"
 "cp_gorge_event_authors"		"Paul 'puxorb' Broxup"
-"cp_sunshine_event_authors"		"Rebecca 'phi' Ailes\nKimberly 'iiboharz' Riswick\nHarlen 'UEAKCrash' Linke"
 "koth_moonshine_event_authors"	"Josh 'Hey You' Harris\nHarlen 'UEAKCrash' Linke\nJake 'Jukebox' Jackubowski\nPsyke"
 "pl_millstone_event_authors"	"Tomi 'ICS' Uurainen"
 "pl_snowycoast_authors"			"E-Arkham\nFissionMetroid101"
 "cp_vanguard_authors"			"Maxime ”Mimas Torres” Dupuis\nKevin ”Ravidge” Brook\nGavin ”Equinoxo” Sawford"
 "ctf_landfall_authors"			"Andrew ”Dr. Spud” Thompson\nFay L. ”Nineaxis” Fabry\nMark ”Shmitz” Major"
 "koth_highpass_authors"			"Yannick 'Bloodhound' Milhahn\n'Psy'\nJesús 'Drawer' Vera"
-"cp_sunshine_authors"		"Rebecca ”phi” Ailes\nKimberly ”iiboharz” Riswick\nSebastian ”Seba” Grus\nMellowretro\nTim ”SediSocks” Brown Lees"
 "cp_metalworks_authors"		"Ian 'Scorpio Uprising' Cuslidge"
 "pl_swiftwater_final1_authors"	"Aaron 'Schwa' McCallen\nLemon"
 "koth_maple_ridge_event_authors"	"Sammy 'Berry' Bunting\nTheo 'TheoF114' Fletcher"
@@ -5628,7 +5620,6 @@
 "koth_sawmill_event_authors"	"Eric ”erk” Browning\nAeon ”Void” Bollig\nJuniper\nAlex ”FGD5” Stewart"
 "ctf_helltrain_event_authors"	"Matthew ”Panckakebro” Hiller\nElián ”iron” Rodríguez\nPhe\nDenis ”xB33” Varchulik\nRyan ”Chill” Foy\nCaleb ”Pixenal” Dawson\nWilliam ”Cheesypuff” Bartley-Bolster\nBattoign\nBailey ”Glitch2” Hodges\nEmNudge\nOliver ”OverPovered” Pennanen\nJames ”Piratefoodog” Russell"
 "plr_hacksaw_event_authors"		"Liam ”Diva Dan” Moffitt\nViscaedis\nAl ”Square” Rodgers\nE-Arkham\nSeb ”Tianes” Necula\nBenjamin ”blaholtzen” Blåholtz\nAeon ”Void” Bollig\nJuniper\nAlex ”FGD5” Stewart"
-"ctf_crasher_authors"			"Lauren ”Yrrzy” Godfrey\nAse ”pont” Kirkham\nLiam ”Diva Dan” Moffitt\nBenjamin ”Benjamoose” Rudman\nKimberly ”iiboharz” Riswick\nFreyja"
 "pl_sludgepit_event_authors"	"SirPontus\nMichał ”AsG_Alligator” Byczko\nWalter ”Waffe” Grönholm\nAlex ”Rexy” Kreeger"
 "cp_spookeyridge_authors"		"Harlen ”UEAKCrash” Linke\nJoshua ”HeyYou” Harris\nSeth ”xzzy” Graham\nPearForceOne\nFissionMetroid101\nAl ”Square” Rodgers\nLiam ”Diva Dan” Moffitt"
 "cp_frostwatch_authors"			"Elián ”iron” Rodríguez\nRyan ”Chil”l' Foy\nTristan ”Alox” Haguet\nBattoign\nLouie ”bakscratch” Turner"
@@ -5641,8 +5632,6 @@
 "pl_phoenix_authors"			"Evan ”Defcon” LeBlanc\nLiam ”Diva Dan” Moffitt\nNickolas ”KrazyZark” Fenech\nNeal ”Blade x64” Smart\nStuffy360"
 "pl_cashworks_authors"			"Wojciech ”eerieone” Michalak\nMoritz ”moe012” Horn\nSean ”Artesia” Pennock"
 "pl_venice_authors"				"JimWood\nTanookiSuit3"
-"cp_reckoner_authors"			"Bec ”phi” Ailes\nKimberly ”iiboharz” Riswick\nFreyja\nE-Arkham\nMaxime ”Fubar” Dupuis\nZoey Smith\nJen ”NeoDement” Burnett\nAl ”Square” Rodgers\nRito\nAlex ”Rexy” Kreeger\nSebastian Grus"
-"cp_sulfur_authors"				"Freyja\nE-Arkham\nSarexicus\n'Rito\ndonhonk\nKimberly ”iiboharz” Riswick\nLauren ”Yrrzy” Godfrey\nMaxime ”Fubar” Dupuis"
 "cp_hardwood_final_authors"		"Ben ”Squishy” Dowman\nEmil Sharafeev\nFaye\nPuinguin \nLiam ”Diva Dan” Moffitt\nE-Arkham\nRoman ”FanCyy” Malashkevich"
 "ctf_pelican_peak_authors"		"Chris ”Another Bad Pun” Williams\nBec ”phi” Ailes\nJames ”chin” Hayes\nEric ”erk” Browning\nLiam ”Diva Dan” Moffitt\nStuffy360\nAeon ”Void”Bollig\nNickolas ”KrazyZark” Fenech\nEmil Sharafeev"
 "pd_selbyen_authors"			"Joel ”zythe_” Morscher\nRhafael ”Rhamkin” Oliveira\nAlex ”FGD5” Stewart\nBenjamin ”blaholtzen” Blåholtz\nMatthew ”MegapiemanPHD” Simmons\nLo-fi Longcat"
@@ -5697,9 +5686,7 @@
 "vsh_maul_authors"				"Matthew Scott ”MegapiemanPHD” Simmons\nBrandon ”Bonk Nickeltoon” Koller\nSzabó ”Maxxy” Attila\nPatrick ”Zeus” Hennessy\nLizard Of Oz\nStuffy360\nJames Jameson\nPhe\nMattie Konig\nAlex ”FGD5” Stewart\nMaksim ”Velly” Streltsov\nJason ”Yaki” Herman\nJesse ”Custard1” Budd\nJoaquim ”JPRAS” Silva\nSamuel ”ChargingTurnip” Turner\nAlex ”Lacry” Couto\nJames ”McGuinnsBook” McGuinn\nTorkil ”TheLazerSofa” Malvik Bidtnes\nSky"
 "pl_citadel_authors"			"Evan ”Defcon” LeBlanc\nNickolas ”KrazyZark” Fenech\nSarexicus\nFreyja\nFicool2"
 "pl_aquarius_authors"			"Alien31\nAndrew ”Bengali Hedgehog” Mishchuk\nChristoph ”Gadget” Manschitz\nDansky\nLogan ”Cipherlock” Eaton\nLucky\nMitchell ”AltraNade” Leyte\nNeal ”Blade x64” Smart\nSzabó ”Maxxy” Attila\nTorkil ”TheLazerSofa” Malvik Bidtnes\nMaxime ”Fubar” Dupuis"
-"cp_fulgur_authors"				"Michał ”AsG_Alligator” Byczko\nAeon ”Void” Bollig\nKimberly ”iiboharz” Riswick\nAlex ”Rexy” Kreeger\nJuniper\nBerry\nMaxime ”Fubar” Dupuis"
 "cp_cargo_authors"				"Phe\nJoel ”zythe_” Morscher\nIlija ”Potat Master” Radošević\nChristoph ”Gadget” Manschitz\nFreyja\nAlex ”FGD5” Stewart\nBenjamin ”blaholtzen” Blåholtz\nSonoma ”Sono” Bryer"
-"cp_conifer_authors"			"Michał ”AsG_Alligator” Byczko\nAeon ”Void” Bollig\nKimberly ”iiboharz” Riswick\nIvan ”Crowbar” Sokolov\nEArkham\nAlex ”MaccyF” MacFarquhar\nMaxime ”Fubar” Dupuis"
 "koth_boardwalk_authors"		"Aeon ”Void” Bollig\nJuniper\nCody ”MasterGir” Littlefield\nLiam ”Diva Dan” Moffitt\nFreyja\nZoey\nBenjamin ”blaholtzen” Blåholtz"
 "koth_blowout_authors"			"Joel ”zythe_” Morscher\nPhe\nAlex ”FGD5” Stewart\nBenjamin ”blaholtzen” Blåholtz\nLothudus\nMitchell ”AltraNade” Leyte"
 "koth_mannhole_authors"			"Harlen ”UEAKCrash” Linke\nAeon ”Void” Bollig\nBenjamin ”blaholtzen” Blåholtz\nAlex ”FGD5” Stewart\nAl ”Square” Rodgers\nNorman ”Mikusch” Masanek\nJuniper\ndonhonk\nFreyja"
@@ -5727,7 +5714,6 @@
 "koth_trainsawlaser_authors"	"Harlen ”UEAKCrash” Linke\nAeon ”Void” Bollig\nficool2\nBen ”UEAKSpearmint” Lombard\nFissionMetroid101\nJuniper\nFreyja"
 "ctf_medi_evil_authors"			"Tristan ”Alox” Haguet\nChristoph ”Gadget” Manschitz\nAeon ”Void” Bollig\nFreyja"
 "cp_wildcat_event_authors"		"Cin ”Cincomma” Lupus\nMadelyn Mâché\nIshmael ”I dinne ken” Norman\nPatrik ”Nat-Tea” Naplava\nLiam ”Diva Dan” Moffitt"
-
 "TF_YourStats"					"Din statistik"
 "TF_DuckPromoList"				"-Föremål till alla klasser med elva stilar\n-Spårar din statistik under End of the Line-händelsen\n-Visa poängtavlor och tävla med dina vänner\n-Försäljningar stödjer teamet bakom End of the Line"
 "TF_GetDucky"					"Bli ankig"
@@ -5882,7 +5868,6 @@
 "TF_MapToken_GorgeEvent_AdText"	"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Gorge Event direkt."
 "TF_Map_SunshineEvent"			"Sinshine"
 "TF_MapToken_SunshineEvent"		"Banmärke - Sinshine"
-"TF_MapToken_SunshineEvent_Desc"	"En kontrollpunktsbana\n\nSkapad av Rebecca ”phi” Ailes, Kimberly ”iiboharz” Riswick och Harlen ”UEAKCrash” Linke\n\nKöp av detta föremål stödjer skaparna av gemenskapsbanan Sinshine direkt. Visa ditt stöd idag!"
 "TF_MapToken_SunshineEvent_AdText"	"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Sinshine direkt."
 "TF_Map_MoonshineEvent"				"Moonshine Event"
 "TF_MapToken_MoonshineEvent"		"Banmärke - Moonshine Event"
@@ -5910,7 +5895,6 @@
 "TF_MapToken_Highpass_AdText"		"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Highpass direkt."
 "TF_Map_Sunshine"					"Sunshine"
 "TF_MapToken_Sunshine"				"Banmärke - Sunshine"
-"TF_MapToken_Sunshine_Desc"			"En kontrollpunktsbana\n\nSkapad av Rebecca ”phi” Ailes, Kimberly ”iiboharz” Riswick, Sebastian Grus, Mellowretro och Tim ”SedimentarySocks” BL\n\nKöp av detta föremål stödjer skaparna av gemenskapsbanan Sunshine direkt. Visa ditt stöd idag!"
 "TF_MapToken_Sunshine_AdText"		"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Sunshine direkt."
 "TF_Map_Metalworks"					"Metalworks"
 "TF_MapToken_Metalworks"			"Banmärke - Metalworks"
@@ -6074,7 +6058,6 @@
 "TF_MapToken_Bonesaw_AdText"		"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Bonesaw direkt."
 "TF_Map_Crasher"					"Crasher"
 "TF_MapToken_Crasher"				"Banmärke – Crasher"
-"TF_MapToken_Crasher_Desc"			"En erövra flaggan-bana\n\nSkapad av Lauren ”Yrrzy” Godfrey, Ase ”pont” Kirkham, Liam ”Diva Dan” Moffitt, Benjamin ”Benjamoose” Rudman, Kimberly ”iiboharz” Riswick och Freyja\n\nKöp av detta föremål stödjer skaparna av gemenskapsbanan Crasher direkt. Visa ditt stöd idag!"
 "TF_MapToken_Crasher_AdText"		"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Crasher direkt."
 "TF_Map_Ghoulpit"					"Ghoulpit"
 "TF_MapToken_Ghoulpit"				"Banmärke – Ghoulpit"
@@ -6126,11 +6109,9 @@
 "TF_MapToken_Venice_AdText"			"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Venice direkt."
 "TF_Map_Reckoner"					"Reckoner"
 "TF_MapToken_Reckoner"				"Banmärke – Reckoner"
-"TF_MapToken_Reckoner_Desc"			"En kontrollpunktsbana\n\nSkapad av Bec ”phi” Ailes, Kimberly ”iiboharz” Riswick, Freyja, E-Arkham, Maxime ”Fubar” Dupuis, Zoey Smith, Jen ”NeoDement” Burnett, Al ”Square” Rodgers, Rito, Alex ”Rexy” Kreeger och Sebastian Grus\n\nKöp av detta föremål stödjer skaparna av gemenskapsbanan Reckoner direkt. Visa ditt stöd idag!"
 "TF_MapToken_Reckoner_AdText"		"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Reckoner direkt."
 "TF_Map_Sulfur"						"Sulfur"
 "TF_MapToken_Sulfur"				"Banmärke – Sulfur"
-"TF_MapToken_Sulfur_Desc"			"En anfall/försvar-bana med kontrollpunkter\n\nSkapad av Freyja, E-Arkham, Sarexicus, 'Rito, donhonk, Kimberly ”iiboharz” Riswick, Lauren ”Yrrzy” Godfrey och Maxime ”Fubar” Dupuis\n\nKöp av detta föremål stödjer skaparna av gemenskapsbanan Sulfur direkt. Visa ditt stöd idag!"
 "TF_MapToken_Sulfur_AdText"			"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Sulfur direkt."
 "TF_Map_Hardwood"					"Hardwood"
 "TF_MapToken_Hardwood"				"Banmärke – Hardwood"
@@ -6350,7 +6331,6 @@
 "TF_MapToken_Aquarius_AdText"		"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Aquarius direkt."
 "TF_Map_Fulgur"						"Fulgur"
 "TF_MapToken_Fulgur"				"Banmärke – Fulgur"
-"TF_MapToken_Fulgur_Desc"			"En anfalls-/försvarsbana med kontrollpunkter\n\nSkapad av Michał ”AsG_Alligator” Byczko, Aeon ”Void” Bollig, Kimberly ”iiboharz” Riswick, Alex ”Rexy” Kreeger, Juniper, Berry och Maxime ”Fubar” Dupuis\n\nKöp av detta föremål stödjer skaparna av gemenskapsbanan Fulgur direkt. Visa ditt stöd idag!"
 "TF_MapToken_Fulgur_AdText"			"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Fulgur direkt."
 "TF_Map_Cargo"						"Cargo"
 "TF_MapToken_Cargo"					"Banmärke – Cargo"
@@ -6358,7 +6338,6 @@
 "TF_MapToken_Cargo_AdText"			"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Cargo direkt."
 "TF_Map_Conifer"					"Conifer"
 "TF_MapToken_Conifer"				"Banmärke – Conifer"
-"TF_MapToken_Conifer_Desc"			"En anfalls-/försvarsbana med kontrollpunkter\n\nSkapad av Michał ”AsG_Alligator” Byczko, Aeon ”Void” Bollig, Kimberly ”iiboharz” Riswick, Ivan ”Crowbar” Sokolov, EArkham, Alex ”MaccyF” MacFarquhar och Maxime ”Fubar” Dupuis\n\nKöp av detta föremål stödjer skaparna av gemenskapsbanan Conifer direkt. Visa ditt stöd idag!"
 "TF_MapToken_Conifer_AdText"		"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Conifer direkt."
 "TF_Map_Boardwalk"					"Boardwalk"
 "TF_MapToken_Boardwalk"				"Banmärke – Boardwalk"
@@ -6468,7 +6447,6 @@
 "TF_MapToken_ScaredyCat"			"Banmärke – Scaredy-Cat"
 "TF_MapToken_ScaredyCat_Desc"		"En anfall/försvar-bana med kontrollpunkter\n\nSkapad av Cin ”Cincomma” Lupus, Madelyn Mâché, Ishmael ”I dinne ken” Norman, Patrik ”Nat-Tea” Naplava och Liam ”Diva Dan” Moffitt\n\nKöp av detta föremål stödjer skaparna av gemenskapsbanan Scaredy-Cat direkt. Visa ditt stöd idag!"
 "TF_MapToken_ScaredyCat_AdText"		"–Köp av detta föremål stödjer skaparna av gemenskapsbanan Scaredy-Cat direkt."
-
 "TF_Map_Unknown"				"Banan hittades inte!"
 "TF_Map_cp_powerhouse"			"Powerhouse"
 "TF_Map_cp_dustbowl"			"Dustbowl"
@@ -6709,7 +6687,6 @@
 "TF_Map_Trainsawlaser_StrangePrefix"	" Farlig"
 "TF_Map_MediEvil_StrangePrefix"			" Demonisk"
 "TF_Map_ScaredyCat_StrangePrefix"		" Kurbitsk"
-
 "TF_MapDonationLevel_Bronze"	"Brons:"
 "TF_MapDonationLevel_Silver"	"Silver:"
 "TF_MapDonationLevel_Gold"	"Guld:"
@@ -7542,7 +7519,6 @@
 "ctf_medi_evil_goal"					"Stjäl informationskistan från fiendens bas."
 "cp_holyhell_red_wins"					"RED vinner matchen!"
 "cp_holyhell_blue_wins"					"BLU vinner matchen!"
-
 // Win panel strings
 "Winpanel_Team1"			"LAG"
 "Winpanel_Team2"			"Lag"
@@ -9705,9 +9681,7 @@
 "TF_MVM_SENTRY_BUSTER_FRIENDLY_FIRE_NAME"				"Bott-brottaren"
 "TF_MVM_SENTRY_BUSTER_FRIENDLY_FIRE_DESC"				"Döda 5 robotar i en enda explosion genom att detonera en vaktgevärssprängare."
 "TF_MVM_SNIPER_COLLECT_HEADSHOT_MONEY_NAME"				"Sparbössan"
-"TF_MVM_SNIPER_COLLECT_HEADSHOT_MONEY_DESC"				"Samla ihop $500 under ett uppdrag som en krypskytt utan att springa över pengapaket."
 "TF_MVM_MEDIC_SHIELD_BLOCK_DAMAGE_NAME"					"Smärtvägg"
-"TF_MVM_MEDIC_SHIELD_BLOCK_DAMAGE_DESC"					"Blockera 5 000 skada med skölden som Medic i ett enda liv."
 "TF_MVM_MEDIC_REVIVE_TEAMMATES_NAME"					"Återupplivaren 2"
 "TF_MVM_MEDIC_REVIVE_TEAMMATES_DESC"					"Använd en überladdning för att snabbt återuppliva 2 lagkamrater inom loppet av 5 sekunder."
 "TF_MVM_ROCKET_SPECIALIST_KILL_GRIND_NAME"				"Robotrensaren"
@@ -10803,7 +10777,6 @@
 "TF_StrangeFilter_CommunityMapMediEvil_Desc"		"Lägg till detta märkliga filter på ett föremål av märklig kvalitet och välj en statistik som det spårar för att begränsa statistiken till att endast räkna händelser på Medi-Evil."
 "TF_StrangeFilter_CommunityMapScaredyCat"			"Märkligt filter: Scaredy-Cat (gemenskap)"
 "TF_StrangeFilter_CommunityMapScaredyCat_Desc"		"Lägg till detta märkliga filter på ett föremål av märklig kvalitet och välj en statistik som det spårar för att begränsa statistiken till att endast räkna händelser på Scaredy-Cat."
-
 "TF_StrangeFilter_Map2fort"				"Märkligt filter: 2Fort"
 "TF_StrangeFilter_Map2fort_Desc"		"Lägg till detta märkliga filter på ett föremål av märklig kvalitet och välj en statistik som det spårar för att begränsa statistiken till att endast räkna händelser på 2Fort."
 "TF_StrangeFilter_MapDustbowl"				"Märkligt filter: Dustbowl"
@@ -11685,7 +11658,6 @@
 "Winter2025Cosmetics_collection_desc"		"Föremål från Vinter 2025-kosmetiksamlingen:"
 "Summer2026Cosmetics_collection"			"Kosmetiksamling: Sommar 2026"
 "Summer2026Cosmetics_collection_desc"		"Föremål från Sommar 2026-kosmetiksamlingen:"
-
 "Footer_GunMettleCosmetics"					"Innehåll kan vara märklig eller en ovanlig \"Gun Mettle\"-hatt"
 "TF_GunMettleCosmeticCase"					"Gun Mettle-kosmetiklåda"
 "TF_GunMettleCosmeticCase_desc"				"Denna låda är låst och kräver en\nGun Mettle-nyckel för att öppnas.\n\nInnehåller ett föremål gjort av gemenskapen\nfrån Gun Mettle-kollektionen."
@@ -13500,7 +13472,6 @@
 "Attrib_Particle426"			"Skrikande själ"
 "Attrib_Particle427"			"Vrålande själ"
 "Attrib_Particle428"			"Skriande själ"
-
 // Weapon Unusual
 "Attrib_Particle701"			"Varm"
 "Attrib_Particle702"			"Isotop"
@@ -13790,7 +13761,6 @@
 "Attrib_Particle3240"		"Gammastrålar"
 "Attrib_Particle3241"		"Härdsmälta"
 "Attrib_Particle3242"		"Radioaktiv"
-
 // End Unusual taunt FX
 
 "Attrib_KillStreakEffect"	"Mördarserieeffekt: %s1"
@@ -20414,7 +20384,6 @@ Styrkors för att flytta, avtryckare=snabbare, A-knappen för nästa rad."
 "TF_hwn2026_crown_kingdom"				"Kronan från det forna kungariket"
 "TF_hwn2026_scaled_surcoat"				"Fjällpansrad vapenrock"
 "TF_hwn2026_twain_tassets"				"Livsbevarande lårpansar"
-
 "TF_style_bullets"						"Patroner"
 "TF_style_nobullets"					"Utan patroner"
 "TF_style_grenades"						"Granater"
