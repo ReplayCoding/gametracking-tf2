@@ -1726,6 +1726,11 @@
 "TF_TournamentMedal_Summer2027"	"2027年夏"
 "TF_TournamentMedal_Autumn2027"	"2027年秋"
 "TF_TournamentMedal_Winter2027"	"2027年冬"
+"TF_TournamentMedal_Spring2028"	"2028年春"
+"TF_TournamentMedal_Summer2028"	"2028年夏"
+"TF_TournamentMedal_Autumn2028"	"2028年秋"
+"TF_TournamentMedal_Winter2028"	"2028年冬"
+
 "TF_TournamentMedal_April2019"	"2019年4月"
 
 "TF_TournamentMedal_Cup1"		"Cup 1"
@@ -3895,6 +3900,8 @@ Potato MvM's Holographic Harvest eventの参加者に授与されました！"
 "TF_Wearable_Wrap"					"ショール"
 "TF_Wearable_Crown"					"冠"
 "TF_Wearable_Jersey"				"ジャージ"
+"TF_Wearable_BowTie"				"ボウタイ"
+"TF_Wearable_Parka"					"パーカー"
 "TF_RobotPart_Type"	"ロボットパーツ"
 "TF_CircuitBoard_Type"	"サーキットボード"
 
@@ -7528,6 +7535,7 @@ Potato MvM's Holographic Harvest eventの参加者に授与されました！"
 "ctf_medi_evil_goal"					"敵のベースから機密情報が入った箱を奪え。"
 "cp_holyhell_red_wins"					"REDチームの勝利！"
 "cp_holyhell_blue_wins"					"BLUチームの勝利！"
+"koth_databank_cap"					"データバンク"
 // Win panel strings
 "Winpanel_Team1"			"チーム"
 "Winpanel_Team2"			"チーム"
@@ -19052,6 +19060,8 @@ Dパッドで移動、トリガーで高速移動、Aボタンで次の行。"
 "TF_taunt_sear_you_later"					"挑発：シアー・ユー・レイター"
 "TF_taunt_sear_you_later_Desc"				"コミュニティ制作のパイロの挑発"
 "TF_taunt_sear_you_later_AdText"			"-コミュニティ制作のパイロの挑発"
+"TF_taunt_tex_support_AdText"				"-コミュニティが作成したエンジニアの挑発"
+"TF_taunt_no_sweat"							"挑発：余裕！"
 // END WORKSHOP ITEMS
 
 "TF_BreatherBag"					"ブリーザーバッグ"	// ADD THE
@@ -20457,6 +20467,17 @@ FaceBagHole社の天才たちのおかげで、もうどちらかを選ぶ必要
 "TF_hwn2026_crown_kingdom"				"古の王国の王冠"
 "TF_hwn2026_scaled_surcoat"				"ウロコ・サーコート"
 "TF_hwn2026_twain_tassets"				"トウェイン・タセット"
+
+"TF_dec26_knights_oath_style1"				"司令官"
+"TF_dec26_knights_oath_style2"				"名人"
+"TF_dec26_gridiron_gunner_style1"			"Pro"
+"TF_dec26_super_baller_style1"				"Pro"
+"TF_dec26_boston_blitz_style1"				"Pro"
+"TF_dec26_nimble_runagate_style1"			"ノーマル"
+"TF_dec26_quacks_rags_style1"				"不潔"
+"TF_dec26_butcher_style1"					"マニアック"
+"TF_dec26_butcher_style2"					"ヤブ医者"
+
 "TF_style_bullets"						"弾丸"
 "TF_style_nobullets"					"弾丸なし"
 "TF_style_grenades"						"グレネード"

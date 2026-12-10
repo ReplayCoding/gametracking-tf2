@@ -1,5 +1,5 @@
 BSP Version: 20
-Revision: 6900
+Revision: 6909
 {
 "world_maxs" "3584 -2528 1216"
 "world_mins" "-6784 -8608 -512"
@@ -11,7 +11,7 @@ Revision: 6900
 "detailmaterial" "detail/detailsprites_2fort"
 "_minlight" "0.0"
 "classname" "worldspawn"
-"mapversion" "6900"
+"mapversion" "6909"
 "hammerid" "1"
 }
 {
@@ -2129,8 +2129,8 @@ Revision: 6900
 "OnTrigger" "PlayersEatenCounterSetValue00-1"
 "OnTrigger" "point_available_gradient_greenEnable0.5-1"
 "OnTrigger" "Head_GlowEnable0-1"
-"OnTrigger" "Head_GlowDisable35-1"
-"OnTrigger" "Body_GlowDisable35-1"
+"OnTrigger" "Head_GlowDisable42-1"
+"OnTrigger" "Body_GlowDisable42-1"
 "OnTrigger" "Body_GlowEnable0-1"
 }
 {
@@ -2142,7 +2142,7 @@ Revision: 6900
 "prop_pickup_sound" "BaseCombatCharacter.AmmoPickup"
 "prop_model_name" "models/props_nutcracker/pickup_jar.mdl"
 "prop_drop_sound" "weapon.ImpactHard"
-"points_per_player" "2"
+"points_per_player" "3"
 "min_points" "1"
 "heal_distance" "450"
 "flag_reset_delay" "30"
@@ -2176,7 +2176,7 @@ Revision: 6900
 "OnFalse" "pd_logicSetCountdownImage../hud/nutcrackerhead0-1"
 "OnTrue" "pd_logicSetCountdownImage../hud/nutcrackermouth0-1"
 "OnFalse" "pd_logicSetCountdownTimer550-1"
-"OnTrue" "pd_logicSetCountdownTimer350-1"
+"OnTrue" "pd_logicSetCountdownTimer420-1"
 "OnTrue" "OpenMouth_RelayTrigger0-1"
 "OnFalse" "CloseMouth_RelayTrigger0-1"
 }
@@ -2306,7 +2306,7 @@ Revision: 6900
 "spawnflags" "0"
 "classname" "logic_relay"
 "hammerid" "2254285"
-"OnTrigger" "IntroRandomizerPickRandom0-1"
+"OnTrigger" "IntroRandomizerPickRandom15.5-1"
 "OnTrigger" "Voicelines_RelayEnable50-1"
 "OnTrigger" "MouthOpeningRandomizerPickRandom53-1"
 "OnTrigger" "NoNutsDeliveredRelayEnable50-1"
@@ -2378,7 +2378,7 @@ Revision: 6900
 "targetname" "GameWonRandomizer"
 "classname" "logic_case"
 "hammerid" "2254440"
-"OnCase01" "game_rulesPlayVONutcracker.GameWon0-1"
+"OnCase01" "game_rulesPlayVONutcracker.GameWon01"
 }
 {
 "origin" "-1920 -5192 528"
@@ -4647,8 +4647,8 @@ Revision: 6900
 "TranslucencyLimit" "0"
 "target" "Blu_Side_Areawindow_Brush5"
 "PortalVersion" "1"
-"FadeStartDist" "1500"
-"FadeDist" "1600"
+"FadeStartDist" "2500"
+"FadeDist" "2600"
 "classname" "func_areaportalwindow"
 "hammerid" "1416828"
 }

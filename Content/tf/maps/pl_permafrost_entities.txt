@@ -1,5 +1,5 @@
 BSP Version: 20
-Revision: 37578
+Revision: 37610
 {
 "world_maxs" "4864 6912 1792"
 "world_mins" "-3584 -8512 -1080"
@@ -8,7 +8,7 @@ Revision: 37578
 "detailvbsp" "detail.vbsp"
 "detailmaterial" "detail/detailsprites"
 "classname" "worldspawn"
-"mapversion" "37578"
+"mapversion" "37610"
 "hammerid" "1"
 }
 {
@@ -7612,7 +7612,7 @@ Revision: 37578
 "_quadratic_attn" "1"
 "_lightscaleHDR" "1"
 "_lightHDR" "-1 -1 -1 1"
-"_light" "255 255 245 1000"
+"_light" "255 255 245 600"
 "_inner_cone" "45"
 "_exponent" "1"
 "_distance" "0"
@@ -7625,7 +7625,7 @@ Revision: 37578
 "_quadratic_attn" "1"
 "_lightscaleHDR" "1"
 "_lightHDR" "-1 -1 -1 1"
-"_light" "255 255 245 80"
+"_light" "255 255 245 20"
 "_distance" "0"
 "classname" "light"
 "hammerid" "4619509"
@@ -9872,7 +9872,7 @@ Revision: 37578
 "OnTrigger" "sign_gameplay_bluespawn_3Enable0-1"
 "OnTrigger" "blue_respawnroom_3_visualizerEnable0-1"
 "OnTrigger" "observer_points_cEnable0-1"
-"OnTrigger" "gamerulesSetBlueTeamRespawnWaveTime10-1"
+"OnTrigger" "gamerulesSetBlueTeamRespawnWaveTime20-1"
 "OnTrigger" "a-b_red_gameplay_doors_propSkin10-1"
 }
 {
@@ -14183,7 +14183,7 @@ Revision: 37578
 "OnTrigger" "observer_points_bEnable0-1"
 "OnTrigger" "door_gameplay_stage_1_red_1_stuck_fixerEnable0-1"
 "OnTrigger" "door_gameplay_stage_1_red_1_stuck_fixerDisable1.5-1"
-"OnTrigger" "gamerulesSetBlueTeamRespawnWaveTime60-1"
+"OnTrigger" "gamerulesSetBlueTeamRespawnWaveTime50-1"
 }
 {
 "origin" "826 -2160 -456"
@@ -14337,7 +14337,7 @@ Revision: 37578
 "OnTrigger" "sign_gameplay_bluespawn_4Enable0-1"
 "OnTrigger" "red_spawn_doortrigger_2Disable0-1"
 "OnTrigger" "blue_respawnroom_4_visualizerEnable0-1"
-"OnTrigger" "gamerulesSetBlueTeamRespawnWaveTime00-1"
+"OnTrigger" "gamerulesSetBlueTeamRespawnWaveTime10-1"
 "OnTrigger" "gamerulesSetRedTeamRespawnWaveTime100-1"
 "OnTrigger" "cap3_sign1_door_redOpen0-1"
 "OnTrigger" "cap3_sign2_door_blueClose0-1"
@@ -20446,10 +20446,10 @@ Revision: 37578
 "angles" "0 130 0"
 "_lightscaleHDR" "1"
 "_lightHDR" "-1 -1 -1 1"
-"_light" "250 200 180 500"
+"_light" "248 208 192 500"
 "_AmbientScaleHDR" "1"
 "_ambientHDR" "-1 -1 -1 1"
-"_ambient" "193 123 106 300"
+"_ambient" "195 149 138 300"
 "classname" "light_environment"
 "hammerid" "8468085"
 }
@@ -22670,5 +22670,74 @@ Revision: 37578
 "_cone" "30"
 "classname" "light_spot"
 "hammerid" "9213547"
+}
+{
+"model" "*221"
+"TeamNum" "0"
+"StartDisabled" "0"
+"DestroyBuildings" "0"
+"AllowTeleporters" "0"
+"AllowSentry" "0"
+"AllowDispenser" "0"
+"classname" "func_nobuild"
+"hammerid" "9233643"
+}
+{
+"model" "*222"
+"vrad_brush_cast_shadows" "0"
+"targetname" "blue_respawnroom_2_visualizer"
+"StartDisabled" "1"
+"spawnflags" "2"
+"Solidity" "1"
+"solid_to_enemies" "1"
+"respawnroomname" "blue_respawnroom_2"
+"rendermode" "0"
+"renderfx" "0"
+"rendercolor" "255 255 255"
+"renderamt" "255"
+"origin" "-320.01 -2817.99 -456"
+"InputFilter" "0"
+"disableshadows" "0"
+"disablereceiveshadows" "0"
+"classname" "func_respawnroomvisualizer"
+"hammerid" "9251829"
+}
+{
+"origin" "240 112 96"
+"scale" ".8"
+"rendermode" "9"
+"rendercolor" "255 255 255"
+"renderamt" "180"
+"model" "materials/Sprites/light_glow03.vmt"
+"HDRColorScale" "1.0"
+"GlowProxySize" "7"
+"framerate" "0"
+"classname" "env_sprite"
+"hammerid" "9270677"
+}
+{
+"origin" "232 112 96"
+"pitch" "0"
+"angles" "0 180 -180"
+"_quadratic_attn" "1"
+"_lightscaleHDR" "1"
+"_lightHDR" "-1 -1 -1 1"
+"_light" "255 255 245 600"
+"_inner_cone" "45"
+"_exponent" "1"
+"_distance" "0"
+"_cone" "75"
+"classname" "light_spot"
+"hammerid" "9270680"
+}
+{
+"origin" "208 112 96"
+"_quadratic_attn" "1"
+"_lightscaleHDR" "1"
+"_lightHDR" "-1 -1 -1 1"
+"_light" "255 255 245 20"
+"_distance" "0"
+"classname" "light"
+"hammerid" "9270686"
 }
  

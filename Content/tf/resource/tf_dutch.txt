@@ -189,7 +189,7 @@
 "ClassTips_1_6_Icon"		"/achievements/tf_scout_fast_cap.vmt"
 "ClassTips_1_7_MvM"			"Mad Milk-upgrade vertraagt doelwitten"
 "ClassTips_1_7_Icon"		"/achievements/tf_scout_kill_in_dodge_cooldown.vmt"
-"ClassTips_1_8_MvM"			"Sandman-upgrade staat honkballen toe het Gedoodverfd-attribuut toe te passen"
+"ClassTips_1_8_MvM"			"Sandman-upgrade zorgt ervoor dat honkballen het Gedoodverfd-effect toepassen"
 "ClassTips_1_8_Icon"		"/achievements/tf_scout_stun_scout_with_their_ball.vmt"
 // Sniper
 "ClassTips_2_Count"			"7"
@@ -277,7 +277,7 @@
 "ClassTips_7_2"				"Je vlammenwerper is effectiever hoe dichter je bij je doelwit bent!"
 "ClassTips_7_2_Icon"		"/pve/chalf_circle.vmt"
 "ClassTips_7_3_MvM"			"== In Mann vs. Machine =="
-"ClassTips_7_4_MvM"			"Luchtstootverbetering helpt je bij het stoppen van bommendragers en renners"
+"ClassTips_7_4_MvM"			"Luchtstoot-upgrade helpt je bij het stoppen van bommendragers en renners"
 "ClassTips_7_4_Icon"		"/achievements/tf_pyro_reflect_projectiles.vmt"
 "ClassTips_7_5_MvM"			"Verbeter de nabrandschade en -duur van je vlammenwerper"
 "ClassTips_7_5_Icon"		"/achievements/tf_pyro_ignite_with_rainbow.vmt"
@@ -296,7 +296,7 @@
 "ClassTips_8_4"				"Plaats sappers op vijandelijke sentry's om ze te vernietigen!"
 "ClassTips_8_4_Icon"		"/pve/chalf_circle.vmt"
 "ClassTips_8_5_MvM"			"== In Mann vs. Machine =="
-"ClassTips_8_6_MvM"			"Sapperverbetering verdooft en vertraagt robots in een straal"
+"ClassTips_8_6_MvM"			"Sapper-upgrade verdooft en vertraagt robots in een straal"
 "ClassTips_8_6_Icon"		"/achievements/tf_spy_sapper_grind.vmt"
 "ClassTips_8_7_MvM"			"Je maakt verhulde, vijandelijke Spy's om je heen zichtbaar voor je team!"
 "ClassTips_8_7_Icon"		"/achievements/tf_soldier_kill_spy_killer.vmt"
@@ -642,7 +642,7 @@
 "TF_Weapon_Cannon_desc"		"Dubbele klap! Bomexplosies na de inslag van een kanonskogel zullen minivoltreffers veroorzaken bij slachtoffers"
 "TF_Weapon_Shotgun_Building_Rescue" "Redder in Nood"
 "TF_Weapon_Ap_Sap"			"De Ap-Sap" // ADD THE
-"TF_Weapon_Ap_Sap_desc"		"Mann Co. heeft een geweldige deal gehad van een aardige dame in een verlaten wetenschapsfaciliteit bovenop een warenhuis vol met ietwat gebruikte, misschien wat defectieve sappers. In tegenoverstelling tot onze andere sappers leeft de Ap-Sap, en zal hij je uren aan levendige, eenzijdige conversaties bezorgen terwijl je probeert te werken."
+"TF_Weapon_Ap_Sap_desc"		"Mann Co. heeft een geweldige deal gehad van een aardige dame in een verlaten wetenschapsfaciliteit bovenop een warenhuis vol met ietwat gebruikte, misschien wat defectieve sappers. In tegenstelling tot onze andere sappers leeft de Ap-Sap, en zal hij je uren aan levendige, eenzijdige conversaties bezorgen terwijl je probeert te werken."
 "TF_Weapon_Pork_Product"	"Vleesproduct"
 "TF_Weapon_Severed_Arm"		"Afgehakte arm"
 "TF_Weapon_Parachute"		"Parachute"
@@ -1726,6 +1726,11 @@
 "TF_TournamentMedal_Summer2027"	"Zomer 2027"
 "TF_TournamentMedal_Autumn2027"	"Herfst 2027"
 "TF_TournamentMedal_Winter2027"	"Winter 2027"
+"TF_TournamentMedal_Spring2028"	"Lente 2028"
+"TF_TournamentMedal_Summer2028"	"Zomer 2028"
+"TF_TournamentMedal_Autumn2028"	"Herfst 2028"
+"TF_TournamentMedal_Winter2028"	"Winter 2028"
+
 "TF_TournamentMedal_April2019"	"April 2019"
 
 "TF_TournamentMedal_Cup1"		"Cup 1"
@@ -1870,6 +1875,10 @@
 "TF_TournamentMedal_AF_Highlander_Cup_2nd"			"AsiaFortress Highlander Cup - Tweede plaats"
 "TF_TournamentMedal_AF_Highlander_Cup_3rd"			"AsiaFortress Highlander Cup - Derde plaats"
 "TF_TournamentMedal_AF_Highlander_Cup_Participant"	"AsiaFortress Highlander Cup - Deelnemer"
+"TF_TournamentMedal_AF_Hunt_Vanquisher"				"AsiaFortress Hunt - Overwinnaar"
+"TF_TournamentMedal_AF_Hunt_Conqueror"				"AsiaFortress Hunt - Veroveraar"
+"TF_TournamentMedal_AF_Hunt_Desc"					"Een eeuwenoud artefact uit het winterseizoen van 2027, gemaakt met een vreemde kracht."
+																				   
 "TF_RETF2_EE22_6v6_Winner"					"RETF2 EE22 6v6 winnaar"
 "TF_RETF2_EE22_6v6_Participant"				"RETF2 EE22 6v6 - deelnemer"
 "TF_RETF2_EE22_4v4_Winner"					"RETF2 EE22 4v4 winnaar"
@@ -2182,7 +2191,7 @@
 "TF_Medal_HugsTF_2018_Desc"		"Awarded to those who contributed to or participated in the Hugs.tf 2018 charity event"
 "TF_Medal_HeartfeltHug_2023"		"De Hartelijke Knuffel 2023" // ADD THE
 "TF_Medal_HeartfeltHug_2023_Desc"		"Er was ooit een wijs iemand die een geheim met ons deelde: je moet elke dag iemand een dikke knuffel geven! Maar die persoon had niet verwacht dat we dat letterlijk zouden opvatten en een wereldwijd knuffelfestijn zouden ontketenen."
-"TF_Medal_HeartfeltHero_2023"		"Hartelijke Held 2023" // ADD THE
+"TF_Medal_HeartfeltHero_2023"		"De Hartelijke Held 2023" // ADD THE
 "TF_Medal_HeartfeltHero_2023_Desc"		"Oké modepopje, we laten je deze keer de heldhaftige cape aantrekken. Maar zorg er wel voor dat je je extra grote plumeau en trouwe hulpje meeneemt."
 
 "TF_MapperMedal"				"De Mappersmedaille" // ADD THE
@@ -2458,6 +2467,18 @@
 "TF_TournamentMedal_RGLgg_6v6_Amateur_Participant"		"RGL.gg Amateur (6v6) - Deelnemer"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Participant"		"RGL.gg Newcomer (6v6) - Deelnemer"
 "TF_TournamentMedal_RGLgg_6v6_Newcomer_Cup"				"RGL.gg - Newcomer Cup - 6v6"
+"TF_TournamentMedal_RGLgg_6v6_Main_BLU_Champions"		"RGL.gg Main 6v6 BLU - Kampioenen"
+"TF_TournamentMedal_RGLgg_6v6_Main_BLU_2nd"				"RGL.gg Main 6v6 BLU - Tweede plaats"
+"TF_TournamentMedal_RGLgg_6v6_Main_BLU_3rd"				"RGL.gg Main 6v6 BLU - Derde plaats"
+"TF_TournamentMedal_RGLgg_6v6_Main_BLU_Participant"		"RGL.gg Main 6v6 BLU - Deelnemer"
+"TF_TournamentMedal_RGLgg_6v6_Main_RED_Champions"		"RGL.gg Main 6v6 RED - Kampioenen"
+"TF_TournamentMedal_RGLgg_6v6_Main_RED_2nd"				"RGL.gg Main 6v6 RED - Tweede plaats"
+"TF_TournamentMedal_RGLgg_6v6_Main_RED_3rd"				"RGL.gg Main 6v6 RED - Derde plaats"
+"TF_TournamentMedal_RGLgg_6v6_Main_RED_Participant"		"RGL.gg Main 6v6 RED - Deelnemer"
+"TF_TournamentMedal_RGLgg_6v6_Amateur_BLU_Participant"		"RGL.gg Amateur 6v6 BLU - Deelnemer"
+"TF_TournamentMedal_RGLgg_6v6_Amateur_RED_Participant"		"RGL.gg Amateur 6v6 RED - Deelnemer"
+"TF_TournamentMedal_RGLgg_6v6_Miniseason_Spring26"		"Miniseason Spring 26"
+
 "TF_TournamentMedal_TitaniumTank_Participant_2017"	"Titanium Tank 2017 - Deelnemer"
 "TF_TournamentMedal_TitaniumTank_Participant_2017_Desc"	"Deze badge is het bewijs dat je je moed hebt bewezen door tegen een horde losgeslagen robots te vechten! Goed gedaan, bikkel! Uitgereikt aan alle deelnemers van de MvM-evenementen van Potato's MvM Server-community."
 
@@ -3647,6 +3668,15 @@
 "TF_TournamentMedal_JF_Demoman_Participant"				"Jump Fortress Playoffs Demoman - Deelnemer"
 "TF_TournamentMedal_JF_Contributor"						"Jump Fortress Playoffs - Bijdrager"
 
+"TF_TournamentMedal_J4C_Soldier_1st"					"Jump4Charity Soldier - Eerste plaats"
+"TF_TournamentMedal_J4C_Soldier_2nd"					"Jump4Charity Soldier - Tweede plaats"
+"TF_TournamentMedal_J4C_Soldier_3rd"					"Jump4Charity Soldier - Derde plaats"
+"TF_TournamentMedal_J4C_Participant"					"Jump4Charity Soldier - Deelnemer"
+"TF_TournamentMedal_J4C_Contributor"					"Jump4Charity Soldier - Bijdrager"
+"TF_TournamentMedal_J4C_Soldier_2026"					"Jump Fortress' Jump4Charity 2026 Rocket Jump Royale"
+"TF_TournamentMedal_J4C_Participant_2026"				"Uitgereikt aan iedereen die heeft meegedaan aan een onderdeel van Jump4Charity 2026 van Jump Fortress"
+"TF_TournamentMedal_J4C_Contributor_2026"				"Uitgereikt aan iedereen die heeft bijgedragen aan Jump4Charity 2026 van Jump Fortress."
+
 "TF_TournamentMedal_Uberfest_first"						"ÜBERFEST - Eerste plaats"
 "TF_TournamentMedal_Uberfest_second"					"ÜBERFEST - Tweede plaats"
 "TF_TournamentMedal_Uberfest_third"						"ÜBERFEST - Derde plaats"
@@ -3677,10 +3707,69 @@
 "TF_TournamentMedal_Particle2_Staff"					"Particle Mayhem 2 - Staf"
 "TF_TournamentMedal_Particle2_Staff_Desc"				"Dit kleine vriendje is de beste wekker."
 
+"TF_TournamentMedal_Painters_First"						"Painter's Workshop - Eerste plaats"
+"TF_TournamentMedal_Painters_Second"					"Painter's Workshop - Tweede plaats"
+"TF_TournamentMedal_Painters_Third"						"Painter's Workshop - Derde plaats"
 "TF_TournamentMedal_Painters_Winner"					"Painter's Workshop - Winnaar"
 "TF_TournamentMedal_Painters_Runner"					"Painter's Workshop - Overige winnaar"
 "TF_TournamentMedal_Painters_Mooncrash_Desc"			"Voor een buitenaardse bijdrage aan Operation Mooncrash 2026."
 "TF_TournamentMedal_Painters_Americana_Desc"			"Voor een buitengewone bijdrage aan de Americana-wedstrijd voor oorlogsverven en limited skins van 2026."
+
+"TF_TournamentMedal_PHT_First"							"Polish Highlander Tournament - Eerste plaats"
+"TF_TournamentMedal_PHT_Second"							"Polish Highlander Tournament - Tweede plaats"
+"TF_TournamentMedal_PHT_Third"							"Polish Highlander Tournament - Derde plaats"
+"TF_TournamentMedal_PHT_Participant"					"Polish Highlander Tournament - Deelnemer"
+"TF_TournamentMedal_PHT_Staff"							"Polish Highlander Tournament - Staf"
+
+"TF_TournamentMedal_QEL_NA_Invite_First"				"QEL Ultiduo NA Invite - Eerste plaats"
+"TF_TournamentMedal_QEL_NA_Invite_Second"				"QEL Ultiduo NA Invite - Tweede plaats"
+"TF_TournamentMedal_QEL_NA_Invite_Third"				"QEL Ultiduo NA Invite - Derde plaats"
+"TF_TournamentMedal_QEL_NA_Invite_Participant"			"QEL Ultiduo NA Invite - Deelnemer"
+"TF_TournamentMedal_QEL_NA_Div1_First"					"QEL Ultiduo NA Div 1 - Eerste plaats"
+"TF_TournamentMedal_QEL_NA_Div1_Second"					"QEL Ultiduo NA Div 1 - Tweede plaats"
+"TF_TournamentMedal_QEL_NA_Div1_Third"					"QEL Ultiduo NA Div 1 - Derde plaats"
+"TF_TournamentMedal_QEL_NA_Div1_Participant"			"QEL Ultiduo NA Div 1 - Deelnemer"
+"TF_TournamentMedal_QEL_NA_Div2_First"					"QEL Ultiduo NA Div 2 - Eerste plaats"
+"TF_TournamentMedal_QEL_NA_Div2_Second"					"QEL Ultiduo NA Div 2 - Tweede plaats"
+"TF_TournamentMedal_QEL_NA_Div2_Third"					"QEL Ultiduo NA Div 2 - Derde plaats"
+"TF_TournamentMedal_QEL_NA_Div2_Participant"			"QEL Ultiduo NA Div 2 - Deelnemer"
+"TF_TournamentMedal_QEL_NA_Div3_First"					"QEL Ultiduo NA Div 3 - Eerste plaats"
+"TF_TournamentMedal_QEL_NA_Div3_Second"					"QEL Ultiduo NA Div 3 - Tweede plaats"
+"TF_TournamentMedal_QEL_NA_Div3_Third"					"QEL Ultiduo NA Div 3 - Derde plaats"
+"TF_TournamentMedal_QEL_NA_Div3_Participant"			"QEL Ultiduo NA Div 3 - Deelnemer"
+"TF_TournamentMedal_QEL_EU_Invite_First"				"QEL Ultiduo EU Invite - Eerste plaats"
+"TF_TournamentMedal_QEL_EU_Invite_Second"				"QEL Ultiduo EU Invite - Tweede plaats"
+"TF_TournamentMedal_QEL_EU_Invite_Third"				"QEL Ultiduo EU Invite - Derde plaats"
+"TF_TournamentMedal_QEL_EU_Invite_Participant"			"QEL Ultiduo EU Invite - Deelnemer"
+"TF_TournamentMedal_QEL_EU_Div1_First"					"QEL Ultiduo EU Div 1 - Eerste plaats"
+"TF_TournamentMedal_QEL_EU_Div1_Second"					"QEL Ultiduo EU Div 1 - Tweede plaats"
+"TF_TournamentMedal_QEL_EU_Div1_Third"					"QEL Ultiduo EU Div 1 - Derde plaats"
+"TF_TournamentMedal_QEL_EU_Div1_Participant"			"QEL Ultiduo EU Div 1 - Deelnemer"
+"TF_TournamentMedal_QEL_EU_Div2_First"					"QEL Ultiduo EU Div 2 - Eerste plaats"
+"TF_TournamentMedal_QEL_EU_Div2_Second"					"QEL Ultiduo EU Div 2 - Tweede plaats"
+"TF_TournamentMedal_QEL_EU_Div2_Third"					"QEL Ultiduo EU Div 2 - Derde plaats"
+"TF_TournamentMedal_QEL_EU_Div2_Participant"			"QEL Ultiduo EU Div 2 - Deelnemer"
+"TF_TournamentMedal_QEL_EU_Div3_First"					"QEL Ultiduo EU Div 3 - Eerste plaats"
+"TF_TournamentMedal_QEL_EU_Div3_Second"					"QEL Ultiduo EU Div 3 - Tweede plaats"
+"TF_TournamentMedal_QEL_EU_Div3_Third"					"QEL Ultiduo EU Div 3 - Derde plaats"
+"TF_TournamentMedal_QEL_EU_Div3_Participant"			"QEL Ultiduo EU Div 3 - Deelnemer"
+"TF_TournamentMedal_QEL_Staff"							"QEL Ultiduo - Staf"
+"TF_TournamentMedal_QEL_Training_6s_NA_Invite_First"		"QEL Training Grounds 6s NA Invite - Eerste plaats"
+"TF_TournamentMedal_QEL_Training_6s_NA_Invite_Second"		"QEL Training Grounds 6s NA Invite - Tweede plaats"
+"TF_TournamentMedal_QEL_Training_6s_NA_Invite_Third"		"QEL Training Grounds 6s NA Invite - Derde plaats"
+"TF_TournamentMedal_QEL_Training_6s_NA_Invite_Participant"	"QEL Training Grounds 6s NA Invite - Deelnemer"
+"TF_TournamentMedal_QEL_Training_6s_EU_Invite_First"		"QEL Training Grounds 6s EU Invite - Eerste plaats"
+"TF_TournamentMedal_QEL_Training_6s_EU_Invite_Second"		"QEL Training Grounds 6s EU Invite - Tweede plaats"
+"TF_TournamentMedal_QEL_MGE_2v2_NA_Invite_First"			"QEL MGE 2v2 NA Invite - Eerste plaats"
+"TF_TournamentMedal_QEL_MGE_2v2_NA_Invite_Second"			"QEL MGE 2v2 NA Invite - Tweede plaats"
+"TF_TournamentMedal_QEL_MGE_2v2_NA_Invite_Third"			"QEL MGE 2v2 NA Invite - Derde plaats"
+"TF_TournamentMedal_QEL_MGE_2v2_NA_Invite_Participant"		"QEL MGE 2v2 NA Invite - Deelnemer"
+"TF_TournamentMedal_QEL_MGE_2v2_EU_Invite_First"			"QEL MGE 2v2 EU Invite - Eerste plaats"
+"TF_TournamentMedal_QEL_MGE_2v2_EU_Invite_Second"			"QEL MGE 2v2 EU Invite - Tweede plaats"
+"TF_TournamentMedal_QEL_MGE_2v2_EU_Invite_Third"			"QEL MGE 2v2 EU Invite - Derde plaats"
+"TF_TournamentMedal_QEL_MGE_2v2_EU_Invite_Participant"		"QEL MGE 2v2 EU Invite - Deelnemer"
+"TF_TournamentMedal_QEL_MGE_2v2_Staff"						"QEL MGE 2v2 - Staf"
+"TF_TournamentMedal_QEL_MGE_2v2_2027"						"QEL MGE Private Invitational Map Test Cup 2027"
 
 "TF_heals4reals_gold"			"Heals for Reals Event - Eerste plaats"
 "TF_heals4reals_silver"			"Heals for Reals Event - Tweede plaats"
@@ -3887,6 +3976,7 @@
 "TF_Wearable_Wrap"					"Omslagdoek"
 "TF_Wearable_Crown"					"Kroon"
 "TF_Wearable_Jersey"				"Spelersshirt"
+"TF_Wearable_Heartburn"				"Brandend Maagzuur"
 "TF_RobotPart_Type"	"Robotonderdeel"
 "TF_CircuitBoard_Type"	"Printplaat"
 
@@ -4037,7 +4127,7 @@
 "TF_Summer2014_Level0"	"Zomerstarterskit"
 "TF_Summer2014_Level0_Desc"	"Uitgereikt aan deelnemers van het Steam Zomeravontuur 2014.\n\nDit bevat een aantal verschillende voorwerpen en kan worden geopend vanuit je rugzakscherm!"
 "TF_Summer2014_Level1"	"Zomeravontuurpakket"
-"TF_Summer2014_Level1_Desc"	"Uitgereikt aan deelnemers van het Steam Zomeravontuur 2014.\n\nDit bevat een aantal verschillende voorwerpen, inclusief minstens 1 zomers cosmetisch object, en kan worden geopend vanuit je rugzakscherm!"
+"TF_Summer2014_Level1_Desc"	"Uitgereikt aan deelnemers van het Steam Zomeravontuur 2014.\n\nDit bevat een aantal verschillende voorwerpen, inclusief minstens 1 zomers cosmetisch voorwerp, en kan worden geopend vanuit je rugzakscherm!"
 
 "TF_ScoutBoombox"		"De Boston-blaster" // ADD THE
 "TF_ScoutBoombox_Desc"	"Lopend over straat, op de vlotte maat, terwijl zijn Mann Co.-blaster de weg aan 't trillen maakt."
@@ -4269,7 +4359,7 @@
 "TF_Bundle_LW_Taunts"				"Liefde en Oorlog-bespottingenbundel"
 "TF_Bundle_LW_Taunts_Desc"			"Vier feest met je vrienden en kwel je vijanden met deze 15 bespottingen:"
 "TF_Bundle_LW_Cosmetics"			"Liefde en Oorlog-cosmeticabundel"
-"TF_Bundle_LW_Cosmetics_Desc"		"Alle 44 nieuwe cosmetische objecten in een bundel zo groot dat het amper past:"
+"TF_Bundle_LW_Cosmetics_Desc"		"Alle 44 nieuwe cosmetische voorwerpen in een bundel zo groot dat het amper past:"
 
 "TF_Bundle_Summer2012_UrbanProfessional"		"Stadsprofessional-bundel"
 "TF_Bundle_Summer2012_UrbanProfessional_Desc"	"Niets eist zoveel respect op als een beanie, een zonnebril en een ongelooflijk groot snipergeweer:"
@@ -4866,7 +4956,7 @@
 "TF_PotatoHat_Desc"		"Opbrengst-bekrachtigd persoonlijk illuminatie en schedelveiligheidsapparaat.\n\nNIET VOOR GEBRUIK BUITEN DE OFFICIËLE APERTURE FACILITEITEN."
 "TF_PotatoHatStyle_Classified"	"[vertrouwelijk]"
 "TF_PotatoHatStyle_Logo"	"Aperture-logo"
-"TF_TeamCaptain"		"Teamcaptain" // ADD THE
+"TF_TeamCaptain"		"De Teamcaptain" // ADD THE
 "TF_TeamCaptain_Desc"		"Onze advocaten zeggen 'JA! JA!'"
 "TF_HottiesHoodie"		"Knapperds Capuchon"
 "TF_HottiesHoodie_Desc"		"Als je het hebt, laat het dan zien.\nAls je het niet hebt, verberg het dan onder deze discrete capuchon."
@@ -7876,16 +7966,16 @@
 "Hint_Soldier_rpg_reload"			"Druk op '%reload%' om je raketwerper te herladen.\nHerlaad zodra je niet in gevecht bent!"
 
 // Engineer specific
-"Hint_Engineer_use_wrench_onown"	"Raak bouwende objecten met je moersleutel\nzodat ze sneller werken!"
-"Hint_Engineer_use_wrench_onother"	"Raak bouwende objecten van je teamgenoten met je moersleutel\nzodat ze sneller werken!"
+"Hint_Engineer_use_wrench_onown"	"Sla bouwende objecten met je moersleutel\nom ze sneller te bouwen!"
+"Hint_Engineer_use_wrench_onother"	"Sla bouwende objecten van je teamgenoten met je moersleutel\nom ze sneller te bouwen!"
 "Hint_Engineer_build_sentrygun"		"Bouw sentry's om je teambasis te verdedigen.\nDe vierde positie in je wapenverzameling bevat bouwobjecten."
 "Hint_Engineer_build_dispenser"		"Bouw dispensers om je teamgenoten te helpen bevoorraden.\nDe vierde positie in je wapenverzameling bevat bouwobjecten."
 "Hint_Engineer_build_teleporters"	"Bouw teleporters om je team te helpen de voorste gebieden te verdedigen.\nDe vierde positie in je wapenverzameling bevat bouwobjecten."
 "Hint_Engineer_pickup_metal"		"Haal metaal op van gevallen wapens\nom objecten mee te bouwen!"
-"Hint_Engineer_repair_object"		"Raak beschadigde objecten met je moersleutel om ze te repareren!"
+"Hint_Engineer_repair_object"		"Sla beschadigde objecten met je moersleutel om ze te repareren!"
 "Hint_Engineer_metal_to_upgrade"	"Je hebt meer metaal nodig om je sentry te upgraden!"
 "Hint_Engineer_upgrade_sentrygun"	"Upgrade sentry's door ze met je moersleutel te slaan.\nJe kunt ze helemaal tot level 3 upgraden!"
-"Hint_object_has_sapper"		"Deze constructie wordt verwoest door een sapper!\n Schiet de sapper neer om het te verwoesten!"
+"Hint_object_has_sapper"		"Deze constructie wordt vernietigd door een sapper!\n Schiet op de sapper om deze te vernietigen!"
 
 "Hint_object_your_object_sapped"	"Eén van je constructies wordt verwoest!"
 "Hint_enemy_using_dispenser"		"Een vijand gebruikt jouw dispenser!"
@@ -8214,17 +8304,17 @@
 "Tip_8_21"				"Als je als verhulde Spy tegen vijanden aanbotst, wordt je voor iedereen een beetje zichtbaar."
 "Tip_8_22"				"Als je als verhulde Spy in brand wordt gezet, kan de vijand je zien!"
 "Tip_8_23"				"Gebruik als Spy je revolver om vijanden met weinig gezondheid neer te schieten of om met klassen af te rekenen die te gevaarlijk zijn om dicht te naderen, zoals Pyro's."
-"Tip_8_24"				"Als je als Spy snel bent, kun je een Engineer neersteken en zijn sentry sappen voordat hij zich omdraait en je neerschiet."
+"Tip_8_24"				"Als je als Spy snel bent, kun je een Engineer neersteken en zijn sentry saboteren voordat hij zich omdraait en je neerschiet."
 "Tip_8_25"				"Als Spy ontvang je met de Doodse Gelijkenis veel minder schade van alle aanvallen terwijl je onzichtbaar bent."
 "Tip_8_26"				"Zorg als Spy dat je geen valschade oploopt terwijl je verhuld bent, anders wordt je locatie verraden!"
-"Tip_8_27"				"Als Spy kunnen je Elektrosappers beide uiteindes van een teleporter sappen. Probeer het uiteinde dat niet door een Engineer wordt bewaakt te sappen."
+"Tip_8_27"				"Als Spy kunnen je Elektrosappers beide uiteindes van een teleporter saboteren. Probeer het uiteinde dat niet door een Engineer wordt bewaakt te saboteren."
 "Tip_8_28"				"Als Spy kun je met je Doodse Gelijkenis doen alsof je dood bent. Probeer dit wanneer je verzwakt bent, anders heb je er misschien weinig aan of valt het te veel op."
 "Tip_8_29"				"Als je als Spy je revolver herlaadt, doe je het herladen van het wapen die je huidige vermomming vasthoudt na."
-"Tip_8_30"				"Als je als Spy te langzaam bent met het sappen van een sentry nadat je de Engineer in zijn rug hebt gestoken, kun je je verhullen of schuilen achter zijn dispenser."
+"Tip_8_30"				"Als je als Spy te langzaam bent met het saboteren van een sentry nadat je de Engineer in zijn rug hebt gestoken, kun je je verhullen of schuilen achter zijn dispenser."
 "Tip_8_31"				"Als spy vermomt Je Eeuwige Beloning je automatisch als de persoon die je als laatst in de rug hebt gestoken. Let wel op dat je je vermomming verliest als je doodgaat of aanvalt."
 "Tip_8_32"				"Als Spy kan je de gezondheid van vijanden zien. Gebruik deze informatie om verzwakte vijanden aan te vallen met je Revolver."
 "Tip_8_33"				"Als Spy vergroot de L'Étranger passief het maximum van je verhullingsbatterij en vult hij het bij wanneer je een vijand succesvol raakt."
-"Tip_8_34"				"Als Spy schakelen je Elektrosappers vijandelijke sentry's uit voordat ze ze vernietigen. Communiceer met je team, en sap een sentry vlak voordat je teamgenoten aanvallen. Dit voorkomt dat de sentry vuurt, en zal het ook moeilijker maken voor een Engineer om het te repareren."
+"Tip_8_34"				"Als Spy schakelen je Elektrosappers vijandelijke sentry's uit voordat ze ze vernietigen. Communiceer met je team en saboteer een sentry vlak voordat je teamgenoten aanvallen. Dit voorkomt dat de sentry vuurt en zal het ook moeilijker maken voor een Engineer om deze te repareren."
 "Tip_8_35"				"Als Spy staat de Complotteerders Kunai je toe om de huidige gezondheid van een slachtoffer te absorberen met een succesvolle rugsteek. Pas wel op, want je standaardgezondheid is sterk vermindert wanneer je dit wapen gebruikt, dus blijf onopgemerkt!"
 "Tip_8_36"				"Als Spy is het een goede strategie om vijanden die alleen of anderzijds kwetsbaar zijn in de rug te steken. Let altijd op je omgeving voordat je een vijand in de rug steekt om er zeker van te zijn dat je onopgemerkt blijft."
 "Tip_8_37"				"Als Spy kan je je Doodse Gelijkenis activeren met valschade. Vervals een onvoorzichtige dood!"
@@ -8235,7 +8325,7 @@
 "Tip_9_Count"				"29"
 "Tip_9_1"				"Als Engineer gebruik je het bouwgereedschap om sentry's, dispensers en teleporters te plaatsen."
 "Tip_9_2"				"Als Engineer heb je metaal nodig om je constructies te bouwen, repareren en upgraden. Verzamel gevallen munitievoorwerpen om je voorraad bij te vullen."
-"Tip_9_3"				"Als Engineer kun je je sentry upgraden door deze met je moersleutel te raken. Elk level voegt meer gezondheid en vuurkracht toe."
+"Tip_9_3"				"Als Engineer kun je je sentry upgraden door deze met je moersleutel te slaan. Elk level voegt meer gezondheid en vuurkracht toe."
 "Tip_9_4"				"Als Engineer bouw je dispensers om je teamgenoten te voorzien van genezing en munitie. Ze genereren ook metaal dat je kunt gebruiken."
 "Tip_9_5"				"Als Engineer bouw je teleporters om je team sneller naar de frontlinies te helpen."
 "Tip_9_6"				"Als Engineer moet je op vijandelijke Spy’s letten die Elektrosappers op jouw constructies plaatsen. Gebruik je moersleutel om Sappers te verwijderen."
@@ -8243,7 +8333,7 @@
 "Tip_9_8"				"Sla als Engineer je constructies met je moersleutel terwijl ze worden gebouwd om ze sneller op te laten bouwen."
 "Tip_9_9"				"Als Engineer kan het handig zijn om je constructies verderop te plaatsen om je team te ondersteunen. Gebruik %attack2% om je constructies op te pakken en ze te dragen."
 "Tip_9_10"				"Vergeet als Engineer niet om je constructies up te graden. Level 3-teleporters herladen veel sneller zodat je team druk kan blijven uitoefenen op de vijand."
-"Tip_9_11"				"Raak als Engineer de ingang of uitgang van je teleporter met je moersleutel om beide uiteindes te repareren of upgraden."
+"Tip_9_11"				"Sla als Engineer de ingang of uitgang van je teleporter met je moersleutel om beide uiteindes te repareren of upgraden."
 "Tip_9_12"				"Druk als Engineer op %attack2% om blauwdrukken te roteren voordat je op %attack% drukt om te bouwen. Gebruik dit om teleporters van de muur af te draaien."
 "Tip_9_13"				"Als Engineer kun je meer doen dan alleen het onderhouden van je constructies. Gebruik je shotgun en pistool om mee te vechten en te verdedigen."
 "Tip_9_14"				"Als Engineer zijn sentry's niet alleen geschikt voor verdediging. Zet ze snel in op verborgen locaties om een offensief te ondersteunen."
@@ -9160,9 +9250,9 @@
 "TF_SPY_BACKSTAB_MEDIC_HEALING_YOU_NAME"	"Hallo, ik ben een Spy"
 "TF_SPY_BACKSTAB_MEDIC_HEALING_YOU_DESC"	"Steek een Medic in de rug die jou in de afgelopen 5 seconden heeft genezen."
 "TF_SPY_BACKSTAB_ENGY_SAP_BUILDING_NAME"	"De man met de kapotte wapens"
-"TF_SPY_BACKSTAB_ENGY_SAP_BUILDING_DESC"	"Steek een Engineer in de rug en vernietig binnen 10 seconden 3 van zijn constructies."
+"TF_SPY_BACKSTAB_ENGY_SAP_BUILDING_DESC"	"Steek een Engineer in de rug en saboteer binnen 10 seconden 3 van zijn constructies."
 "TF_SPY_SAP_BUILDING_BACKSTAB_ENGY_NAME"	"Vernietigingscampagne"
-"TF_SPY_SAP_BUILDING_BACKSTAB_ENGY_DESC"	"Vernietig de constructie van een vijand en steek binnen 5 seconden de Engineer neer die het heeft gemaakt."
+"TF_SPY_SAP_BUILDING_BACKSTAB_ENGY_DESC"	"Saboteer de constructie van een vijand en steek binnen 5 seconden de Engineer neer die deze heeft gebouwd."
 "TF_SPY_BACKSTAB_MEDIC_PAIR_NAME"		"Schuif eens op!"
 "TF_SPY_BACKSTAB_MEDIC_PAIR_DESC"		"Steek een vijand en de Medic die hem geneest binnen 10 seconden na elkaar in de rug."
 "TF_SPY_BACKSTAB_FRIENDS_NAME"			"Agent Provocateur"
@@ -9198,7 +9288,7 @@
 "TF_SPY_SAPPER_GRIND_NAME"			"Sapkoning"
 "TF_SPY_SAPPER_GRIND_DESC"			"Vernietig 1000 constructies van Engineers met sappers."
 "TF_SPY_SAPPER_TEAMWORK_NAME"			"Gezamenlijke operatie"
-"TF_SPY_SAPPER_TEAMWORK_DESC"			"Vernietig een sentry van de vijand binnen 3 seconden nadat een teamgenoot een andere heeft vernietigd."
+"TF_SPY_SAPPER_TEAMWORK_DESC"			"Saboteer een sentry van de vijand binnen 3 seconden nadat een teamgenoot een andere heeft gesaboteerd."
 "TF_SPY_BACKSTAB_MEDIC_CHARGED_NAME"		"Dr. Nooooo"
 "TF_SPY_BACKSTAB_MEDIC_CHARGED_DESC"		"Steek een Medic in de rug die op het punt staan een überlading in te zetten."
 "TF_SPY_BACKSTAB_CAPPING_ENEMIES_NAME"		"Is het veilig?"
@@ -9448,7 +9538,7 @@
 "TF_DEMOMAN_KILL3_WITH_DETONATION_NAME"		"Doedelpijp"
 "TF_DEMOMAN_KILL3_WITH_DETONATION_DESC"		"Dood minimaal drie spelers met één enkele kleefbomexplosie."
 "TF_DEMOMAN_KILLXSAPPINGSPIES_NAME"		"Spybotage"
-"TF_DEMOMAN_KILLXSAPPINGSPIES_DESC"		"Dood 20 Spy’s binnen 5 seconden nadat ze één van je constructies hebben gesapt."
+"TF_DEMOMAN_KILLXSAPPINGSPIES_DESC"		"Dood 20 Spy’s binnen 5 seconden nadat ze één van je constructies hebben gesaboteerd."
 "TF_DEMOMAN_KILL3_WITH_PIPE_SETUPS_NAME"	"Kleffe bende"
 "TF_DEMOMAN_KILL3_WITH_PIPE_SETUPS_DESC"	"Dood met behulp van de Schotse Weerstand drie spelers in aparte explosies zonder nieuwe kleefbommen te plaatsen."
 "TF_DEMOMAN_ACHIEVE_PROGRESS1_NAME"		"Demomanmijlpaal 1"
@@ -9522,7 +9612,7 @@
 "TF_ENGINEER_HELP_BUILD_STRUCTURE_NAME"				"Helpende hand"
 "TF_ENGINEER_HELP_BUILD_STRUCTURE_DESC"				"Help een teamgenoot een constructie te maken."
 "TF_ENGINEER_REMOVE_SAPPER_LONG_DIST_NAME"			"Samen delen"
-"TF_ENGINEER_REMOVE_SAPPER_LONG_DIST_DESC"			"Ga naar een gesapte constructie en haal de sapper weg, terwijl jij enkele meters verderop stond toen de sapper geplaatst werd."
+"TF_ENGINEER_REMOVE_SAPPER_LONG_DIST_DESC"			"Ga naar een gesaboteerde constructie en haal de sapper weg, terwijl jij enkele meters verderop stond toen de sapper geplaatst werd."
 "TF_ENGINEER_DESTROY_STICKIES_NAME"				"Hoe de pest is neergehaald"
 "TF_ENGINEER_DESTROY_STICKIES_DESC"				"Vernietig 50 vijandelijke kleefbommen die binnen het bereik van constructies van jou of je teamleden liggen."
 "TF_ENGINEER_TAUNT_KILL_NAME"					"Toet-toet Man"
@@ -9646,7 +9736,7 @@
 "TF_MVM_KILL_SENTRY_BUSTER_NAME"				"Ctrl + Aanslag + Delete"
 "TF_MVM_KILL_SENTRY_BUSTER_DESC"				"Vernietig een sentryvernietiger voordat hij zijn doelwit bereikt."
 "TF_MVM_SPY_SAP_ROBOTS_NAME"					"Sluwe spanning"
-"TF_MVM_SPY_SAP_ROBOTS_DESC"					"Sap als Spy 10 robots tegelijkertijd."
+"TF_MVM_SPY_SAP_ROBOTS_DESC"					"Saboteer als Spy 10 robots tegelijkertijd."
 "TF_MVM_SOLDIER_BUFF_TEAM_NAME"					"Turbolader"
 "TF_MVM_SOLDIER_BUFF_TEAM_DESC"					"Versterk als Soldier 4 of meer teamgenoten tegelijkertijd tijdens een ronde."
 "TF_MVM_HEAVY_RAGE_PUSH_DEPLOYING_ROBOT_NAME"	"Heavy Metaal"
@@ -10215,7 +10305,7 @@
 "KillEaterEventType_Humiliations"		"Vernederingen"
 "KillEaterEventType_GiftsGiven"		"Gegeven cadeaus"
 "KillEaterEventType_FeignDeaths"		"Schijndoden"
-"KillEaterEventType_BuildingsSapped"	"Gesapte constructies"
+"KillEaterEventType_BuildingsSapped"	"Gesaboteerde constructies"
 "KillEaterEventType_PlayersTickled"		"Gewonnen kietelgevechten"
 "KillEaterEventType_MenTreaded"			"Platgestampte vijanden"
 
@@ -10359,7 +10449,7 @@
 "TF_StrangePart_InvisibleSpyKills"			"Vreemd onderdeel: Gedode verhulde Spy's"
 "TF_StrangePart_InvisibleSpyKills_Desc"		"Door dit vreemde onderdeel aan een vreemd wapen of cosmetisch voorwerp toe te voegen, zal het het aantal Spy's dat je doodt terwijl ze onzichtbaar zijn bijhouden.\n\nVreemde onderdelen die op wapens zijn aangebracht, tellen alleen acties mee die worden uitgevoerd met dat wapen."
 "TF_StrangePart_SappersDestroyed"			"Vreemd onderdeel: Vernietigde Sappers"
-"TF_StrangePart_SappersDestroyed_Desc"		"Door dit vreemde onderdeel aan een vreemd wapen of cosmetisch voorwerp toe te voegen, zal het het aantal vijandelijke Sappers dat je doodt bijhouden.\n\nVreemde onderdelen die op wapens zijn aangebracht, tellen alleen acties mee die worden uitgevoerd met dat wapen."
+"TF_StrangePart_SappersDestroyed_Desc"		"Door dit vreemde onderdeel aan een vreemd wapen of cosmetisch voorwerp toe te voegen, zal het het aantal vijandelijke sappers dat je vernietigt bijhouden.\n\nVreemde onderdelen die op wapens zijn aangebracht, tellen alleen acties mee die worden uitgevoerd met dat wapen."
 "TF_StrangePart_KillWhileLowHealth"			"Vreemd onderdeel: Lagegezondheidsdoden"
 "TF_StrangePart_KillWhileLowHealth_Desc"	"Door dit vreemde onderdeel aan een vreemd wapen of cosmetisch voorwerp toe te voegen, zal het het aantal vijanden dat je doodt terwijl je minder dan 10% gezondheid hebt bijhouden.\n\nVreemde onderdelen die op wapens zijn aangebracht, tellen alleen acties mee die worden uitgevoerd met dat wapen."
 "TF_StrangePart_HalloweenKills"				"Vreemd onderdeel: Halloweendoden"
@@ -12528,7 +12618,7 @@
 "Attrib_LunchboxAddsMinicrits"				"Stelt wapenmodus in op #%s1"
 "Attrib_EmployeeNumber"						"Huurdatum: %s1"
 "Attrib_WrenchNumber"						"Moersleutel nr. %s1"
-"Attrib_DmgAppliesToSappers"				"Schade verwijdert Sappers"
+"Attrib_DmgAppliesToSappers"				"Schade verwijdert sappers"
 "Attrib_BuildingCostReduction"				"%s1 metaalvermindering bij bouwkosten"
 "Attrib_BleedingDuration"					"Bij treffer: %s1 seconden bloeden"
 "Attrib_TurnToGold"							"Gemaakt met een eeuwenoude kracht"
@@ -12703,7 +12793,7 @@
 "Attrib_AttackProjectiles"				"Kogels vernietigen raketten en granaten in de lucht. Verhoogde nauwkeurigheid en frequentie per level."
 "Attrib_AccurScalesDmg"					"Schade gaat omhoog met nauwkeurigheid"
 "Attrib_CurrencyBonus"					"+%s1% bonusgeld van pakketten"
-"Attrib_RoboSapper"						"Verhoogde Sapperstraal en -duur op robots"
+"Attrib_RoboSapper"						"Verhoogde sapperstraal en -duur op robots"
 "Attrib_JumpHeightBonus"				"+%s1% grotere spronghoogte tijdens gebruik"
 "Attrib_AppliesSnareEffect"				"%s1% bewegingssnelheid op doelwitten"
 "Attrib_BuildingInstaUpgrade"			"Bruikbaar: Upgrade onmiddellijk alle constructies naar hun maximale level"
@@ -13818,7 +13908,7 @@
 "TF_NonUnique_Append_Proper"	"(%s1)"				// DEPRECATED
 "TF_Unique_Achievement_Medigun1"	"De Kritzkrieg"	// ADD THE
 "TF_Unique_Achievement_Syringegun1"	"De Blutsauger"	// ADD THE
-"TF_Unique_Achievement_Bonesaw1"	"Überzaag"	// ADD THE
+"TF_Unique_Achievement_Bonesaw1"	"De Überzaag"	// ADD THE
 "TF_Unique_Achievement_FireAxe1"	"De Bijlblusser"	// ADD THE
 "TF_Unique_Achievement_FlareGun"	"Het Lichtpistool"	// ADD THE
 "TF_Unique_Achievement_Flaregun_desc"	"Dit wapen zal automatisch herladen terwijl het niet in gebruik is"
@@ -15054,9 +15144,9 @@ Deze knop geeft je Steam Overlay weer om je door het afrekenproces te leiden."
 
 "TR_Eng1_SpyTitle"		"De Spy"
 "TR_Eng1_Spy"			"De verhulling en vermommingsvaardigheden van een Spy maken het minder duidelijk waar de aanval vandaan zal komen."
-"TR_Eng1_SpyAttack"		"Een vijandelijke Spy zal proberen de constructies van de vriendelijke Engineer te sappen. Vermomde Spy's nemen altijd namen van spelers uit het andere team over."
-"TR_Eng1_SpyRemoveTitle"	"Gesapte constructies"
-"TR_Eng1_SpyRemove"		"Wanneer een sapper vastgemaakt wordt aan een constructie wordt het uitgeschakeld en loopt het langzaam schade op. Sla de sapper eraf door op de constructie te slaan met de MOERSLEUTEL."
+"TR_Eng1_SpyAttack"		"Een vijandelijke Spy zal proberen de constructies van de vriendelijke Engineer te saboteren. Vermomde Spy's nemen altijd namen van spelers uit het andere team over."
+"TR_Eng1_SpyRemoveTitle"	"Gesaboteerde constructies"
+"TR_Eng1_SpyRemove"		"Wanneer een sapper vastgemaakt wordt aan een constructie wordt de constructie uitgeschakeld en loopt deze langzaam schade op. Sla de sapper eraf door op de constructie te slaan met de MOERSLEUTEL."
 
 //tr_dustbowl - soldier
 "TR_DustGeneric_IntroTitle1"	"Dustbowl"
@@ -16422,7 +16512,7 @@ je er meer mag verzenden."
 "TF_MVM_Support"				"Ondersteuning"
 "TF_MVM_NoClassChange"	"Het is niet mogelijk om van klasse te veranderen."
 "TF_MVM_NoClassChangeAfterSetup"	"Je kunt alleen tussen de rondes door van klasse veranderen."
-"TF_MVM_NoClassUpgradeUI"		"Je kunt niet van klasse veranderen terwijl je een upgrade-station gebruikt."
+"TF_MVM_NoClassUpgradeUI"		"Je kunt niet van klasse veranderen terwijl je een Upgradestation gebruikt."
 
 "TF_MVM_Challenge_Invasion"		"invasie"
 "TF_MVM_Challenge_Endurance"	"uithouding"
@@ -16869,7 +16959,7 @@ je er meer mag verzenden."
 "Tip_MvM_4_1"		"Tip: Upgrade de schade van kleefbommen om onmiddellijk doelwitten met hoge prioriteit te doden door middel van krachtige kleefbomvallen"
 
 "Tip_MvM_5_Count"	"1"
-"Tip_MvM_5_1"		"Tip: Koop de woede-verbetering om vijanden weg te duwen terwijl je ze aan het beschieten bent"
+"Tip_MvM_5_1"		"Tip: Koop de woede-upgrade om vijanden weg te duwen terwijl je ze aan het beschieten bent"
 
 "Tip_MvM_6_Count"	"3"
 "Tip_MvM_6_1"		"Tip: Gebruik Voltreffers-veldflessen om ook tijdelijk de vuursnelheid van sentry's te verhogen"
@@ -17563,7 +17653,7 @@ je er meer mag verzenden."
 "TF_Heavy_Robot_Ushanka_Hat"		"De Oe-klank-a" // ADD THE
 "TF_Heavy_Robot_Ushanka_Hat_Desc"	"Rooster deze stalen oesjanka in het vuur en draag hem op je hoofd voor warmte gedurende de hele dag. Denk er wel aan om een indrukwekkend klinkend verhaal te verzinnen over waarom je al die derdegraads brandwonden hebt."
 "TF_Spy_Robot_Fedora"				"De Stalen Sluiperd" // ADD THE
-"TF_Spy_Robot_Fedora_Desc"			"Hebben rugsteken hun charme verloren? Is sluipen te simpel? Probeer deze metalen hoed van 7 kilo op je hoofd te dragen! Geniet van de extra uitdaging van het voorkomen dat je je nek breekt terwijl je sentry's sapt! Dit is ruggengraatverpletterend entertainment!"
+"TF_Spy_Robot_Fedora_Desc"			"Hebben rugsteken hun charme verloren? Is sluipen te simpel? Probeer deze metalen hoed van 7 kilo op je hoofd te dragen! Geniet van de extra uitdaging van het voorkomen dat je je nek breekt terwijl je sentry's saboteert! Dit is ruggengraatverpletterend entertainment!"
 "TF_Pyro_Robot_Backpack"			"Het Pyroboticapakket" // ADD THE
 "TF_Pyro_Robot_Backpack_Desc"		"Wist je dat vuur metaal kan doen smelten? Bijvoorbeeld, stel dat je een leger robots aan het bevechten bent. Je zou ze kunnen doen smelten! Met vuur! Het is waar! Gewoon een leuk feitje waar we vandaag achter zijn gekomen. We zien niet echt een praktisch nut in deze informatie, maar het is goed om te weten."
 "TF_Medic_Robot_Backpack"			"Het Medic Mech-pakket" // ADD THE
@@ -17700,13 +17790,13 @@ je er meer mag verzenden."
 "TF_Backpack_ShowQualityBorders"		"Kwaliteitskleurranden tonen"
 "TF_Backpack_ShowMarketableBorders"		"Alleen verkoopbare randen tonen"
 
-"TF_PrizePlushy"			"Kermisknuffel" // ADD THE
+"TF_PrizePlushy"			"De Kermisknuffel" // ADD THE
 "TF_PrizePlushy_Desc"		"Geen kermisspellen meer voor jou! Waarom zou je voor een dollar drie worpen kopen en de kans hebben om een prijzenknuffel te winnen voor je minnaar, terwijl je er net zo goed eentje rechtstreeks van de bron kunt krijgen en 'm waar je ook gaat mee kunt dragen!"
 
-"TF_GrizzledGrowth"			"Grauwe Gezichtsgroei" // ADD THE
+"TF_GrizzledGrowth"			"De Grauwe Gezichtsgroei" // ADD THE
 "TF_GrizzledGrowth_Desc"	"Of het nou de ruige charme van je kin of de geur van je overrijpe pommade is, de dames zullen in zwijm vallen wanneer je dichtbij bent. Scheer het af terwijl ze duizelig zijn en doe dan wanneer ze wakker worden alsof je ze van een berenaanval gered hebt. Werkt altijd."
 
-"TF_LastStraw"				"Halmhoed" // ADD THE
+"TF_LastStraw"				"De Halmhoed" // ADD THE
 "TF_LastStraw_Desc"			"Houd je van boerderijwerk? Haat je de zon? Nou, bedek dan je kop, grijp je schoffel en hou je scattergun bij de hand om al het ongedierte dat op je land treedt weg te jagen."
 
 "TF_WilsonWeave"			"De Wilson-warrebol" // ADD THE
@@ -17742,10 +17832,10 @@ je er meer mag verzenden."
 "TF_TauntSpyBuyALife"		"Bespotting: Koop een Leven"
 "TF_TauntSpyBuyALife_Desc"	"Spy-bespotting"
 "TF_Taunt_Tank"				"Bespotting: Panzerpantalon"
-"TF_Taunt_Tank_Desc"		"Soldier-bespotting\n\nDruk op de bespottingsknop om te wisselen\nDruk op de knop voor primair vuur voor een speciale actie\nBeweeg opzij om te draaien terwijl je rijdt"
+"TF_Taunt_Tank_Desc"		"Soldier-bespotting\n\nDruk op de bespottingsknop om te wisselen\nDruk op de knop voor primair vuur voor een speciale beweging\nBeweeg opzij om te draaien terwijl je rijdt"
 "TF_Taunt_Tank_AdText"		"- Soldier-bespotting"
 "TF_Taunt_Moped"			"Bespotting: De Scootende Scout"
-"TF_Taunt_Moped_Desc"		"Scout-bespotting\n\nDruk op de bespottingsknop om te wisselen\nDruk op de knop voor primair vuur voor een speciale actie\nBeweeg opzij om te draaien terwijl je rijdt"
+"TF_Taunt_Moped_Desc"		"Scout-bespotting\n\nDruk op de bespottingsknop om te wisselen\nDruk op de knop voor primair vuur voor een speciale beweging\nBeweeg opzij om te draaien terwijl je rijdt"
 "TF_Taunt_Moped_AdText"		"- Scout-bespotting"
 
 "TF_TauntAllClassConga"		"Bespotting: Polonaise"
@@ -17761,7 +17851,7 @@ je er meer mag verzenden."
 "TF_taunt_proletariat_showoff_AdText"	"- Door de community gemaakte Heavy-bespotting\n- Laat zien wie de baas is!"
 
 "TF_TauntAllClassAerobic"			"Bespotting: Mannrobics"
-"TF_TauntAllClassAerobic_Desc"		"Groepsbespotting voor alle klassen\nFeest erop los met deze energieke aerobicsdans\nAndere spelers kunnen meedoen door hun wapenbespotting te activeren\n\nDruk op de bespottingstoets om te wisselen\nPrimair en alt-vuur laten je verschillende dansmoves gebruiken\nGebruik vooruit en achteruit om te bewegen\nen beweeg opzij om te draaien terwijl je danst"
+"TF_TauntAllClassAerobic_Desc"		"Groepsbespotting voor alle klassen\nFeest erop los met deze energieke aerobicsdans\nAndere spelers kunnen meedoen door hun wapenbespotting te activeren\n\nDruk op de bespottingstoets om te wisselen\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken\nGebruik vooruit en achteruit om te bewegen\nen beweeg opzij om te draaien terwijl je danst"
 "TF_TauntAllClassAerobic_AdText"	"- Groepsbespotting voor alle klassen\n- Feest erop los met deze energieke aerobicsdans\n- Andere spelers kunnen meedoen door hun wapenbespotting te activeren"
 "TF_true_scotsmans_call"		"Bespotting: Jandoedelzak"
 "TF_true_scotsmans_call_Desc"	"Door de community gemaakte Demoman-bespotting"
@@ -17786,14 +17876,14 @@ je er meer mag verzenden."
 "TF_taunt_most_wanted"			"Bespotting: Gezocht"
 "TF_taunt_most_wanted_Desc"			"Door de community gemaakte Sniper-bespotting"
 "TF_taunt_maggots_condolence"		"Bespotting: Grafzang van de Soldier"
-"TF_taunt_maggots_condolence_Desc"	"Door de community gemaakte Soldier-bespotting\nLaat die maden zien waar ze thuishoren!"
-"TF_taunt_maggots_condolence_AdText"	"- Door de community gemaakte Soldier-bespotting\n- Laat die maden zien waar ze thuishoren!"
+"TF_taunt_maggots_condolence_Desc"	"Door de community gemaakte Soldier-bespotting\nLaat die onderkruipsels zien waar ze thuishoren!"
+"TF_taunt_maggots_condolence_AdText"	"- Door de community gemaakte Soldier-bespotting\n- Laat die onderkruipsels zien waar ze thuishoren!"
 "TF_zoomin_broom"	"Bespotting: Bliksemse Bezem"
 "TF_zoomin_broom_Desc"	"Door de community gemaakte bespotting voor alle klassen\nLaat ze zien wie de beste bezemkunsten heeft!\n\nGebruik vooruit en achteruit om te bewegen\n en beweeg opzij om te draaien."
 "TF_zoomin_broom_AdText"	"- Door de community gemaakte bespotting voor alle klassen\n- Laat ze zien wie de beste bezemskills heeft!"
 
 "TF_TauntAllClassKart"				"Bespotting: De Ereronde"
-"TF_TauntAllClassKart_Desc"			"Bespotting voor alle klassen\n\nDruk op de bespottingsknop om te wisselen\nDruk op de knop voor primair vuur voor een speciale actie\nBeweeg opzij om te draaien terwijl je rijdt"
+"TF_TauntAllClassKart_Desc"			"Bespotting voor alle klassen\n\nDruk op de bespottingsknop om te wisselen\nDruk op de knop voor primair vuur voor een speciale beweging\nBeweeg opzij om te draaien terwijl je rijdt"
 
 
 "TF_secondrate_sorcery"		"Bespotting: Tweederangs Toverkunsten"
@@ -17885,7 +17975,7 @@ je er meer mag verzenden."
 
 // VR strings
 
-"TF_TF2VRH"					"TF2VWH" // ADD THE
+"TF_TF2VRH"					"De TF2VWH" // ADD THE
 "TF_TF2VRH_Desc"				"Tot ziens, vierkanten! De mazzel, driehoeken! Maak kennis met de Team Fortress 2 Vrij Wiskundige Headset, die honderden eeuwen aan rechthoekenonderzoek en -technologie tot de absolute voorkant van je gezicht brengt."
 "TF_TF2VRH_Style0"				"Uit"
 "TF_TF2VRH_Style1"				"Aan"
@@ -17916,7 +18006,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_ConspiracyCap_Desc"			"Bedek je hoofd niet als een onwetende sul tegen overheidsgeheimen met een zilverfoliehoed. Luister naar de privégesprekken van onze gedaantewisselende Reptiloid-heersers. Ontdek wie de World Series van volgend jaar wint! Kom te weten wat er echt in Area 51 zit! Luister 's avonds laat de dronken telefoongesprekken van Bigfoot met de president af!"
 "TF_ConspiracyCap_Style0"		"Hoed"
 "TF_ConspiracyCap_Style1"		"Geen hoed"
-"TF_PublicAccessor"			"Publieke Bezoeker" // ADD THE
+"TF_PublicAccessor"			"De Publieke Bezoeker" // ADD THE
 "TF_PublicAccessor_Desc"		"Deze gebrokenantennehoed is de perfecte ontvanger voor een lokaal radiostation dat tot en met 20 meter van je vandaan uitzendt. Schakel over en luister naar alle hits van de lokale zendamateurs, walkie-talkie-enthousiastelingen en kleine kinderen met soepblikken die met oud draad aan elkaar vast zitten."
 "TF_PublicAccessor_Style0"		"Hoed"
 "TF_PublicAccessor_Style1"		"Geen hoed"
@@ -18132,7 +18222,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_jul13_heavy_defender_Desc"			"\"Er zit kracht in je stalen boezemblouse. Je borstvlees is op zijn gemak.\" (Beschrijving vertaald vanuit het Duits.)"
 "TF_jul13_king_hair"			"De Pardners Pompadour" // ADD THE
 "TF_jul13_king_hair_Desc"			"\"Er is een sterk man voor nodig om deze Texaanse haartornado te temmen.\""
-"TF_jul13_bushmans_blazer"			"Vogelman van Australiacatraz" // ADD THE
+"TF_jul13_bushmans_blazer"			"De Vogelman van Australiacatraz" // ADD THE
 "TF_jul13_bushmans_blazer_Desc"			"\"Kijk toe als een adelaar. Sla toe als een havik. Dans alsof er niemand kijkt.\""
 "TF_jul13_cameleon"			"De Kameleonskameraad" // ADD THE
 "TF_jul13_cameleon_Desc"			"\"Deze kleine jongen is het perfecte scherpschuttersgezelschap. Hij is stil, hij is gecamoufleerd, en als je honger krijgt, kun je 'm opeten.\""
@@ -18159,7 +18249,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_jul13_the_presidential"			"De Valley Forge" // ADD THE
 "TF_jul13_the_presidential_Desc"			"Deze tricorn is een eerbetoon aan de grootste president van ons land. De kleine medaille erop is een eerbetoon aan de lintjesachtige kindermedaille die hij won voor het uitvinden van Amerika."
 "TF_jul13_soldier_eagle"			"De Landgenoot" // ADD THE
-"TF_jul13_soldier_eagle_Desc"			"\"Dit is geen vogel, made! Het is een op de schouder geplaatst symbool van vrijheid, en je ZULT hem begroeten!\""
+"TF_jul13_soldier_eagle_Desc"			"\"Dit is geen vogel, onderkruipsel! Het is een op de schouder geplaatst symbool van vrijheid, en je ZULT hem begroeten!\""
 "TF_jul13_the_caribbean_conqueror"			"De Caraïbische Veroveraar" // ADD THE
 "TF_jul13_the_caribbean_conqueror_Desc"			"\"Jij daar! Ophouden met dat hoofdzeil te gijpen en twintig keer pompen! Jij daar, in het kraaiennest! Die verrekijker laten vallen en met je gezicht tegen de grond! Iedereen op dit schip, opdrukken!\""
 "TF_jul13_colonial_clogs"			"De Koloniale Klompen" // ADD THE
@@ -18191,7 +18281,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_jul13_lt_bites"			"Luitenant Bijtje"
 "TF_jul13_lt_bites_Desc"			"Hobby's: hondsdol worden, mensen hondsdol maken. Lievelingseten: bedorven zure room, armvlees."
 "TF_jul13_gangplank_garment"			"De Knokkende Kaper" // ADD THE
-"TF_jul13_gangplank_garment_Desc"			"\"We plunderen het piratenleger van deze man niet, maden! Op dit schip patrouilleren jullie de zeeën voor liberalen en communisten en gaan jullie op tijd naar bed!\""
+"TF_jul13_gangplank_garment_Desc"			"\"We plunderen het piratenleger van deze man niet, onderkruipsel! Op dit schip patrouilleren jullie de zeeën voor liberalen en communisten en gaan jullie op tijd naar bed!\""
 "TF_jul13_blood_banker"			"De Bloedbankier" // ADD THE
 "TF_jul13_blood_banker_Desc"			"\"Oh, u wilt graag iets storten? Sta mij toe eerst iets te storten. Eén mes. In uw rug.\""
 "TF_jul13_classy_royale"			"De Avondkleding" // ADD THE
@@ -18363,7 +18453,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 
 "TF_xms2013_pyro_arctic_mask"		"Het Sneeuwstormmasker" // ADD THE
 "TF_xms2013_pyro_arctic_suit"		"Het Onder Nulpak" // ADD THE
-"TF_xms2013_soviet_stache"		"Dictator" // ADD THE
+"TF_xms2013_soviet_stache"		"De Dictator" // ADD THE
 "TF_xms2013_winter_hat_scarf"		"Halsdoekhoed"
 "TF_xms2013_pyro_sled"		"De Baanbreker" // ADD THE
 "TF_xms2013_spy_jacket"		"Holst van de Nacht"
@@ -18380,7 +18470,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_xms2013_sniper_shako"		"De Speelgoedsoldaat" // ADD THE
 "TF_xms2013_sniper_beard"		"De Vijfmaandenschaduw" // ADD THE
 "TF_xms2013_medic_knecht_hat"		"De Redelijke Mann" // ADD THE
-"TF_xms2013_heavy_pants"		"Mann des Huizes" // ADD THE
+"TF_xms2013_heavy_pants"		"De Mann des Huizes" // ADD THE
 "TF_xms2013_scout_squirrel"		"De Vrolijke Noten"
 "TF_xms2013_pyro_wood"		"Brandhout"
 "TF_xms2013_festive_beard"		"Feestelijke Baardverlichting"
@@ -18437,7 +18527,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sbox2014_war_helmet"		"Het Opruimersomhulsel" // ADD THE
 "TF_sbox2014_war_helmet_style1"		"Vizier omhoog"
 "TF_sbox2014_war_helmet_style2"		"Vizier omlaag"
-"TF_sbox2014_archers_groundings"		"Aarding van de Schutter" // ADD THE
+"TF_sbox2014_archers_groundings"		"De Aarding van de Schutter" // ADD THE
 "TF_sbox2014_war_pants"		"Gevechtsgerei"
 "TF_sbox2014_toowoomba_tunic"		"De Toowoomba Tuniek" // ADD THE
 "TF_sbox2014_toowoomba_tunic_style0"		"Ridder"
@@ -18447,13 +18537,13 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sbox2014_ticket_boy"		"De Ticketjongen" // ADD THE
 "TF_sbox2014_antarctic_researcher"		"De Antarctische Onderzoeker" // ADD THE
 "TF_sbox2014_medic_wintergarb_helmet"		"De Heer-helm"
-"TF_sbox2014_medic_wintergarb_gaiter"		"Beschermende Bottines" // ADD THE
+"TF_sbox2014_medic_wintergarb_gaiter"		"De Beschermende Bottines" // ADD THE
 "TF_sbxo2014_medic_wintergarb_coat"		"De Hitte van de Winter" // ADD THE
 
 "TF_short2014_soldier_fed_coat"		"De Geheimzinnige Garderobe" // ADD THE
 "TF_short2014_invisible_ishikawa"		"Het Onverlaat Gewaad" // ADD THE
 "TF_short2014_soldier_fedhair"		"De Geheimagentenglazen" // ADD THE
-"TF_short2014_sengoku_scorcher"		"Sengoku-schroeier" // ADD THE
+"TF_short2014_sengoku_scorcher"		"De Sengoku-schroeier" // ADD THE
 "TF_short2014_man_in_slacks"		"De Man in de Pantalon" // ADD THE
 "TF_short2014_demo_mohawk"		"De Messnede" // ADD THE
 "TF_short2014_scout_ninja_mask"		"De Retegave Ninjakap" // ADD THE
@@ -18734,7 +18824,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec16_snowmann"							"De Sneeuwmann" // ADD THE
 "TF_dec16_bomber_knight"					"De Bommenridder" // ADD THE
 "TF_dec16_readers_choice"					"Lezerskeuze"
-"TF_dec16_woolen_warmer"					"Wollen Warmer" // ADD THE
+"TF_dec16_woolen_warmer"					"De Wollen Warmer" // ADD THE
 "TF_dec16_pyro_the_flamedeer"				"Pyro het Hensdier"
 "TF_dec16_elf_esteem"						"Elfrespect"
 "TF_dec16_head_prize"						"De Hoofdprijs" // ADD THE
@@ -18784,11 +18874,11 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_taunt_balloonibouncer_Desc"			"Door de community gemaakte Pyro-bespotting\nWip je problemen weg met deze Ballonhoorn van glasvezel."
 
 "TF_taunt_the_skating_scorcher"				"Bespotting: De Schaatsende Schroeier"
-"TF_taunt_the_skating_scorcher_Desc"		"Door de community gemaakte Pyro-bespotting\n\nBeweeg opzij om te draaien\nPrimair en alt-vuur laten je verschillende bewegingen gebruiken"
-"TF_taunt_the_skating_scorcher_AdText"		"- Door de community gemaakte Pyro-bespotting\n- Primair en alt-vuur laten je verschillende bewegingen gebruiken"
+"TF_taunt_the_skating_scorcher_Desc"		"Door de community gemaakte Pyro-bespotting\n\nBeweeg opzij om te draaien\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
+"TF_taunt_the_skating_scorcher_AdText"		"- Door de community gemaakte Pyro-bespotting\n- Primair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
 "TF_taunt_the_bunnyhopper"					"Bespotting: De Bunnyhopper"
-"TF_taunt_the_bunnyhopper_Desc"				"Door de community gemaakte Scout-bespotting\n\nGebruik vooruit en achteruit om te bewegen\nen beweeg opzij om te draaien.\nPrimair en alt-vuur laten je verschillende bewegingen gebruiken"
-"TF_taunt_the_bunnyhopper_AdText"			"- Door de community gemaakte Scout-bespotting\n- Primair en alt-vuur laten je verschillende bewegingen gebruiken"
+"TF_taunt_the_bunnyhopper_Desc"				"Door de community gemaakte Scout-bespotting\n\nGebruik vooruit en achteruit om te bewegen\nen beweeg opzij om te draaien.\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
+"TF_taunt_the_bunnyhopper_AdText"			"- Door de community gemaakte Scout-bespotting\n- Primair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
 "TF_taunt_runners_rhythm"					"Bespotting: Rennersritme"
 "TF_taunt_runners_rhythm_Desc"				"Door de community gemaakte Scout-bespotting"
 "TF_taunt_runners_rhythm_AdText"			"- Door de community gemaakte Scout-bespotting"
@@ -18803,17 +18893,17 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_taunt_the_trackmans_touchdown_AdText"	"- Door de community gemaakte Scout-bespotting"
 
 "TF_taunt_the_pooped_deck"					"Bespotting: Lekker in de Ligstoel"
-"TF_taunt_the_pooped_deck_Desc"				"Door de community gemaakte Demoman-bespotting\n\nPrimair en alt-vuur laten je verschillende bewegingen gebruiken"
-"TF_taunt_the_pooped_deck_AdText"			"- Door de community gemaakte Demoman-bespotting\n- Primair en alt-vuur laten je verschillende bewegingen gebruiken"
+"TF_taunt_the_pooped_deck_Desc"				"Door de community gemaakte Demoman-bespotting\n\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
+"TF_taunt_the_pooped_deck_AdText"			"- Door de community gemaakte Demoman-bespotting\n- Primair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
 "TF_taunt_time_out_therapy"					"Bespotting: Time-out-therapie"
 "TF_taunt_time_out_therapy_Desc"			"Door de community gemaakte Medic-bespotting"
 "TF_taunt_time_out_therapy_AdText"			"- Door de community gemaakte Medic-bespotting"
 "TF_taunt_rocket_jockey"					"Bespotting: Raketrijder"
-"TF_taunt_rocket_jockey_Desc"				"Door de community gemaakte Soldier-bespotting\n\nDruk op de bespottingsknop om te wisselen\nDruk op de knop voor primair vuur voor een speciale actie\nBeweeg opzij om te draaien terwijl je rijdt"
-"TF_taunt_rocket_jockey_AdText"				"- Door de community gemaakte Soldier-bespotting\n- Primair vuur laat je een andere beweging gebruiken"
+"TF_taunt_rocket_jockey_Desc"				"Door de community gemaakte Soldier-bespotting\n\nDruk op de bespottingsknop om te wisselen\nDruk op de knop voor primair vuur voor een speciale beweging\nBeweeg opzij om te draaien terwijl je rijdt"
+"TF_taunt_rocket_jockey_AdText"				"- Door de community gemaakte Soldier-bespotting\n- Primair vuur laat je een speciale beweging gebruiken"
 "TF_taunt_the_boston_boarder"				"Bespotting: Het Boston-board"
-"TF_taunt_the_boston_boarder_Desc"			"Door de community gemaakte Scout-bespotting\n\nDruk op de bespottingstoets om te wisselen\nPrimair en alt-vuur laten je verschillende bewegingen gebruiken\nBeweeg opzij om te draaien terwijl je rijdt"
-"TF_taunt_the_boston_boarder_AdText"		"- Door de community gemaakte Scout-bespotting\n- Primair en alt-vuur laten je verschillende bewegingen gebruiken"
+"TF_taunt_the_boston_boarder_Desc"			"Door de community gemaakte Scout-bespotting\n\nDruk op de bespottingstoets om te wisselen\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken\nBeweeg opzij om te draaien terwijl je rijdt"
+"TF_taunt_the_boston_boarder_AdText"		"- Door de community gemaakte Scout-bespotting\n- Primair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
 "TF_taunt_scorchers_solo"					"Bespotting: Schroeiende Solo"
 "TF_taunt_scorchers_solo_Desc"				"Door de community gemaakte Pyro-bespotting"
 "TF_taunt_scorchers_solo_AdText"			"- Door de community gemaakte Pyro-bespotting"
@@ -18821,14 +18911,14 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_taunt_texas_truckin_Desc"				"Door de community gemaakte Engineer-bespotting\n\nDruk op de bespottingsknop om te wisselen\nBeweeg opzij om te draaien terwijl je rijdt"
 "TF_taunt_texas_truckin_AdText"				"- Door de community gemaakte Engineer-bespotting"
 "TF_taunt_spintowin"						"Bespotting: Draaien om te paaien"
-"TF_taunt_spintowin_Desc"					"Door de community gemaakte Scout-bespotting\n\nPrimair en alt-vuur laten je verschillende bewegingen gebruiken"
-"TF_taunt_spintowin_AdText"					"- Door de community gemaakte Scout-bespotting\n- Primair en alt-vuur laten je verschillende bewegingen gebruiken"
+"TF_taunt_spintowin_Desc"					"Door de community gemaakte Scout-bespotting\n\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
+"TF_taunt_spintowin_AdText"					"- Door de community gemaakte Scout-bespotting\n- Primair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
 "TF_taunt_the_fist_bump"					"Bespotting: De Boks"
 "TF_taunt_the_fist_bump_Desc"				"Door de community gemaakte bespotting voor alle klassen\n\nDit is een partnerbespotting. Druk op de bespottingsknop om te wisselen."
 "TF_taunt_the_fist_bump_AdText"				"- Door de community gemaakte bespotting voor alle klassen"
 "TF_taunt_shipwheel"						"Bespotting: De Dronken Zeeman"
-"TF_Taunt_shipwheel_Desc"					"Door de community gemaakte Demoman-bespotting\n\nPrimair en alt-vuur laten je verschillende bewegingen gebruiken"
-"TF_Taunt_shipwheel_AdText"					"- Door de community gemaakte Demoman-bespotting\n- Primair en alt-vuur laten je verschillende bewegingen gebruiken"
+"TF_Taunt_shipwheel_Desc"					"Door de community gemaakte Demoman-bespotting\n\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
+"TF_Taunt_shipwheel_AdText"					"- Door de community gemaakte Demoman-bespotting\n- Primair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
 "TF_taunt_the_profane_puppeteer"			"Bespotting: De Bitse Buikspreker"
 "TF_taunt_the_profane_puppeteer_Desc"		"Door de community gemaakte Soldier-bespotting"
 "TF_taunt_the_profane_puppeteer_AdText"		"- Door de community gemaakte Soldier-bespotting"
@@ -18848,8 +18938,8 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_tauntshooters_stakeout_Desc"			"Door de community gemaakte Sniper-bespotting"
 "TF_tauntshooters_stakeout_AdText"			"- Door de community gemaakte Sniper-bespotting"
 "TF_taunt_the_hot_wheeler"					"Bespotting: De Hot Wheeler"
-"TF_taunt_the_hot_wheeler_Desc"				"Door de community gemaakte Pyro-bespotting\n\nDruk op de bespottingsknop om te wisselen\nDruk op de knop voor primair vuur voor een speciale actie\nBeweeg opzij om te draaien terwijl je rijdt"
-"TF_taunt_the_hot_wheeler_AdText"			"- Door de community gemaakte Pyro-bespotting\n- Primair vuur laat je een andere beweging gebruiken"
+"TF_taunt_the_hot_wheeler_Desc"				"Door de community gemaakte Pyro-bespotting\n\nDruk op de bespottingsknop om te wisselen\nDruk op de knop voor primair vuur voor een speciale beweging\nBeweeg opzij om te draaien terwijl je rijdt"
+"TF_taunt_the_hot_wheeler_AdText"			"- Door de community gemaakte Pyro-bespotting\n- Primair vuur laat je een speciale beweging gebruiken"
 "TF_taunt_texas_twirl_em"					"Bespotting: Texaanse Lasso"
 "TF_taunt_texas_twirl_em_Desc"				"Door de community gemaakte Engineer-bespotting"
 "TF_taunt_texas_twirl_em_AdText"			"- Door de community gemaakte Engineer-bespotting"
@@ -18860,8 +18950,8 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_taunt_the_travel_agent_Desc"			"Door de community gemaakte Spy-bespotting\n\nDruk op de bespottingsknop om te wisselen\nBeweeg opzij om te draaien terwijl je rijdt"
 "TF_taunt_the_travel_agent_AdText"			"- Door de community gemaakte Spy-bespotting"
 "TF_taunt_drunk_manns_cannon"				"Bespotting: Dronkenmannskanon"
-"TF_taunt_drunk_manns_cannon_Desc"			"Door de community gemaakte Demoman-bespotting\n\nDruk op de bespottingsknop om te wisselen\nPrimair en alt-vuur laten je verschillende bewegingen gebruiken\nBeweeg opzij om te draaien terwijl je rijdt"
-"TF_taunt_drunk_manns_cannon_AdText"		"- Door de community gemaakte Demoman-bespotting\n- Primair en alt-vuur laten je verschillende bewegingen gebruiken"
+"TF_taunt_drunk_manns_cannon_Desc"			"Door de community gemaakte Demoman-bespotting\n\nDruk op de bespottingsknop om te wisselen\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken\nBeweeg opzij om te draaien terwijl je rijdt"
+"TF_taunt_drunk_manns_cannon_AdText"		"- Door de community gemaakte Demoman-bespotting\n- Primair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
 "TF_taunt_shanty_shipmate"					"Bespotting: Matrozenliedje"
 "TF_taunt_shanty_shipmate_Desc"				"Door de community gemaakte Demoman-bespotting\n\nDruk op de bespottingsknop om te wisselen\nBeweeg opzij om te draaien terwijl je rijdt"
 "TF_taunt_shanty_shipmate_AdText"			"- Door de community gemaakte Demoman-bespotting"
@@ -18869,8 +18959,8 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_taunt_russian_rubdown_Desc"				"Door de community gemaakte Heavy-bespotting\n\nDruk op de bespottingsknop om te wisselen"
 "TF_taunt_russian_rubdown_AdText"			"- Door de community gemaakte Heavy-bespotting"
 "TF_taunt_tailored_terminal"				"Bespotting: Kofferconsole"
-"TF_taunt_tailored_terminal_Desc"			"Door de community gemaakte Spy-bespotting\n\nDruk op de bespottingsknop om te wisselen\nPrimair en alt-vuur laten je verschillende bewegingen gebruiken"
-"TF_taunt_tailored_terminal_AdText"			"- Door de community gemaakte Spy-bespotting\n- Primair en alt-vuur laten je verschillende bewegingen gebruiken"
+"TF_taunt_tailored_terminal_Desc"			"Door de community gemaakte Spy-bespotting\n\nDruk op de bespottingsknop om te wisselen\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
+"TF_taunt_tailored_terminal_AdText"			"- Door de community gemaakte Spy-bespotting\n- Primair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
 "TF_taunt_roasty_toasty"					"Bespotting: Schroeisnoep"
 "TF_taunt_roasty_toasty_Desc"				"Door de community gemaakte Pyro-bespotting\n\nDruk op de bespottingsknop om te wisselen"
 "TF_taunt_roasty_toasty_AdText"				"- Door de community gemaakte Pyro-bespotting"
@@ -18884,17 +18974,17 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_taunt_head_doctor_Desc"					"Door de community gemaakte Medic-bespotting"
 "TF_taunt_head_doctor_AdText"				"- Door de community gemaakte Medic-bespotting"
 "TF_taunt_tuefort_tango"					"Bespotting: Teufort-Tango"
-"TF_taunt_tuefort_tango_Desc"				"Door de community gemaakte Spy-bespotting\n\nDruk op de bespottingsknop om te wisselen\nPrimair en alt-vuur laten je verschillende bewegingen gebruiken"
-"TF_taunt_tuefort_tango_AdText"				"- Door de community gemaakte Spy-bespotting\n- Primair en alt-vuur laten je verschillende bewegingen gebruiken"
+"TF_taunt_tuefort_tango_Desc"				"Door de community gemaakte Spy-bespotting\n\nDruk op de bespottingsknop om te wisselen\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
+"TF_taunt_tuefort_tango_AdText"				"- Door de community gemaakte Spy-bespotting\n- Primair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
 "TF_taunt_road_rager"						"Bespotting: De Wegpiraat"
-"TF_taunt_road_rager_Desc"					"Door de community gemaakte Heavy-bespotting\n\nDruk op de bespottingstoets om te wisselen\nDruk op de primaire vuurknop voor een speciale actie\nBeweeg opzij om te draaien terwijl je rijdt"
-"TF_taunt_road_rager_AdText"				"- Door de community gemaakte Heavy-bespotting\n- Druk op de knop voor primair vuur voor een speciale actie"
+"TF_taunt_road_rager_Desc"					"Door de community gemaakte Heavy-bespotting\n\nDruk op de bespottingstoets om te wisselen\nDruk op de primaire vuurknop voor een speciale beweging\nBeweeg opzij om te draaien terwijl je rijdt"
+"TF_taunt_road_rager_AdText"				"- Door de community gemaakte Heavy-bespotting\n- Druk op de knop voor primair vuur voor een speciale beweging"
 "TF_taunt_killer_signature"					"Bespotting: De Handtekening van de Moordenaar"
 "TF_taunt_killer_signature_Desc"			"Door de community gemaakte Scout-bespotting"
 "TF_taunt_killer_signature_AdText"			"- Door de community gemaakte Scout-bespotting"
 "TF_taunt_the_crypt_creeper"				"Bespotting: De Grafgriezel"
-"TF_taunt_the_crypt_creeper_Desc"			"Door de community gemaakte Spy-bespotting\n\nDruk op de bespottingsknop om te wisselen\nPrimair en alt-vuur laten je verschillende bewegingen gebruiken"
-"TF_taunt_the_crypt_creeper_AdText"			"- Door de community gemaakte Spy-bespotting\n- Primair en alt-vuur laten je verschillende bewegingen gebruiken"
+"TF_taunt_the_crypt_creeper_Desc"			"Door de community gemaakte Spy-bespotting\n\nDruk op de bespottingsknop om te wisselen\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
+"TF_taunt_the_crypt_creeper_AdText"			"- Door de community gemaakte Spy-bespotting\n- Primair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
 "TF_taunt_roar_owar"						"Bespotting: Oorlogsgebrul"
 "TF_taunt_roar_owar_Desc"					"Door de community gemaakte Demoman-bespotting"
 "TF_taunt_roar_owar_AdText"					"- Door de community gemaakte Demoman-bespotting"
@@ -18980,7 +19070,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_taunt_the_circuit_breaker_Desc"			"Door de community gemaakte Heavy-bespotting"
 "TF_taunt_the_circuit_breaker_AdText"		"- Door de community gemaakte Heavy-bespotting"
 "TF_taunt_buffoons_bivouac"					"Bespotting: Belachelijke Bivak"
-"TF_taunt_buffoons_bivouac_Desc"			"Door de community gemaakte Soldier-bespotting\n\nDruk op de bespottingsknop om te wisselen\nPrimair en alt-vuur laten je verschillende bewegingen gebruiken"
+"TF_taunt_buffoons_bivouac_Desc"			"Door de community gemaakte Soldier-bespotting\n\nDruk op de bespottingsknop om te wisselen\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
 "TF_taunt_buffoons_bivouac_AdText"			"- Door de community gemaakte Soldier-bespotting"
 "TF_taunt_fauxcalization"					"Bespotting: Faux-calisatie"
 "TF_taunt_fauxcalization_Desc"				"Door de community gemaakte Spy-bespotting"
@@ -19003,6 +19093,12 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_taunt_sear_you_later"					"Bespotting: De Schroeitjes!"
 "TF_taunt_sear_you_later_Desc"				"Door de community gemaakte Pyro-bespotting"
 "TF_taunt_sear_you_later_AdText"			"- Door de community gemaakte Pyro-bespotting"
+"TF_taunt_tex_support_Desc"					"Door de community gemaakte Engineer-bespotting\n\nDruk op de bespottingsknop om te wisselen\nPrimair en alt-vuur laten je verschillende speciale bewegingen gebruiken"
+"TF_taunt_tex_support_AdText"				"- Door de community gemaakte Engineer-bespotting"
+"TF_taunt_get_well_soon_Desc"				"Door de community gemaakte Medic-bespotting"
+"TF_taunt_get_well_soon_AdText"				"- Door de community gemaakte Medic-bespotting"
+"TF_taunt_no_sweat_Desc"					"Door de community gemaakte bespotting voor alle klassen"
+"TF_taunt_no_sweat_AdText"					"- Door de community gemaakte bespotting voor alle klassen"
 // END WORKSHOP ITEMS
 
 "TF_BreatherBag"					"De Ademzak"	// ADD THE
@@ -19039,7 +19135,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 
 "TF_ItemType_Journal"			"Dagboek"
 
-"TF_spycrab"						"Spykrab" // ADD THE
+"TF_spycrab"						"De Spykrab" // ADD THE
 
 "TF_Horace"						"Horace"
 
@@ -19174,27 +19270,27 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec17_pocket_yeti"	"Zakyeti"
 "TF_dec17_truckers_topper"	"Truckertopper"
 "TF_dec17_burning_beanie"	"Brandende Beanie"
-"TF_dec17_cats_pajamas"	"Poezenpyjama" // ADD THE
+"TF_dec17_cats_pajamas"	"De Poezenpyjama" // ADD THE
 "TF_dec17_coldfront_commander"	"Koufrontcommandant"
 "TF_dec17_coldfront_carapace"	"Koufrontkuras"
 "TF_dec17_blast_blocker"	"Ontploffingsonderbreker"
 "TF_dec17_hungover_hero"	"Bezopen Beschermer"
-"TF_dec17_handsome_hitman"	"Hartveroverende Huurling" // ADD THE
+"TF_dec17_handsome_hitman"	"De Hartveroverende Huurling" // ADD THE
 "TF_dec17_puffy_polar_cap"	"Pluizige Poolmuts"
-"TF_dec17_sinners_shade"	"Zondaarszonnebescherming" // ADD THE
+"TF_dec17_sinners_shade"	"De Zondaarszonnebescherming" // ADD THE
 "TF_dec17_wild_west_whiskers"	"Koedrijversknevel"
 "TF_dec17_polar_bear"	"IJsbeer"
 "TF_dec17_brass_bucket"	"Geelkoperen Gelaatsbeschermer"
 "TF_dec17_down_tundra_coat"	"Jofele Jagersjas"
 "TF_dec17_pocket_santa"	"Zakkerstman"
 "TF_dec17_melody_of_misery"	"Melodie der Misère"
-"TF_dec17_caribou_companion"	"Cariboucompagnon" // ADD THE
+"TF_dec17_caribou_companion"	"De Cariboucompagnon" // ADD THE
 
 "TF_spr18_robin_walkers"	"Robin Walkers"
-"TF_spr18_tundra_top"	"Toendratoepe" // ADD THE
+"TF_spr18_tundra_top"	"De Toendratoepe" // ADD THE
 "TF_spr18_antarctic_eyewear"	"Koude Kijkers"
-"TF_spr18_head_hedge"	"Hoofdheg" // ADD THE
-"TF_spr18_frag_proof_fragger"	"Knalbestendige Knaller" // ADD THE
+"TF_spr18_head_hedge"	"De Hoofdheg" // ADD THE
+"TF_spr18_frag_proof_fragger"	"De Knalbestendige Knaller" // ADD THE
 "TF_spr18_tsar_platinum"	"Tsar Platinum"
 "TF_spr18_starboard_crusader"	"Starboard Crusader"
 "TF_spr18_starboard_crusader_style1"	"Casual"
@@ -19203,13 +19299,13 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_spr18_veterans_attire"	"Veteranenkleding"
 "TF_spr18_sky_high_fly_guy"	"Brokkenpiloot"
 "TF_spr18_private_maggot_muncher"	"Soldaat Madenvreter"
-"TF_spr18_hot_case"	"Schroeiende Speurneus" // ADD THE
-"TF_spr18_burning_question"	"Brandende Vraag" // ADD THE
+"TF_spr18_hot_case"	"De Schroeiende Speurneus" // ADD THE
+"TF_spr18_burning_question"	"De Brandende Vraag" // ADD THE
 "TF_spr18_aristotle"	"Aristoteles"
 "TF_spr18_assassins_attire"	"Criminelenkledij"
 "TF_spr18_wipe_out_wraps"	"Warme Wintersporter"
 "TF_spr18_blizzard_britches"	"Blizzardbroek"
-"TF_spr18_cold_case"	"Frisse Flesjes" // ADD THE
+"TF_spr18_cold_case"	"De Frisse Flesjes" // ADD THE
 "TF_spr18_punks_pomp"	"Punkerspruik"
 
 "TF_hwn2018_shell_of_a_mann"	"Een Mannelijk Schild"
@@ -19222,14 +19318,14 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2018_olympic_leapers"	"Olympische Lopers"
 "TF_hwn2018_hephaistos_handcraft"	"Hephaistos' Handarbeid"
 "TF_hwn2018_athenian_attire"	"Grieks Gewaad"
-"TF_hwn2018_tank_top"	"Tanktop" // ADD THE
+"TF_hwn2018_tank_top"	"De Tanktop" // ADD THE
 "TF_hwn2018_vampire_vanquisher"	"Vampiervernietiger"
 "TF_hwn2018_pyro_in_chinatown"	"Pyro in Chinatown"
 "TF_hwn2018_pyro_in_chinatown_style1"	"Volledig"
 "TF_hwn2018_pyro_in_chinatown_style2"	"Compact"
 "TF_hwn2018_scopers_scales"	"Sluipschutterschubben"
 "TF_hwn2018_mr_quackers"	"Mr. Kwak"
-"TF_hwn2018_arachno_arsonist"	"Achtpotige Aansteker" // ADD THE
+"TF_hwn2018_arachno_arsonist"	"De Achtpotige Aansteker" // ADD THE
 "TF_hwn2018_mann_o_war"	"Krijgsmann"
 "TF_hwn2018_crocodile_mun_dee"	"Crocodile Mun-Dee"
 "TF_hwn2018_highway_star"	"Snelwegster"
@@ -19243,13 +19339,13 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2018_murderers_motif"	"Moordenaarsmotief"
 "TF_hwn2018_gaelic_glutton"	"Gaelische Gulzigaard"
 
-"TF_dec18_polar_pal"			"Poolpartner" // ADD THE
+"TF_dec18_polar_pal"			"De Poolpartner" // ADD THE
 "TF_dec18_polar_pal_style0"			"Pool"
 "TF_dec18_polar_pal_style1"			"Bamboeknager"
 "TF_dec18_polar_pal_style2"			"Vrijheidseditie"
 "TF_dec18_pocket_admin"			"Zakadmin"
 "TF_dec18_bread_heads"			"Bollenbol"
-"TF_dec18_catchers_companion"	"Vangersvriend" // ADD THE
+"TF_dec18_catchers_companion"	"De Vangersvriend" // ADD THE
 "TF_dec18_catchers_companion_style0"	"Standaard"
 "TF_dec18_catchers_companion_style1"	"Pet"
 "TF_dec18_juveniles_jumper"		"Tienertrui"
@@ -19261,7 +19357,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec18_millennial_mercenary_style1"	"Streamt 2Fort"
 "TF_dec18_millennial_mercenary_style2"	"2Much2Fort! (geverfde bril)"
 "TF_dec18_millennial_mercenary_style3"	"Speelt 2Fort"
-"TF_dec18_crack_pot"			"Bloempotkapsel" // ADD THE
+"TF_dec18_crack_pot"			"Het Bloempotkapsel" // ADD THE
 "TF_dec18_climbing_commander"	"Klimcommandant"
 "TF_dec18_pocket_pardner"		"Zakpardner"
 "TF_dec18_pocket_pardner_style0"	"Standaard"
@@ -19275,13 +19371,13 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec18_wise_whiskers"		"Behaarde Bolleboos"
 "TF_dec18_wise_whiskers_Hat"		"Hoed"
 "TF_dec18_wise_whiskers_NoHat"		"Geen hoed"
-"TF_dec18_puggyback"			"Rugmops" // ADD THE
+"TF_dec18_puggyback"			"De Rugmops" // ADD THE
 "TF_dec18_harry"				"Harry"
 "TF_dec18_harry_style0"				"Standaard"
 "TF_dec18_harry_style1"				"Slapend"
 "TF_dec18_harry_style2"				"Gemeen"
 "TF_dec18_mighty_mitre"			"Machtige Mijter"
-"TF_dec18_dumb_bell"			"Klokkenkop" // ADD THE
+"TF_dec18_dumb_bell"			"De Klokkenkop" // ADD THE
 
 "TF_sum19_staplers_specs"				"Neus van de Nietjesman"
 "TF_sum19_bobby_bonnet"					"Bobbybescherming"
@@ -19290,14 +19386,14 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum19_backbreakers_guards"			"Bescherming van de Ruggenbreker"
 "TF_sum19_unforgiven_glory"				"Onvergeeflijke Glorie"
 "TF_sum19_melted_mop"					"IJsmuts"
-"TF_sum19_bottle_cap"					"Prikpet" // ADD THE
+"TF_sum19_bottle_cap"					"De Prikpet" // ADD THE
 "TF_sum19_bottle_cap_style1"				"Bonk"
 "TF_sum19_bottle_cap_style2"				"Crit-a-Cola"
-"TF_sum19_pompous_privateer"			"Bombastische Boekanier" // ADD THE
-"TF_sum19_peacebreaker"					"Vredebreker" // ADD THE
+"TF_sum19_pompous_privateer"			"De Bombastische Boekanier" // ADD THE
+"TF_sum19_peacebreaker"					"De Vredebreker" // ADD THE
 "TF_sum19_dancing_doe"					"Dansende Doe"
 "TF_sum19_texas_toast"					"Texaanse Toast"
-"TF_sum19_fiery_phoenix"				"Vurige Feniks" // ADD THE
+"TF_sum19_fiery_phoenix"				"De Vurige Feniks" // ADD THE
 "TF_sum19_camera_hat"					"Amateurfotograaf"
 "TF_sum19_camera_hat_style1"				"Verf: hoedrand"
 "TF_sum19_camera_hat_style2"				"Verf: hele hoed"
@@ -19309,7 +19405,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum19_mediterranean_mercenary_style1"	"Normaal"
 "TF_sum19_mediterranean_mercenary_style2"	"Dissidente Dey"
 "TF_sum19_kapitans_kaftan"				"Kapiteinskaftan"
-"TF_sum19_bare_necessities"				"Minimale Behoeften" // ADD THE
+"TF_sum19_bare_necessities"				"De Minimale Behoeften" // ADD THE
 "TF_sum19_wagga_wagga_wear"				"À La Wagga Wagga"
 "TF_sum19_speedy_scoundrel"				"Vlotte Vlegel"
 "TF_sum19_speedy_scoundrel_style1"			"Schipbreukeling"
@@ -19328,7 +19424,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2019_pocket_hwn_boss_style2"		"Zak-Monoculus"
 "TF_hwn2019_pocket_hwn_boss_style3"		"Zak-Skelettenkoning"
 "TF_hwn2019_bread_biter"			"Broodbijter"
-"TF_hwn2019_horrible_horns"			"Heidense Hoorns" // ADD THE
+"TF_hwn2019_horrible_horns"			"De Heidense Hoorns" // ADD THE
 "TF_hwn2019_horrible_horns_WithNoHat"	"Geen hoed"
 "TF_hwn2019_horrible_horns_WithHat"		"Hoed"
 "TF_hwn2019_trick_stabber"			"De Fopsteker" // ADD THE
@@ -19392,8 +19488,8 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec19_spiky_viking"				"Puntige Viking"
 "TF_dec19_spiky_viking_style0"			"De Kleverige Stijl"
 "TF_dec19_spiky_viking_style1"			"De Ouderwetse Stijl"
-"TF_dec19_missing_piece"			"Ontbrekend Stukje" // ADD THE
-"TF_dec19_mislaid_sweater"			"Zoekgemaakte Trui" // ADD THE
+"TF_dec19_missing_piece"			"Het Ontbrekende Stukje" // ADD THE
+"TF_dec19_mislaid_sweater"			"De Zoekgemaakte Trui" // ADD THE
 
 "TF_sum20_spectre_cles"			"Hypnogen"
 "TF_sum20_spectre_cles_style1"		"Glimmend"
@@ -19402,7 +19498,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum20_loaf_loafers"			"Broodsloffen"
 "TF_sum20_loaf_loafers_style1"		"Vers gebakken"	
 "TF_sum20_loaf_loafers_style2"		"Vers geteleporteerd"
-"TF_sum20_sophisticated_smoker"	"Geraffineerde Roker" // ADD THE
+"TF_sum20_sophisticated_smoker"	"De Geraffineerde Roker" // ADD THE
 "TF_sum20_flamehawk"			"Vlammenkam"
 "TF_sum20_fire_fighter"			"Vuurvechter"
 "TF_sum20_fire_fighter_style1"		"Ultra"
@@ -19424,7 +19520,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum20_california_cap"		"Op z'n Californisch"
 "TF_sum20_poolside_polo"		"Zwembadshirt"
 "TF_sum20_tools_tourist"		"Toeristentas"
-"TF_sum20_jarmaments"			"Jarnaten" // ADD THE
+"TF_sum20_jarmaments"			"De Jarnaten" // ADD THE
 "TF_sum20_flatliner"			"Dokter Hartman" // ADD THE
 "TF_sum20_self_care"			"Zelfzorg"
 "TF_sum20_momma_kiev"			"Mama Kiev"
@@ -19446,7 +19542,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2020_wrap_a_khamon"			"Hoedanchamon"
 "TF_hwn2020_wrap_a_khamon_style1"		"Pronkerig"
 "TF_hwn2020_wrap_a_khamon_style2"		"Verlegen"
-"TF_hwn2020_boom_boxers"			"Onthuld Ondergoed" // ADD THE
+"TF_hwn2020_boom_boxers"			"Het Onthulde Ondergoed" // ADD THE
 "TF_hwn2020_eye_see_you"			"Op Je Bolle Ogen"
 "TF_hwn2020_eye_see_you_Style_WithHat"		"Hoed"
 "TF_hwn2020_eye_see_you_Style_WithNoHat"	"Geen hoed"
@@ -19457,15 +19553,15 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2020_war_blunder"			"Oorlogsblunder"
 "TF_hwn2020_grounded_flyboy"		"Aan de Grond Gehouden Piloot"
 "TF_hwn2020_rolfe_copter"			"Rolfkopter"
-"TF_hwn2020_pug_mug"				"Mopskop" // ADD THE
+"TF_hwn2020_pug_mug"				"De Mopskop" // ADD THE
 "TF_hwn2020_pug_mug_style1"				"Verf: kraag"
 "TF_hwn2020_pug_mug_style2"				"Verf: lens"
-"TF_hwn2020_treehugger"				"Bomenknuffelaar" // ADD THE
+"TF_hwn2020_treehugger"				"De Bomenknuffelaar" // ADD THE
 "TF_hwn2020_mannvich"				"Mannvich"
-"TF_hwn2020_seared_sorcerer"		"Pyromagiër" // ADD THE
+"TF_hwn2020_seared_sorcerer"		"De Pyromagiër" // ADD THE
 "TF_hwn2020_seared_sorcerer_style1"		"Normaal"
 "TF_hwn2020_seared_sorcerer_style2"		"Alleen hoed en cape"
-"TF_hwn2020_fire_tooth"				"Vuurkauw" // ADD THE
+"TF_hwn2020_fire_tooth"				"De Vuurkauw" // ADD THE
 "TF_hwn2020_flavorful_baggies"		"Smaakvolle Broek"
 "TF_hwn2020_calamitous_cauldron"	"Koppige Ketel"
 "TF_hwn2020_calamitous_cauldron_style1"		"Slijm"
@@ -19480,7 +19576,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2020_goblineer"				"Kobolgineer"
 "TF_hwn2020_goblineer_style1"			"Normaal"
 "TF_hwn2020_goblineer_style2"			"Zombie"
-"TF_hwn2020_ghoul_box"				"Ghoulkist" // ADD THE
+"TF_hwn2020_ghoul_box"				"De Ghoulkist" // ADD THE
 "TF_hwn2020_hallows_hatte"			"Allerheiligenhoed"
 
 "TF_dec20_particulate_protector"	"Deeltjesbeschermer"
@@ -19490,7 +19586,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec20_candy_cantlers_WithHat"			"Hoed"
 "TF_dec20_candy_cantlers_WithNoHat"			"Geen hoed"
 "TF_dec20_jolly_jingler"			"Kerstige Klingelaar"
-"TF_dec20_smissmas_sorcerer"		"Smissmas-tovenaar" // ADD THE
+"TF_dec20_smissmas_sorcerer"		"De Smissmas-tovenaar" // ADD THE
 "TF_dec20_flip_thwomps"				"Feestelijke Sloffen"
 "TF_dec20_pillar_of_beanies"		"Torende Pilaar van Mutsen"
 "TF_dec20_shoestring_santa"			"Schoenveter-Kerstman"
@@ -19500,7 +19596,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec20_festive_fascinator_style0"	"Vrolijk"
 "TF_dec20_festive_fascinator_style1"	"Blij"
 "TF_dec20_pile_of_presents"			"Torende Stapel van Cadeautjes"
-"TF_dec20_round_a_bout"				"Carrouselkroon" // ADD THE
+"TF_dec20_round_a_bout"				"De Carrouselkroon" // ADD THE
 "TF_dec20_blitzen_bowl"				"Blitzen-bol"
 "TF_dec20_elf_care_provider"		"Elfenhulp Bij Ongelukken"
 "TF_dec20_night_ward"				"Nachtafdeling"
@@ -19509,7 +19605,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec20_sandmanns_brush"			"Zandmannetjes Slaapmutsje"
 "TF_dec20_bedbug_protection"		"Bedwantsenbescherming"
 "TF_dec20_bear_walker"				"Berenloopje"
-"TF_dec20_killing_tree"				"Koude Kerst" // ADD THE
+"TF_dec20_killing_tree"				"De Koude Kerst" // ADD THE
 "TF_dec20_helm_helm"				"Helmstokhelm"
 
 "TF_sum21_ballooniphones"			"Ballontelefoon"
@@ -19521,7 +19617,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum21_reel_fly_hat"				"Vliegende Vissershoed"
 "TF_sum21_hook_line_cinder"			"Aan het Lijntje Houden"
 "TF_sum21_water_waders"				"Waterwaders"
-"TF_sum21_sightliner"				"Zichtlijn" // ADD THE
+"TF_sum21_sightliner"				"De Zichtlijn" // ADD THE
 "TF_sum21_snack_stack"				"Snackstapel"
 "TF_sum21_punchmann"				"Two Punch Mann"
 "TF_sum21_punchmann_style1"				"Moordende Bokshandschoenen"
@@ -19533,7 +19629,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum21_meal_dealer"				"Maalstrijdbezorger"
 "TF_sum21_fried_batter"				"Gefrituurde Beslagman"
 "TF_sum21_roaming_roman"			"Rondvliegende Romein"
-"TF_sum21_panisher"					"Koekenpandemonium" // ADD THE
+"TF_sum21_panisher"					"Het Koekenpandemonium" // ADD THE
 "TF_sum21_thousand_yard"			"Duizend-Meter-Blik"
 "TF_sum21_thousand_yard_style1"			"Gechoqueerd"
 "TF_sum21_thousand_yard_style2"			"Bevreesd"
@@ -19568,10 +19664,10 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2021_goalkeeper_style0_nohat"	"Hakken (geen hoed)"
 "TF_hwn2021_goalkeeper_style1"			"Hockey"
 "TF_hwn2021_goalkeeper_style1_nohat"	"Hockey (geen hoed)"
-"TF_hwn2021_bone_cone"				"Knokenkegel" // ADD THE
+"TF_hwn2021_bone_cone"				"De Knokenkegel" // ADD THE
 "TF_hwn2021_bone_cone_style0"			"Kille botten"
 "TF_hwn2021_bone_cone_style1"			"Zere huid"
-"TF_hwn2021_scariest_mask"			"Engste Masker OOIT" // ADD THE
+"TF_hwn2021_scariest_mask"			"Het Engste Masker OOIT" // ADD THE
 "TF_hwn2021_scariest_mask_Hat"			"Hoed"
 "TF_hwn2021_scariest_mask_NoHat"		"Geen hoed"
 "TF_hwn2021_tricksters_treats"		"Levenssnoepers"
@@ -19582,7 +19678,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2021_hook_line_thinker"		"Aan de Haak Geslagen" // ADD THE
 "TF_hwn2021_optic_nerve"			"Optische Zenuw"
 "TF_hwn2021_death_stare"			"Doodsblik"
-"TF_hwn2021_corpse_carrier"			"Lijkenlichter" // ADD THE
+"TF_hwn2021_corpse_carrier"			"De Lijkenlichter" // ADD THE
 "TF_hwn2021_gruesome_gourd"			"Kille Kalebas"
 "TF_hwn2021_gruesome_gourd_style0"		"Verf: schil"
 "TF_hwn2021_gruesome_gourd_style1"		"Verf: gloed"
@@ -19592,7 +19688,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2021_war_dog"				"Oorlogshond"
 "TF_hwn2021_war_dog_style0"				"Geen helm"
 "TF_hwn2021_war_dog_style1"				"Helm"
-"TF_hwn2021_miami_rooster"			"Miami-haan" // ADD THE
+"TF_hwn2021_miami_rooster"			"De Miami-haan" // ADD THE
 
 "TF_dec21_el_fiestibrero"			"El Fiestibrero"
 "TF_dec21_gnome_dome"				"Kabouterkap"
@@ -19605,7 +19701,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec21_oh_deer"					"Hertelijke Kerstwensen"
 "TF_dec21_oh_deer_style0"				"Neus"
 "TF_dec21_oh_deer_style1"				"Neusloos"
-"TF_dec21_giftcrafter"				"Geschenkenschepper" // ADD THE
+"TF_dec21_giftcrafter"				"De Geschenkenschepper" // ADD THE
 "TF_dec21_merry_cone"				"Vrolijke Kerstpunthoed"
 "TF_dec21_brain_cane"				"Breinstok"
 "TF_dec21_reindoonihorns"			"Rendonhoorns"
@@ -19631,13 +19727,13 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec21_hat_chocolate"			"Warme Chocolademuts"
 "TF_dec21_elf_made_bandanna"		"Elfgemaakte Bandana"
 
-"TF_sum22_decorated_veteran"	"Onderscheiden Veteraan" // ADD THE
+"TF_sum22_decorated_veteran"	"De Onderscheiden Veteraan" // ADD THE
 "TF_sum22_decorated_veteran_style0"		"Elite"
 "TF_sum22_decorated_veteran_style1"		"Commando"
 "TF_sum22_decorated_veteran_style2"		"Burger"
 "TF_sum22_undercover_brolly"	"Hoofdparaplu"
 "TF_sum22_kazan_karategi"		"Kazan Karategi"
-"TF_sum22_western_wraps"		"Westernjack" // ADD THE
+"TF_sum22_western_wraps"		"Het Westernjack" // ADD THE
 "TF_sum22_soda_cap"				"Sodapet"
 "TF_sum22_soda_cap_style0"				"Snor"
 "TF_sum22_soda_cap_style1"				"Gladgeschoren"
@@ -19659,14 +19755,14 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum22_hawaiian_hunter"		"Hawaïaanse Jager"
 "TF_sum22_hawaiian_hunter_style0"		"Gewaagd"
 "TF_sum22_hawaiian_hunter_style1"		"Saai"
-"TF_sum22_lawnmaker"			"Plantsoendienst" // ADD THE
+"TF_sum22_lawnmaker"			"De Plantsoendienst" // ADD THE
 "TF_sum22_lawnmaker_style0"				"Hobby"
 "TF_sum22_lawnmaker_style1"				"Werk"
 "TF_sum22_head_banger"			"Headbanger"
-"TF_sum22_hawaiian_hangover"	"Hawaïaanse Kater" // ADD THE
+"TF_sum22_hawaiian_hangover"	"De Hawaïaanse Kater" // ADD THE
 "TF_sum22_barefoot_brawler"		"Held op Slippers"
-"TF_sum22_chaser"				"Achtervolger" // ADD THE
-"TF_sum22_detective"			"Detective" // ADD THE
+"TF_sum22_chaser"				"De Achtervolger" // ADD THE
+"TF_sum22_detective"			"De Detective" // ADD THE
 "TF_sum22_detective_style0"				"Verf: haar"
 "TF_sum22_detective_style1"				"Verf: hoed"
 "TF_sum22_tactical_turtleneck"	"Tactische Coltrui"
@@ -19674,11 +19770,11 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum22_monsieur_grenouille"	"Monsieur Grenouille"
 "TF_sum22_monsieur_grenouille_style0"	"Verf: kikker"
 "TF_sum22_monsieur_grenouille_style1"	"Verf: hoed"
-"TF_sum22_ripped_rider"			"Ruige Rijder" // ADD THE
-"TF_sum22_throttlehead"			"Bikerbandana" // ADD THE
+"TF_sum22_ripped_rider"			"De Ruige Rijder" // ADD THE
+"TF_sum22_throttlehead"			"De Bikerbandana" // ADD THE
 "TF_sum22_throttlehead_style0"			"Bril"
 "TF_sum22_throttlehead_style1"			"Geen Bril"
-"TF_sum22_team_player"			"Teamspeler" // ADD THE
+"TF_sum22_team_player"			"De Teamspeler" // ADD THE
 "TF_sum22_brain_bucket"			"Bostonse Breinbescherming"
 "TF_sum22_brain_bucket_style0"			"Honkbal"
 "TF_sum22_brain_bucket_style1"			"Bonk!"
@@ -19701,7 +19797,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2022_starlight_sorcerer"	"Maanlichtmagiër"
 "TF_hwn2022_starlight_sorcerer_style0"	"Bril"
 "TF_hwn2022_starlight_sorcerer_style1"	"Geen bril"
-"TF_hwn2022_onimann"	"Onimann" // ADD THE
+"TF_hwn2022_onimann"	"De Onimann" // ADD THE
 "TF_hwn2022_onimann_style0"	"Normaal"
 "TF_hwn2022_onimann_style1"	"Woedende Demon"
 "TF_hwn2022_onimann_style2"	"Shinobi"
@@ -19712,15 +19808,15 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2022_more_gun_marshal_style1"	"Wetsdienaar"
 "TF_hwn2022_more_gun_marshal_style2"	"Zwendelaar"
 "TF_hwn2022_more_gun_marshal_style3"	"Vluchtgevaar"
-"TF_hwn2022_lavish_labwear"	"Luxe Laboratoriumkleding" // ADD THE
+"TF_hwn2022_lavish_labwear"	"De Luxe Laboratoriumkleding" // ADD THE
 "TF_hwn2022_victorian_villainy"	"Victoriaanse Verdorvenheid"
 "TF_hwn2022_victorian_villainy_style0"	"Mesjogge Medicus"
 "TF_hwn2022_victorian_villainy_style1"	"Gluiperige Geneesheer"
 "TF_hwn2022_victorian_villainy_style2"	"Kwaadaardige Kapper"
-"TF_hwn2022_turncoat"	"Overlopersmantel" // ADD THE
-"TF_hwn2022_imps_imprint"	"Stoute Stempel" // ADD THE
-"TF_hwn2022_masked_fiend"	"Gemaskerde Duivel" // ADD THE
-"TF_hwn2022_masked_fiend_Style0"	"Koptelefoon" // ADD THE
+"TF_hwn2022_turncoat"	"De Overlopersmantel" // ADD THE
+"TF_hwn2022_imps_imprint"	"De Stoute Stempel" // ADD THE
+"TF_hwn2022_masked_fiend"	"De Gemaskerde Duivel" // ADD THE
+"TF_hwn2022_masked_fiend_Style0"	"De Koptelefoon" // ADD THE
 "TF_hwn2022_masked_fiend_Style1"	"Geen koptelefoon" // ADD THE
 "TF_hwn2022_horror_shawl"	"Horrorachtige Hoofddoek"
 "TF_hwn2022_horror_shawl_style0"	"Masker"
@@ -19745,7 +19841,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2022_mishas_maw_style0"	"Siberische beer"
 "TF_hwn2022_mishas_maw_style1"	"IJsbeer"
 "TF_hwn2022_cabinet_mann"	"Automaatmann"
-"TF_hwn2022_fire_breather"	"Vuurspuwer" // ADD THE
+"TF_hwn2022_fire_breather"	"De Vuurspuwer" // ADD THE
 "TF_hwn2022_magical_mount"	"Magisch Rijdier"
 "TF_hwn2022_pony_express"	"De Pony Express" // ADD THE
 
@@ -19762,8 +19858,8 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec22_festive_rack_style2"			"Gekleurde Lichtjes"
 "TF_dec22_firebrand"				"Onblusbare Outfit"
 "TF_dec22_partizan"					"Partizaan"
-"TF_dec22_soft_hard_hat"			"Zachte Helm" // ADD THE
-"TF_dec22_cool_warm_sweater"		"Coole Warme Trui" // ADD THE
+"TF_dec22_soft_hard_hat"			"De Zachte Helm" // ADD THE
+"TF_dec22_cool_warm_sweater"		"De Coole Warme Trui" // ADD THE
 "TF_dec22_cool_warm_sweater_style1"		"Normaal"
 "TF_dec22_cool_warm_sweater_style2"		"Onder de Overal"
 "TF_dec22_arctic_mole"				"Poolmol"
@@ -19790,7 +19886,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec22_glasgow_bankroll_style1"		"Geruit"
 "TF_dec22_glasgow_bankroll_style2"		"Gestreept"
 "TF_dec22_glasgow_bankroll_style3"		"Gewoon"
-"TF_dec22_wooly_pulli"				"Pluizige Pulli" // ADD THE
+"TF_dec22_wooly_pulli"				"De Pluizige Pulli" // ADD THE
 "TF_dec22_wooly_pulli_style1"			"Feestelijk"
 "TF_dec22_wooly_pulli_style2"			"Fashionista"
 "TF_dec22_wooly_pulli_style3"			"Formeel"
@@ -19809,11 +19905,11 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 
 "TF_sum23_full_metal_helmet"		"Full Metal Helmet"
 "TF_sum23_brothers_blues"			"Bluesbroeders"
-"TF_sum23_flamewarrior"				"Vlammenvechter" // ADD THE
-"TF_sum23_soho_sleuth"				"Speurder uit Soho" // ADD THE
-"TF_sum23_firestalker"				"Vuurspeurder" // ADD THE
-"TF_sum23_glorious_gambeson"		"Glorieuze Gambeson" // ADD THE
-"TF_sum23_bushman"					"Woudloper" // ADD THE
+"TF_sum23_flamewarrior"				"De Vlammenvechter" // ADD THE
+"TF_sum23_soho_sleuth"				"De Speurder uit Soho" // ADD THE
+"TF_sum23_firestalker"				"De Vuurspeurder" // ADD THE
+"TF_sum23_glorious_gambeson"		"De Glorieuze Gambeson" // ADD THE
+"TF_sum23_bushman"					"De Woudloper" // ADD THE
 "TF_sum23_cranium_cover"			"Schedelbeschutting"
 "TF_sum23_cranium_cover_style1"			"Vizier omlaag"
 "TF_sum23_cranium_cover_style2"			"Vizier omhoog"
@@ -19825,10 +19921,10 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum23_brother_mann"				"Broedermann"
 "TF_sum23_heavy_metal"				"Heavy Metal"
 "TF_sum23_hog_heels"				"Motorlaarzen"
-"TF_sum23_blast_bowl"				"Knalhelm" // ADD THE
+"TF_sum23_blast_bowl"				"De Knalhelm" // ADD THE
 "TF_sum23_blast_bowl_style1"			"Klever"
 "TF_sum23_blast_bowl_style2"			"Springer"
-"TF_sum23_shrapnel_shell"			"Granaatscherf" // ADD THE
+"TF_sum23_shrapnel_shell"			"De Granaatscherf" // ADD THE
 "TF_sum23_shrapnel_shell_style1"		"Klever"
 "TF_sum23_shrapnel_shell_style2"		"Springer"
 "TF_sum23_cargo_constructor"		"Voorman"
@@ -19852,7 +19948,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 
 "TF_hwn2023_lunatic_fedora_neon"		"Lachwekkend Lijpe Lunon-fedora"
 "TF_hwn2023_demonic_dome"				"Demonisch Masker"
-"TF_hwn2023_meancaptain"				"Kwaadaardige Captain" // ADD THE
+"TF_hwn2023_meancaptain"				"De Kwaadaardige Captain" // ADD THE
 "TF_hwn2023_clowns_coverup"				"Clownsmasker"
 "TF_hwn2023_clowns_coverup_Style0"			"Geen Pet"
 "TF_hwn2023_clowns_coverup_Style1"			"Pet"
@@ -19888,7 +19984,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2023_medical_mummy"				"Medische Mummie"
 "TF_hwn2023_medical_mummy_style0"			"Patiënt"
 "TF_hwn2023_medical_mummy_style1"			"Pestilent"
-"TF_hwn2023_main_cast"					"Gipsverband" // ADD THE
+"TF_hwn2023_main_cast"					"Het Gipsverband" // ADD THE
 "TF_hwn2023_main_cast_style0"				"Kritiek"
 "TF_hwn2023_main_cast_style1"				"Levensbedreigend"
 "TF_hwn2023_main_cast_style2"				"Niet Spoedeisend"
@@ -19896,7 +19992,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2023_power_spike_style0"				"Onder Hoge Spanning"
 "TF_hwn2023_power_spike_style1"				"Geaard"
 "TF_hwn2023_bare_bear_bones"			"Blote Berenbotten"
-"TF_hwn2023_make_ogre"					"Make-oger" // ADD THE
+"TF_hwn2023_make_ogre"					"De Make-oger" // ADD THE
 "TF_hwn2023_sightseer"					"Alziende Scherpschutter"
 "TF_hwn2023_sightseer_style0"				"Baard"
 "TF_hwn2023_sightseer_style1"				"Geen Baard"
@@ -19923,7 +20019,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec23_cozy_coverup_style1_nohat"		"Warme Kop (geen hoed)"
 "TF_dec23_cozy_coverup_style2_nohat"		"Warme Oren (geen hoed)"
 "TF_dec23_cozy_coverup_style3_nohat"		"Warme Nek (geen hoed)"
-"TF_dec23_dapper_dickens"				"Deftige Dickens" // ADD THE
+"TF_dec23_dapper_dickens"				"De Deftige Dickens" // ADD THE
 "TF_dec23_dapper_dickens_style1"			"Bril"
 "TF_dec23_dapper_dickens_style2"			"Geen bril"
 "TF_dec23_trench_warefarer"				"Loopgraafsoldaat"
@@ -19934,8 +20030,8 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec23_wanderers_wool_style4"			"Camouflage (zonder bloed)"
 "TF_dec23_wanderers_wool_style5"			"Straten"
 "TF_dec23_wanderers_wool_style6"			"Achterbuurt (zonder bloed)"
-"TF_dec23_puffed_practitioner"			"Donzige Dokter" // ADD THE
-"TF_dec23_frigid_fashion"				"Koele Kledij" // ADD THE
+"TF_dec23_puffed_practitioner"			"De Donzige Dokter" // ADD THE
+"TF_dec23_frigid_fashion"				"De Koele Kledij" // ADD THE
 "TF_dec23_nightcap"						"Slaapmutsje"
 "TF_dec23_nightcap_style1"					"Diepe slaap"
 "TF_dec23_nightcap_style2"					"Snurkend"
@@ -19953,7 +20049,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec23_strasbourg_scholar"			"Franse Filosoof"
 "TF_dec23_strasbourg_scholar_style1"		"Met Patroon"
 "TF_dec23_strasbourg_scholar_style2"		"Geen Patroon"
-"TF_dec23_covert_covers"				"Winterse Dekmantel" // ADD THE
+"TF_dec23_covert_covers"				"De Winterse Dekmantel" // ADD THE
 "TF_dec23_scruffed_stitched"			"Smerig Steekwerk"
 "TF_dec23_scruffed_stitched_style1"			"Verf: baard"
 "TF_dec23_scruffed_stitched_style2"			"Verf: muts"
@@ -19971,7 +20067,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum24_botler_2000"					"Robutler 2000"
 "TF_sum24_botler_2000_style1"				"Dorstig"
 "TF_sum24_botler_2000_style2"				"Niet Dorstig"
-"TF_sum24_brand_loyalist"				"Trouwe Klant" // ADD THE
+"TF_sum24_brand_loyalist"				"De Trouwe Klant" // ADD THE
 "TF_sum24_desk_engineer"				"Bureaubaan"
 "TF_sum24_desk_engineer_style1"				"De Kantoorkledij"
 "TF_sum24_desk_engineer_style2"				"Bureaumedewerker"
@@ -19982,7 +20078,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum24_daring_dell_style2"				"Herlijnd"
 "TF_sum24_daring_dell_style3"				"Omlijnd"
 "TF_sum24_daring_dell_style4"				"Helm"
-"TF_sum24_big_star"						"Grote Ster" // ADD THE
+"TF_sum24_big_star"						"De Grote Ster" // ADD THE
 "TF_sum24_sneaky_blinder"				"Sneaky Blinder"
 "TF_sum24_tuxedo_royale"				"Sjieke Smoking"
 "TF_sum24_tuxedo_royale_style1"				"Geschud"
@@ -19997,17 +20093,17 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum24_free_fashion_style2"				"Geen bril"
 "TF_sum24_free_fashion_style3"				"Geen baard"
 "TF_sum24_hazardous_vest"				"HE-Vest"
-"TF_sum24_tropical_brim"				"Tropisch Randje" // ADD THE
+"TF_sum24_tropical_brim"				"Het Tropische Randje" // ADD THE
 "TF_sum24_tropical_brim_style1"				"Beschaduwd"
 "TF_sum24_tropical_brim_style2"				"Helder zicht"
 "TF_sum24_watchmanns"					"Badmeesters Badpak"
 "TF_sum24_watchmanns_style1"				"Badmeester"
 "TF_sum24_watchmanns_style2"				"Reddingszwemmer"
 "TF_sum24_watchmanns_style3"				"Zwemmer"
-"TF_sum24_aimframe"						"Richthulp" // ADD THE
+"TF_sum24_aimframe"						"De Richthulp" // ADD THE
 "TF_sum24_commonwealth"					"Generaal van het Gemenebest"
 "TF_sum24_tankers_top"					"Tankertop"
-"TF_sum24_vaudeville_visor"				"Vaudeville Vizier" // ADD THE
+"TF_sum24_vaudeville_visor"				"Het Vaudeville-Vizier" // ADD THE
 "TF_sum24_fire_marshal"					"Maarschalk van Vuur"
 "TF_sum24_invisible_flame"				"Onzichtbare Vlam"
 "TF_sum24_invisible_flame_style1"			"Camouflage"
@@ -20026,8 +20122,8 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2024_shadow_shroud_style1"			"Aanvaller"
 "TF_hwn2024_shadow_shroud_style2"			"Stalker"
 "TF_hwn2024_nightfall_veil"				"Schemerschaduw"
-"TF_hwn2024_witch_doctor"				"Medicijnman" // ADD THE
-"TF_hwn2024_surgeon_general"			"Hoofdchirurg" // ADD THE
+"TF_hwn2024_witch_doctor"				"De Medicijnman" // ADD THE
+"TF_hwn2024_surgeon_general"			"De Hoofdchirurg" // ADD THE
 "TF_hwn2024_surgeon_general_style1"			"Medisch"
 "TF_hwn2024_surgeon_general_style2"			"In de rouw"
 "TF_hwn2024_surgeon_general_style3"			"Macho"
@@ -20064,10 +20160,10 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2024_defaced_style2"					"Linkerkant"
 
 "TF_dec24_dapper_noel"					"Nobele Noël"
-"TF_dec24_necroprancer"					"Rudolf" // ADD THE
+"TF_dec24_necroprancer"					"De Rudolf" // ADD THE
 "TF_dec24_necroprancer_style1"				"Neus"
 "TF_dec24_necroprancer_style2"				"Geen neus"
-"TF_dec24_battle_music"					"Strijdmuziek" // ADD THE
+"TF_dec24_battle_music"					"De Strijdmuziek" // ADD THE
 "TF_dec24_hot_spaniel"					"Pilotenpet"
 "TF_dec24_frostbite_fit"				"Rolkraagtrui"
 "TF_dec24_laire_filteure"				"L'aire Filteure"
@@ -20076,11 +20172,11 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec24_poleur_voyeur_style2"				"Onthuld"
 "TF_dec24_le_frosteaux"					"Le Frosteaux"
 "TF_dec24_scrooge_mcdoc"				"Scrooge McDoc"
-"TF_dec24_checkered_past"				"Ruitjespet" // ADD THE
+"TF_dec24_checkered_past"				"De Ruitjespet" // ADD THE
 "TF_dec24_consiglieres_coverup"			"De Dekmantel van de Consigliere"
 "TF_dec24_consiglieres_coverup_style1"		"Handschoenen"
 "TF_dec24_consiglieres_coverup_style2"		"Geen handschoenen"
-"TF_dec24_crimbo_cap"					"Kerstmuts" // ADD THE
+"TF_dec24_crimbo_cap"					"De Kerstmuts" // ADD THE
 "TF_dec24_triple_jumper"				"De Derde Laag" // ADD THE
 "TF_dec24_polar_charger"				"Polaire Oplader"
 "TF_dec24_polar_charger_style1"				"Normaal"
@@ -20096,7 +20192,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec24_battle_balaclava"				"Gevechtsbivakmuts"
 "TF_dec24_battle_balaclava_style1"			"Handschoenen"
 "TF_dec24_battle_balaclava_style2"			"Geen handschoenen"
-"TF_dec24_top_brass"					"Hoogste Graad" // ADD THE
+"TF_dec24_top_brass"					"De Hoogste Graad" // ADD THE
 "TF_dec24_top_brass_style1"					"Verf hoed"
 "TF_dec24_top_brass_style2"					"Geverfde Snor"
 "TF_dec24_commanding"					"Indrukwekkende Aanwezigheid"
@@ -20108,7 +20204,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_dec24_bucks_brim_style2"				"The Good (alternatief)"
 "TF_dec24_bucks_brim_style3"				"The Bad"
 "TF_dec24_bucks_brim_style4"				"The Ugly"
-"TF_dec24_westcoat"						"Westvest" // ADD THE
+"TF_dec24_westcoat"						"Het Westvest" // ADD THE
 "TF_dec24_westcoat_style1"					"The Good"
 "TF_dec24_westcoat_style2"					"The Bad"
 "TF_dec24_westcoat_style3"					"The Ugly"
@@ -20139,7 +20235,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum25_hardcore"						"Hardcore Pantalon"
 "TF_sum25_hardcore_style1"					"Nuchter"
 "TF_sum25_hardcore_style2"					"Dronken"
-"TF_sum25_abyss"						"Diepzeeduiker" // ADD THE
+"TF_sum25_abyss"						"De Diepzeeduiker" // ADD THE
 "TF_sum25_frogmanns"					"Kikvorsmannenpak"
 "TF_sum25_oxygen"						"Zuurstoffles"
 "TF_sum25_short_fuse"					"Kort Lontje"
@@ -20148,7 +20244,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum25_blindin_style2"					"Geen Snor"
 "TF_sum25_shady"						"Sluwe Shelby"
 "TF_sum25_mann_hour"					"Mann van het Moment"
-"TF_sum25_headliner"					"Headliner" // ADD THE
+"TF_sum25_headliner"					"De Headliner" // ADD THE
 "TF_sum25_case_blues"					"Koffer vol Blues"
 "TF_sum25_jarhead"						"Marinier"
 "TF_sum25_jarhead_style1"					"Alles"
@@ -20203,17 +20299,23 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2025_torn_terror_style1"				"Agressief"
 "TF_hwn2025_torn_terror_style2"				"Passief"
 "TF_hwn2025_ripped_runts"				"Beschadigde Broek"
+"TF_hwn2025_seamanns"					"Zeemanns Stoppels"
 "TF_hwn2025_seamanns_style1"				"Pijp"
 "TF_hwn2025_seamanns_style2"				"Sigaar"
+"TF_hwn2025_misdirector"				"De Meester der Misleiding" // ADD THE
 "TF_hwn2025_misdirector_style1"				"Geverfde Hoedenband"
 "TF_hwn2025_misdirector_style2"				"Geverfde Baard"
 "TF_hwn2025_misdirector_style3"				"Geen Baard"
+"TF_hwn2025_sleight_hand"				"Vingervlugheid"
 "TF_hwn2025_sleight_hand_style1"			"Verblindend"
 "TF_hwn2025_sleight_hand_style2"			"Verfijnd"
+"TF_hwn2025_vanishing_act"				"Verdwijntruc"
+"TF_hwn2025_professor_photon"			"Professor Foton"
 "TF_hwn2025_professor_photon_style1"		"Staal"
 "TF_hwn2025_professor_photon_style2"		"Staal (gladgeschoren)"
 "TF_hwn2025_professor_photon_style3"		"Messing"
 "TF_hwn2025_professor_photon_style4"		"Messing (gladgeschoren)"
+"TF_hwn2025_mad_drip"					"Onberispelijke Drip"
 "TF_hwn2025_mad_drip_style1"				"Staal"
 "TF_hwn2025_mad_drip_style2"				"Staal (geen PDA)"
 "TF_hwn2025_mad_drip_style3"				"Messing"
@@ -20221,33 +20323,66 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2025_viscer_visor"				"Ingewandenscherm"
 "TF_hwn2025_viscer_visor_style1"			"Bloederig"
 "TF_hwn2025_viscer_visor_style2"			"Schoon"
+"TF_hwn2025_pyromantic_plumage"			"Pyromantische Pluimage"
+"TF_hwn2025_one_man_convoy"				"Eenmanskonvooi"
 "TF_hwn2025_one_man_convoy_style1"			"Verf: ogen"
 "TF_hwn2025_one_man_convoy_style2"			"Verf: helm"
+"TF_hwn2025_face_lift"					"Facelift"
+"TF_hwn2025_zepheniahs_shroud"			"Zepheniah's Sluier"
+
+"TF_dec25_festivizers"					"Verfeestelijker voor Alle Wapens"
+"TF_dec25_ornament"						"Smissmasballenpatroon voor Strandballen"
+"TF_dec25_lazer_gazers"					"Laserbrillen"
+"TF_dec25_snow_merc"					"Hagelwitte Huurling"
 "TF_dec25_snow_merc_style1"					"Klasse"
 "TF_dec25_snow_merc_style2"					"Klassiek"
+"TF_dec25_old_days"						"Het Verlangen naar Vroeger" // ADD THE
 "TF_dec25_old_days_style1"					"Bolhoed"
+"TF_dec25_old_days_style2"					"Hoge Hoed"
+"TF_dec25_old_days_style3"					"Halfhoge Hoed"
+"TF_dec25_alpine_hawk"					"Alpenhavik"
+"TF_dec25_alpine_apparel"				"Winterkleding"
+"TF_dec25_chill_seeker"					"Koele Kikker"
 "TF_dec25_chill_seeker_style1"				"Verf: muts"
 "TF_dec25_chill_seeker_style2"				"Verf: skibril"
+"TF_dec25_punchers_polar"				"Punchers Pufferjack"
 "TF_dec25_punchers_polar_style1"			"Arctisch"
 "TF_dec25_punchers_polar_style2"			"Siberisch"
 "TF_dec25_punchers_polar_style3"			"Arctisch (geen kogels)"
 "TF_dec25_punchers_polar_style4"			"Siberisch (geen kogels)"
+"TF_dec25_commonwealth"					"Commandant van het Gemenebest"
 "TF_dec25_veterans_visor"				"Veteranenmasker"
+"TF_dec25_deserters_duster"				"Deserteursduster"
+"TF_dec25_blizzard_bonnet"				"Besneeuwde Baret"
 "TF_dec25_blizzard_bonnet_style1"			"Gebreid"
 "TF_dec25_blizzard_bonnet_style2"			"Rechte Ruit"
 "TF_dec25_blizzard_bonnet_style3"			"Schuine Ruit"
+"TF_dec25_festive_fleece"				"Feestelijke Fleece"
 "TF_dec25_festive_fleece_style1"			"Gebreid"
 "TF_dec25_festive_fleece_style2"			"Rechte Ruit"
 "TF_dec25_festive_fleece_style3"			"Schuine Ruit"
+"TF_dec25_air_head"						"Vliegeniersmuts"
 "TF_dec25_air_head_style1"					"Snor"
-"TF_dec25_air_head_style2"					"Geen snor"
+"TF_dec25_air_head_style2"					"Geen Snor"
+"TF_dec25_sydney_shearling"				"Schapenvacht uit Sydney"
+"TF_dec25_epilogue_locks"				"Epilooglokken"
+"TF_dec25_willis_warmer"				"Warme Trui van Willis"
 "TF_dec25_willis_warmer_style1"				"Niet ingestopt"
 "TF_dec25_willis_warmer_style2"				"Ingestopt"
+"TF_dec25_sole_providers"				"De Papabroek" // ADD THE
+"TF_dec25_scrooge"						"Scrooge McCrocket"
+"TF_dec25_black_tie"					"Avondkleding Vereist"
+"TF_dec25_black_tie_style1"					"Gastheer"
 "TF_dec25_black_tie_style2"					"Feestverpester"
+"TF_dec25_aristocravat"					"Aristokravat"
 "TF_dec25_aristocravat_style1"				"Verf: das"
 "TF_dec25_aristocravat_style2"				"Verf: overhemd"
+"TF_dec25_flatline_flatcap"				"Pathologische Pet"
 "TF_dec25_flatline_flatcap_style1"			"Verf: hoed"
 "TF_dec25_flatline_flatcap_style2"			"Verf: haar"
+"TF_dec25_cardiologists_cardigan"		"Cardiologencardigan"
+"TF_dec25_scrub_stompers"				"Medische Mocassins"
+
 "TF_sum26_hard_hearing"					"Hardhorend"
 "TF_sum26_hard_hearing_style1"				"Gespecialiseerd"
 "TF_sum26_hard_hearing_style2"				"Gestandaardiseerd"
@@ -20269,6 +20404,7 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_sum26_standing_offer_style2"			"Blanco Cheque"
 "TF_sum26_tzar_athlete"					"Sportieve Tsaar"
 "TF_sum26_tzar_athlete_style1"				"Bondscoach"
+"TF_sum26_tzar_athlete_style2"				"Bankzitter"
 "TF_sum26_barbeque"						"Barbecue-baconbroek"
 "TF_sum26_barbeque_style1"					"Licht"
 "TF_sum26_barbeque_style2"					"Donker"
@@ -20354,6 +20490,8 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_hwn2026_crown_kingdom"				"Kroon van het Oude Koninkrijk"
 "TF_hwn2026_scaled_surcoat"				"Waarachtige Wapenrok"
 "TF_hwn2026_twain_tassets"				"Dubbelzijdig Dijharnas"
+
+"TF_dec26_heartburn"					"Brandend Maagzuur"
 "TF_style_bullets"						"Kogels"
 "TF_style_nobullets"					"Geen Kogels"
 "TF_style_grenades"						"Granaten"
@@ -20425,6 +20563,12 @@ Vierpuntsdruktoets om te bewegen, triggers=sneller, A-knop voor volgende regel."
 "TF_Powerup_Supernova_Deploy"		"Druk op SECUNDAIR VUREN voor een Supernova-aanval!"
 "TF_Powerup_Contract_Plague"		"Je hebt de pest opgelopen, vind snel een medikit!"
 "TF_Powerup_No_Building_Pickup"		"Je kunt geen constructies oppakken terwijl je de KNOCKOUT-powerup hebt"
+"TF_Powerup_Dominant"				"Je domineert het andere team met je moordlustige razernij!\nHet speelveld is gelijk gemaakt in hun voordeel."
+"TF_Powerup_Dominant_Continue"		"Je blijft het andere team domineren!\nHet speelveld blijft gelijk in hun voordeel."
+"TF_Powerup_Dominant_StillIn"		"Je domineert het spel nog steeds.\nPowerups zijn minder effectief en je bent gedoodverfd."
+"TF_Powerup_Dominant_Other_Team"	"Een vijandige speler domineert het spel.\nHet speelveld is gelijk gemaakt in jouw voordeel."
+"TF_Powerup_OutOfDominant"			"Je domineert het spel niet meer!"
+
 "ItemHistory_ActionWithTime"									"%s1 op %s2"
 "ItemHistory_Action_GenericAdd"									"Toegevoegd"
 "ItemHistory_Action_GenericRemove"								"Verwijderd of gewijzigd"
@@ -21143,6 +21287,9 @@ Spelers die doodgaan, gaan rechtstreeks naar de hel en vechten daar verder. Een 
 "TF_DataCenter_bt2"				"Bèta 2"
 "TF_DataCenter_dum"				"Dumm1"
 "TF_DataCenter_beta"			"Bèta"
+"TF_DataCenter_hel"             "Helsinki, Finland"
+"TF_DataCenter_fsn"             "Falkenstein, Duitsland"
+
 "TF_CaseExclusiveBonusItems"				"Exclusief/exclusieve kistbonusvoorwerp(en):"
 "TF_CaseGlobalUnusualEffects"			"Globaal/Globale bijzonder(e) kisteffect(en)"
 "TF_CaseGlobalBonusItems"				"Globaal/Globale kistbonusvoorwerp(en)"
@@ -21166,15 +21313,21 @@ Spelers die doodgaan, gaan rechtstreeks naar de hel en vechten daar verder. Een 
 "vsh_end_this"						"Maak hier een einde aan voordat de tijd om is!"
 
 "tf_zi_ui_survivor_die"					" is geïnfecteerd door "
+"tf_zi_ui_infect_msg"					"FF3F3F%sFBECCB is geïnfecteerd door 38F3AB%sFBECCB!"
+"tf_zi_ui_infect_solo_msg"				"FF3F3F%sFBECCB is geïnfecteerd!"
 "tf_zi_ui_last_survivor_minicrit"		"FBECCB%d RESTERENDE OVERLEVENDEN! Ze hebben nu FFD700%sFBECCB!"
 "tf_zi_ui_last_survivor_crit"			"FF3F3F%sFBECCB IS DE LAATSTE OVERLEVENDE! Hij of zij heeft nu 16FD1D%sFBECCB!"
 "tf_zi_ui_crits"						"VOLTREFFERS"
 "tf_zi_ui_minicrits"					"MINIVOLTREFFERS"
 "tf_zi_ui_first_wave_msg_plural"		" zijn GEÏNFECTEERD!"
 "tf_zi_ui_passive"						"PASSIEF"
+"tf_zi_ui_casting"						"Wordt gebruikt..."
 "tf_zi_ui_ready"						"GEREED!"
+"tf_zi_ui_ready_in"						"Klaar voor gebruik over "
 "tf_zi_ui_first_wave_msg"				" is GEÏNFECTEERD!"
 "tf_zi_ui_and"							"en"
+"tf_zi_ui_zombie_instruction"			"                         Je bent nu een Zombie\n          Druk op SECUNDAIRE AANVAL om de VAARDIGHEID TE GEBRUIKEN"
+"tf_zi_ui_zombie_instruction_passive"	"                         Je bent nu een Zombie\n                 Je PASSIEVE VAARDIGHEID is GEACTIVEERD"
 "tf_zi_scout_passive_name"				"Snelheidsduivel"
 "tf_zi_heavy_passive_name"				"De Tank"
 "tf_zi_medic_passive_name"				"Genezend Aura"
@@ -21186,6 +21339,9 @@ Spelers die doodgaan, gaan rechtstreeks naar de hel en vechten daar verder. Een 
 "tf_zi_spy_reveal_name"					"Onthullen"
 "tf_zi_intro_welcome"					"Welkom bij Zombie-infectie!"
 "tf_zi_intro_part1"						"Overleef als mens totdat de tijd om is om de overwinning te behalen!"
+"tf_zi_intro_part2"						"Je hebt maar één leven, dus laat de zombies niet te dichtbij komen ..."
+"tf_zi_intro_part3"						"Als je dat wel doet, reken er dan op dat je zelf ook geïnfecteerd wordt ..."
+"tf_zi_intro_part4"						"Na de voorbereiding wordt een deel van het menselijke team onmiddellijk in ZOMBIES veranderd!"
 "tf_zi_intro_part5"						"Infecteer als zombie alle menselijke spelers om te winnen!"
 "tf_zi_team_red"						"Overlevenden"
 "tf_zi_team_blue"						"Zombies"
@@ -21198,9 +21354,14 @@ Spelers die doodgaan, gaan rechtstreeks naar de hel en vechten daar verder. Een 
 
 "tow_dynamite_welcome"					"Welkom op Dynamite!"
 "tow_dynamite_part1"					"Dynamite is een Tug of War-map."
+"tow_dynamite_part2"					"Om de kar te duwen, moet je erop staan tot je hem veroverd hebt."
+"tow_dynamite_part3"					"Elk team kan de kar de basis van het vijandelijke team in duwen."
 "tow_dynamite_part4"					"Wanneer de kar de basis van een van beide teams bereikt, worden de springplatformen geactiveerd." 
 "tow_dynamite_part5"					"Wees dus voorzichtig!"
 "tow_dynamite_part6"					"Ieder slachtoffer kan een springspreuk laten vallen waarmee je door de lucht kunt vliegen."
+"tow_dynamite_part7"					"Jouw team moet de kar naar de vijandelijke basis brengen en deze verdedigen tot de tijd van je team op is." 
+"tow_setup_goal"						"Neem de controle over de kar en breng deze naar de vijandelijke basis. Houd hem daar tot je tijd om is."
+
 "arena_perks_message_tie"		"Het is gelijkspel!"
 
 "TF_IM_VSH_Intro"				"Maak je klaar voor Versus Saxton Hale!"
